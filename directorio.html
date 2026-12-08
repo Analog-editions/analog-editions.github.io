@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Directorio · Analog Editions</title>
+<meta name="description" content="Dónde revelar carretes, comprar película y reparar cámaras analógicas.">
+<link rel="icon" href="img/marca/avatar.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<section class="pagina">
+  <div class="ancho">
+    <p class="migas"><a href="index.html">Inicio</a> › Directorio</p>
+    <p class="sobre">Directorio</p>
+    <h1>Dónde revelar, comprar y reparar</h1>
+    <p class="intro">Laboratorios, tiendas y talleres de fotografía analógica. Empezamos por España y lo iremos ampliando.</p>
+    <div id="hueco"></div>
+    <p class="aviso">¿Falta tu laboratorio o tu tienda, o hay un dato mal? Escríbenos y lo corregimos.</p>
+  </div>
+</section>
+
+<script src="datos.js"></script>
+<script src="comun.js"></script>
+<script>
+cabecera('directorio.html');
+$('hueco').innerHTML = BUSCADOR;
+directorio();
+pie();
+</script>
+</body>
+</html>

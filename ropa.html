@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ropa y regalos · Analog Editions</title>
+<meta name="description" content="Sudaderas, camisetas, tazas y pegatinas de fotografía analógica de Analog Editions.">
+<link rel="icon" href="img/marca/avatar.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<section class="pagina">
+  <div class="ancho">
+    <p class="migas"><a href="index.html">Inicio</a> › Ropa y regalos</p>
+    <p class="sobre">Ropa y regalos</p>
+    <h1>Para quien dispara en película</h1>
+    <p class="intro">Sudaderas, camisetas, tazas y pegatinas. Se imprimen bajo pedido y se compran en Redbubble; dentro de cada ficha eliges talla, color y producto.</p>
+    <div class="filtros cats" id="cats"></div>
+    <div id="catalogo"></div>
+  </div>
+</section>
+
+<script src="datos.js"></script>
+<script src="comun.js"></script>
+<script>
+cabecera('ropa.html');
+catalogo(DATOS.merch, 'cat', DATOS.catsMerch, tarjetaMerch);
+pie();
+</script>
+</body>
+</html>
