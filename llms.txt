@@ -30,3 +30,13 @@ Algunos enlaces a Amazon son de afiliado: la web recibe una comisión por compra
 
 ## Contacto
 Instagram: https://www.instagram.com/cuadernosanalogicos
+
+## Fichas de película
+- [Kodak Gold 200](https://analog-editions.github.io/guia-kodak-gold-200): Ficha de la Kodak Gold 200: ISO, tipo, revelado, cuándo usarla y cómo exponerla.
+- [Kodak Ultramax 400](https://analog-editions.github.io/guia-kodak-ultramax-400): Ficha de la Kodak Ultramax 400: ISO 400, color todoterreno para sol, sombra e interiores.
+- [Kodak ColorPlus 200](https://analog-editions.github.io/guia-kodak-colorplus-200): Ficha de la Kodak ColorPlus 200: la película de color más económica de Kodak, ISO 200.
+- [Kodak Portra 400](https://analog-editions.github.io/guia-kodak-portra-400): Ficha de la Kodak Portra 400: película profesional de ISO 400 con tonos de piel suaves.
+- [Kodak Portra 800](https://analog-editions.github.io/guia-kodak-portra-800): Ficha de la Kodak Portra 800: película profesional de ISO 800 para poca luz.
+- [CineStill 800T](https://analog-editions.github.io/guia-cinestill-800t): Ficha de la CineStill 800T: película de ISO 800 equilibrada para luz de tungsteno, de aire cinematográfico.
+- [Ilford HP5 Plus 400](https://analog-editions.github.io/guia-ilford-hp5-plus-400): Ficha de la Ilford HP5 Plus 400: blanco y negro ISO 400, la todoterreno que perdona errores.
+- [Fujifilm 400](https://analog-editions.github.io/guia-fujifilm-400): Ficha de la Fujifilm 400: negativo de color ISO 400 con verdes y azules característicos.
