@@ -47,3 +47,9 @@ Instagram: https://www.instagram.com/cuadernosanalogicos
 - [Pentax 17](https://analog-editions.github.io/guia-pentax-17): Ficha de la Pentax 17: cámara de película nueva de medio fotograma, lanzada en 2024.
 - [Kodak Snapic A1](https://analog-editions.github.io/guia-kodak-snapic-a1): Ficha de la Kodak Snapic A1: compacta de película de 35 mm, sencilla y lista para regalar.
 - [Kodak Charmera](https://analog-editions.github.io/guia-kodak-charmera): Ficha de la Kodak Charmera: minicámara digital en formato llavero con aspecto retro de Kodak.
+
+## Comparativas
+- [Kodak Portra 400 o Kodak Ultramax 400](https://analog-editions.github.io/guia-portra-400-o-ultramax-400): Kodak Portra 400 o Ultramax 400: mismo ISO, distinto carácter y precio. Cuál elegir según lo que fotografíes.
+- [Pentax 17 o Kodak Ektar H35](https://analog-editions.github.io/guia-pentax-17-o-kodak-ektar-h35): Pentax 17 o Kodak Ektar H35: dos cámaras de medio fotograma, una con más control y otra mucho más barata.
+- [Kodak Gold 200 o Kodak ColorPlus 200](https://analog-editions.github.io/guia-kodak-gold-200-o-colorplus-200): Kodak Gold 200 o ColorPlus 200: mismo ISO y misma marca. Qué las diferencia y cuál conviene.
+- [Kodak Ultramax 400 o Fujifilm 400](https://analog-editions.github.io/guia-kodak-ultramax-400-o-fujifilm-400): Kodak Ultramax 400 o Fujifilm 400: dos películas de color de ISO 400 con paletas distintas.
