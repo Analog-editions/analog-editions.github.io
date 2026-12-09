@@ -53,3 +53,8 @@ Instagram: https://www.instagram.com/cuadernosanalogicos
 - [Pentax 17 o Kodak Ektar H35](https://analog-editions.github.io/guia-pentax-17-o-kodak-ektar-h35): Pentax 17 o Kodak Ektar H35: dos cámaras de medio fotograma, una con más control y otra mucho más barata.
 - [Kodak Gold 200 o Kodak ColorPlus 200](https://analog-editions.github.io/guia-kodak-gold-200-o-colorplus-200): Kodak Gold 200 o ColorPlus 200: mismo ISO y misma marca. Qué las diferencia y cuál conviene.
 - [Kodak Ultramax 400 o Fujifilm 400](https://analog-editions.github.io/guia-kodak-ultramax-400-o-fujifilm-400): Kodak Ultramax 400 o Fujifilm 400: dos películas de color de ISO 400 con paletas distintas.
+
+## Instantáneas
+- [Regalar una cámara instantánea](https://analog-editions.github.io/guia-regalar-camara-instantanea-instax-polaroid): Instax Mini o Polaroid, qué película necesita cada una y qué más regalar con la cámara para que funcione desde el primer día.
+- [Instax o Polaroid](https://analog-editions.github.io/guia-instax-o-polaroid): Fujifilm Instax Mini o Polaroid: tamaño de la foto, precio de la película y facilidad de uso para elegir tu primera instantánea.
+- [Polaroid x Pokémon](https://analog-editions.github.io/guia-polaroid-pokemon): La colección Polaroid x Pokémon: cámaras Now y Go con diseños de Poké Ball, Pikachu y Sylveon, y qué película usa cada una.

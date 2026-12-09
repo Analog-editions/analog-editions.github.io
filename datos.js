@@ -1,4 +1,4 @@
-﻿// Todos los enlaces y fichas de la web. Para actualizar un enlace, un precio o un sitio, se cambia AQUI y nada mas.
+// Todos los enlaces y fichas de la web. Para actualizar un enlace, un precio o un sitio, se cambia AQUI y nada mas.
 // Los enlaces de Amazon llevan el ID de afiliado (TAG).
 // PRECIOS: libros = precio de lista de las fichas del negocio (Amazon no se pudo abrir el 8 dic 2026). Ropa = precio sin descuento leído en Redbubble el 8 dic 2026.
 // Equipo de afiliado: sin precio a propósito (cambia a diario y Amazon no deja mostrar precios que no estén al día).
@@ -157,6 +157,14 @@ const DATOS = {
     { titulo: 'Kodak Charmera', frase: 'La minicámara llavero.', grupo: 'Cámaras', img: 'img/equipo/kodak-charmera.jpg', asin: 'B0FKBDT8FR' },
     { titulo: 'Desechable Ilford HP5', frase: 'De un solo uso, en blanco y negro.', grupo: 'Cámaras', marca: 'Ilford', corto: 'HP5 un uso', dato: 'B/N', tono: 'byn', asin: 'B00AKTSQ98' },
     { titulo: "Lomo'Instant + 3 lentes", frase: 'Instantánea creativa.', grupo: 'Cámaras', marca: 'Lomography', corto: "Lomo'Instant", dato: 'Instantánea', tono: 'sage', asin: 'B00QJ1AGG2' },
+    { titulo: 'Fujifilm Instax Mini 12', frase: 'Instantánea automática y sencilla, para regalar.', grupo: 'Cámaras', marca: 'Fujifilm', corto: 'Instax Mini 12', dato: 'Instantánea', tono: 'sage', q: 'Fujifilm Instax Mini 12 camara instantanea' },
+    { titulo: 'Fujifilm Instax Mini 41', frase: 'Instax Mini con diseño más cuidado.', grupo: 'Cámaras', marca: 'Fujifilm', corto: 'Instax Mini 41', dato: 'Instantánea', tono: 'sage', q: 'Fujifilm Instax Mini 41 camara instantanea' },
+    { titulo: 'Polaroid Now Generation 3', frase: 'La Polaroid de siempre: foto grande y marco blanco.', grupo: 'Cámaras', marca: 'Polaroid', corto: 'Now Gen 3', dato: 'Instantánea', tono: 'sage', q: 'Polaroid Now Generation 3 camara instantanea' },
+    { titulo: 'Polaroid Go Generation 3', frase: 'La Polaroid pequeña: cabe en el bolso.', grupo: 'Cámaras', marca: 'Polaroid', corto: 'Go Gen 3', dato: 'Instantánea', tono: 'sage', q: 'Polaroid Go Generation 3 camara instantanea' },
+    { titulo: 'Polaroid Now Pokémon Poké Ball', frase: 'Edición Pokémon con los colores de la Poké Ball.', grupo: 'Cámaras', marca: 'Polaroid x Pokémon', corto: 'Now · Poké Ball', dato: 'Edición especial', tono: 'sage', q: 'Polaroid Now Generation 3 Pokemon Poke Ball' },
+    { titulo: 'Polaroid Go Pokémon Pikachu', frase: 'Edición Pokémon con diseño de Pikachu.', grupo: 'Cámaras', marca: 'Polaroid x Pokémon', corto: 'Go · Pikachu', dato: 'Edición especial', tono: 'sage', q: 'Polaroid Go Generation 3 Pokemon Pikachu' },
+    { titulo: 'Polaroid Go Pokémon Sylveon', frase: 'Edición Pokémon con diseño de Sylveon.', grupo: 'Cámaras', marca: 'Polaroid x Pokémon', corto: 'Go · Sylveon', dato: 'Edición especial', tono: 'sage', q: 'Polaroid Go Generation 3 Pokemon Sylveon' },
+    { titulo: 'Película Polaroid Go', frase: 'Película para las Polaroid Go (no vale la i-Type).', grupo: 'Diapositiva, 120 e instantánea', marca: 'Polaroid', corto: 'Go', dato: 'Instantánea', tono: 'sage', q: 'Polaroid Go pelicula color' },
 
     { titulo: 'CineStill Cs41', frase: 'Revela color en casa con dos baños.', grupo: 'Revelar en casa', img: 'img/equipo/cinestill-cs41.jpg', asin: 'B07DBRCJKR' },
     { titulo: 'CineStill Df96', frase: 'Blanco y negro en un solo baño.', grupo: 'Revelar en casa', img: 'img/equipo/cinestill-df96.jpg', asin: 'B07RK52MZ9' },
