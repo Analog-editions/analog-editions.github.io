@@ -16,6 +16,11 @@ Algunos enlaces a Amazon son de afiliado: la web recibe una comisión por compra
 - [Cámaras analógicas para principiantes](https://analog-editions.github.io/guia-camaras-analogicas-para-principiantes): qué elegir y qué revisar en segunda mano.
 - [Cómo llevar un diario de carretes](https://analog-editions.github.io/guia-como-llevar-un-diario-de-carretes): qué apuntar de cada rollo.
 - [Errores comunes al empezar en analógico](https://analog-editions.github.io/guia-errores-comunes-en-fotografia-analogica): fallos típicos y cómo evitarlos.
+- [Formatos de película: 35 mm, 120 y 110](https://analog-editions.github.io/guia-formatos-de-pelicula-35-mm-120-110): tamaño, fotos por carrete y qué elegir.
+- [Cómo escanear negativos en casa](https://analog-editions.github.io/guia-como-escanear-negativos-en-casa): escáner plano, dedicado o reprofotografía.
+- [Cómo guardar negativos y carretes](https://analog-editions.github.io/guia-como-guardar-negativos-y-carretes): frío, seco, oscuro y archivo.
+- [Qué significa el ISO](https://analog-editions.github.io/guia-que-significa-el-iso-en-fotografia-analogica): sensibilidad y cómo elegirlo.
+- [Blanco y negro o color](https://analog-editions.github.io/guia-blanco-y-negro-o-color-que-elegir): qué película elegir.
 
 ## Secciones
 - [Libros y cuadernos](https://analog-editions.github.io/libros): manuales y diarios de carretes de Analog Editions.
