@@ -11,6 +11,11 @@ Algunos enlaces a Amazon son de afiliado: la web recibe una comisión por compra
 - [Regla Sunny 16](https://analog-editions.github.io/guia-regla-sunny-16): exponer sin fotómetro, con tabla de diafragmas.
 - [Regalos para un fotógrafo analógico](https://analog-editions.github.io/guia-regalos-para-un-fotografo-analogico): ideas de menos a más.
 - [Carretes caducados](https://analog-editions.github.io/guia-carretes-caducados): cuánta luz de más dar y qué esperar.
+- [Cómo cargar un carrete de 35 mm](https://analog-editions.github.io/guia-como-cargar-un-carrete-de-35-mm): pasos y cómo comprobar que la película engancha.
+- [Cuánto cuesta la fotografía analógica](https://analog-editions.github.io/guia-cuanto-cuesta-la-fotografia-analogica): coste por foto y cómo reducirlo.
+- [Cámaras analógicas para principiantes](https://analog-editions.github.io/guia-camaras-analogicas-para-principiantes): qué elegir y qué revisar en segunda mano.
+- [Cómo llevar un diario de carretes](https://analog-editions.github.io/guia-como-llevar-un-diario-de-carretes): qué apuntar de cada rollo.
+- [Errores comunes al empezar en analógico](https://analog-editions.github.io/guia-errores-comunes-en-fotografia-analogica): fallos típicos y cómo evitarlos.
 
 ## Secciones
 - [Libros y cuadernos](https://analog-editions.github.io/libros): manuales y diarios de carretes de Analog Editions.
