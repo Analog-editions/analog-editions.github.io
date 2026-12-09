@@ -40,3 +40,10 @@ Instagram: https://www.instagram.com/cuadernosanalogicos
 - [CineStill 800T](https://analog-editions.github.io/guia-cinestill-800t): Ficha de la CineStill 800T: película de ISO 800 equilibrada para luz de tungsteno, de aire cinematográfico.
 - [Ilford HP5 Plus 400](https://analog-editions.github.io/guia-ilford-hp5-plus-400): Ficha de la Ilford HP5 Plus 400: blanco y negro ISO 400, la todoterreno que perdona errores.
 - [Fujifilm 400](https://analog-editions.github.io/guia-fujifilm-400): Ficha de la Fujifilm 400: negativo de color ISO 400 con verdes y azules característicos.
+
+## Fichas de cámara
+- [Cámara desechable Kodak](https://analog-editions.github.io/guia-kodak-desechable): Ficha de la cámara desechable Kodak: 27 fotos, flash y ningún ajuste. Cómo usarla y qué hacer al acabar.
+- [Kodak Ektar H35](https://analog-editions.github.io/guia-kodak-ektar-h35): Ficha de la Kodak Ektar H35: cámara de medio fotograma con 72 fotos por carrete de 36.
+- [Pentax 17](https://analog-editions.github.io/guia-pentax-17): Ficha de la Pentax 17: cámara de película nueva de medio fotograma, lanzada en 2024.
+- [Kodak Snapic A1](https://analog-editions.github.io/guia-kodak-snapic-a1): Ficha de la Kodak Snapic A1: compacta de película de 35 mm, sencilla y lista para regalar.
+- [Kodak Charmera](https://analog-editions.github.io/guia-kodak-charmera): Ficha de la Kodak Charmera: minicámara llavero de Kodak. Qué es y para quién es.
