@@ -1,0 +1,22 @@
+# Analog Editions
+
+> Web en español sobre fotografía analógica: libros y cuadernos propios (publicados en Amazon KDP), guías prácticas, equipo y película recomendados, merchandising y un directorio de laboratorios, tiendas y talleres de reparación en España. Hecha por fotógrafos analógicos; sede en Palma de Mallorca.
+
+Algunos enlaces a Amazon son de afiliado: la web recibe una comisión por compras que cumplan los requisitos, sin coste extra para el comprador.
+
+## Guías
+- [Qué carrete comprar para empezar](https://analog-editions.github.io/guia-que-carrete-comprar-para-empezar): color o blanco y negro, ISO y exposiciones para el primer carrete.
+- [Cómo revelar un carrete en casa](https://analog-editions.github.io/guia-como-revelar-un-carrete-en-casa): material mínimo y pasos para blanco y negro, sin cuarto oscuro.
+- [Dónde revelar carretes en España](https://analog-editions.github.io/guia-donde-revelar-carretes-en-espana): laboratorios en Madrid, Barcelona, Valencia y Palma, y qué pedir.
+- [Regla Sunny 16](https://analog-editions.github.io/guia-regla-sunny-16): exponer sin fotómetro, con tabla de diafragmas.
+- [Regalos para un fotógrafo analógico](https://analog-editions.github.io/guia-regalos-para-un-fotografo-analogico): ideas de menos a más.
+- [Carretes caducados](https://analog-editions.github.io/guia-carretes-caducados): cuánta luz de más dar y qué esperar.
+
+## Secciones
+- [Libros y cuadernos](https://analog-editions.github.io/libros): manuales y diarios de carretes de Analog Editions.
+- [Equipo y película](https://analog-editions.github.io/equipo): catálogo de cámaras, carretes y material de revelado.
+- [Directorio](https://analog-editions.github.io/directorio): laboratorios, tiendas y talleres en España.
+- [Todas las guías](https://analog-editions.github.io/guias)
+
+## Contacto
+Instagram: https://www.instagram.com/cuadernosanalogicos
