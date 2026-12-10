@@ -166,7 +166,6 @@ const DATOS = {
     { titulo: 'Película Polaroid Go', img: 'img/equipo/pelicula-polaroid-go.jpg', frase: 'Película para las Polaroid Go (no vale la i-Type).', grupo: 'Diapositiva, 120 e instantánea', marca: 'Polaroid', corto: 'Go', dato: 'Instantánea', tono: 'sage', asin: 'B096MJ9LYK' },
     { titulo: 'Pilas AA alcalinas', frase: 'Las que usan las Instax Mini 12 y 41: solo alcalinas.', grupo: 'Diapositiva, 120 e instantánea', marca: 'Pilas', corto: 'AA alcalinas', dato: 'Instax', tono: 'sage', asin: 'B093LSCRBL' },
     { titulo: 'Cargador USB-C 5 V', frase: 'Para cargar las Polaroid Now y Go (5 V / 1 A).', grupo: 'Diapositiva, 120 e instantánea', marca: 'Cargador', corto: 'USB-C 5 V', dato: 'Polaroid', tono: 'sage', asin: 'B0D9VFRMV6' },
-    { titulo: 'Batería de repuesto Polaroid Now Gen 3', frase: 'Por si la batería de tu Now deja de aguantar.', grupo: 'Diapositiva, 120 e instantánea', marca: 'Polaroid', corto: 'Batería Now', dato: 'Repuesto', tono: 'sage', q: 'Polaroid Now Generation 3 bateria repuesto' },
 
     { titulo: 'CineStill Cs41', frase: 'Revela color en casa con dos baños.', grupo: 'Revelar en casa', img: 'img/equipo/cinestill-cs41.jpg', asin: 'B07DBRCJKR' },
     { titulo: 'CineStill Df96', frase: 'Blanco y negro en un solo baño.', grupo: 'Revelar en casa', img: 'img/equipo/cinestill-df96.jpg', asin: 'B07RK52MZ9' },
