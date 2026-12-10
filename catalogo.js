@@ -22,7 +22,7 @@
     'Ilford HP5 Plus 400 en 120': ['B00005MEAI'],
     'Kodak Portra 400 en 120': ['B004ABHKZ8', 'Kodak Portra 400 en 120 · pack de 5'],
     'Kodak Gold 200 en 120': ['B09WY98QRW', 'Kodak Gold 200 en 120 · pack de 5'],
-    'Fujifilm Instax Mini': ['B0000C73CQ', 'Fujifilm Instax Mini · 20 fotos'],
+    'Fujifilm Instax Mini': ['B0000C73CQ', 'Película Instax Mini'],
     'Polaroid i-Type': ['B084SDXVBD', 'Polaroid i-Type color · 8 fotos'],
     'Bolsa de carga': ['B005770FA6', 'Bolsa de carga Paterson'],
   };
