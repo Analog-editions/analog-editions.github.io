@@ -14,7 +14,7 @@ const DATOS = {
   enlaces: {
     redbubble: 'https://www.redbubble.com/people/ANALOGEDITIONS/shop',
     amazonAutor: `https://www.amazon.es/s?k=%22Analog+Editions%22&i=stripbooks&tag=${TAG}`,
-    newsletter: 'https://analogeditions.substack.com',
+    newsletter: 'https://analogeditions.substack.com/subscribe',
     instagram: 'https://www.instagram.com/cuadernosanalogicos/',
     pinterest: 'https://www.pinterest.com/analogeditions/',
     tiktok: 'https://www.tiktok.com/@cuadernos.analogicos',

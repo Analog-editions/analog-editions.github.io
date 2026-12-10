@@ -17,8 +17,8 @@ function cabecera(actual) {
 function pie() {
   document.body.insertAdjacentHTML('beforeend', `<div class="ancho"><div class="suscribe">
     <img src="img/marca/mascota.png" alt="">
-    <div><b>Suscríbete a nuestra newsletter</b><span>Trucos de fotografía analógica, libros nuevos y la chuleta Sunny 16 de regalo. Gratis, y te das de baja cuando quieras.</span></div>
-    <a class="boton" href="${E.newsletter}" target="_blank" rel="noopener">Suscribirme</a>
+    <div><b>Recibe El Revelado del Domingo</b><span>Nuestro boletín semanal: noticias del mundo analógico, un consejo y lo nuevo de Analog Editions, cada domingo. Al suscribirte te regalamos la chuleta de exposición en PDF. Gratis, y te das de baja cuando quieras.</span></div>
+    <a class="boton" href="${E.newsletter}" target="_blank" rel="noopener">Suscríbete gratis</a>
   </div></div>
   <footer><div class="ancho">
     <div class="cols">
