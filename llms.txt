@@ -5,6 +5,7 @@
 Algunos enlaces a Amazon son de afiliado: la web recibe una comisión por compras que cumplan los requisitos, sin coste extra para el comprador.
 
 ## Guías
+- [Mirage Kino y München Kino, las nuevas B/N de Lomography](https://analog-editions.github.io/guia-lomography-mirage-kino-munchen-kino): actualidad del 11 dic 2026; ISO 12 ortocromática e ISO 400 pancromática, precio y revelado.
 - [Qué carrete comprar para empezar](https://analog-editions.github.io/guia-que-carrete-comprar-para-empezar): color o blanco y negro, ISO y exposiciones para el primer carrete.
 - [Cómo revelar un carrete en casa](https://analog-editions.github.io/guia-como-revelar-un-carrete-en-casa): material mínimo y pasos para blanco y negro, sin cuarto oscuro.
 - [Dónde revelar carretes en España](https://analog-editions.github.io/guia-donde-revelar-carretes-en-espana): laboratorios en Madrid, Barcelona, Valencia y Palma, y qué pedir.
