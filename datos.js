@@ -2,7 +2,7 @@
 // Los enlaces de Amazon llevan el ID de afiliado (TAG).
 // PRECIOS: libros = precio de lista de las fichas del negocio (Amazon no se pudo abrir el 8 dic 2026). Ropa = precio sin descuento leído en Redbubble el 8 dic 2026.
 // Equipo de afiliado: sin precio a propósito (cambia a diario y Amazon no deja mostrar precios que no estén al día).
-const TAG = 'analogedition-21';
+const TAG = 'analogweb-21';
 const amazon = asin => `https://www.amazon.es/dp/${asin}?tag=${TAG}`;
 const busca = q => `https://www.amazon.es/s?k=${encodeURIComponent(q)}&tag=${TAG}`;
 const rb = id => `https://www.redbubble.com/shop/ap/${id}`;
