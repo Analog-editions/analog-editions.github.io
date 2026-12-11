@@ -119,3 +119,23 @@ function incrusta() {
   pon('data-merch', ';', k => DATOS.merch.find(m => m.titulo + '|' + m.tipo === k), tarjetaMerch);
   const n = $('news-guia'); if (n) n.href = E.newsletter;
 }
+// App instalable (PWA): registra el service worker y muestra el botón «Instalar app».
+if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+(function () {
+  const yaApp = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  if (yaApp || localStorage.getItem('ae-sin-app')) return;
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  let evento = null;
+  const pon = () => {
+    if (document.getElementById('instala')) return;
+    document.body.insertAdjacentHTML('beforeend', '<div id="instala"><button type="button" id="instala-ok">📲 Instalar la app</button><button type="button" id="instala-no" aria-label="Cerrar">×</button></div>');
+    document.getElementById('instala-ok').onclick = async () => {
+      if (evento) { evento.prompt(); await evento.userChoice; evento = null; document.getElementById('instala').remove(); }
+      else alert('Para instalar la app: pulsa el botón Compartir de Safari y elige «Añadir a pantalla de inicio».');
+    };
+    document.getElementById('instala-no').onclick = () => { localStorage.setItem('ae-sin-app', '1'); document.getElementById('instala').remove(); };
+  };
+  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); evento = e; pon(); });
+  window.addEventListener('appinstalled', () => { const b = document.getElementById('instala'); if (b) b.remove(); });
+  if (ios) window.addEventListener('load', pon);
+})();

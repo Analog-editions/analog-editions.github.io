@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="estilo.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://analog-editions.github.io/#org", "name": "Analog Editions", "url": "https://analog-editions.github.io/", "logo": "https://analog-editions.github.io/img/marca/avatar.png", "sameAs": ["https://www.instagram.com/cuadernosanalogicos"], "description": "Libros, cuadernos y guías de fotografía analógica, con directorio de laboratorios, tiendas y talleres en España."}, {"@type": "WebSite", "name": "Analog Editions", "url": "https://analog-editions.github.io/", "inLanguage": "es", "publisher": {"@id": "https://analog-editions.github.io/#org"}}]}</script>
-</head>
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#1b3624"></head>
 <body>
 
 <div class="hero">
@@ -41,6 +41,18 @@
     </div>
   </div>
 </div>
+
+<!-- destacados:inicio (12 dic 2026: lo primero que se ve; 2 libros top ventas y 2 de ropa) -->
+<section id="destacados">
+  <div class="ancho">
+    <div class="cab">
+      <div><p class="sobre">Lo más pedido</p><h2>Nuestros libros y ropa, a un vistazo</h2></div>
+      <a class="boton claro" href="libros.html">Ver todos los libros</a>
+    </div>
+    <div class="fila" id="fila-destacados"></div>
+  </div>
+</section>
+<!-- destacados:fin -->
 
 <div class="ancho accesos">
   <a class="acceso" href="libros.html"><i>📚</i><b>Libros y cuadernos</b><span>Manuales, guías y diarios de carretes</span></a>
@@ -184,6 +196,11 @@ $('atajos-equipo').innerHTML = atajos('equipo.html', DATOS.catsEquipo, DATOS.equ
 $('fila-merch').innerHTML = DATOS.merch.filter(m => m.portada).slice(0, 8).map(tarjetaMerch).join('');
 $('ver-ropa').textContent = `Ver los ${DATOS.merch.length} artículos`;
 $('atajos-merch').innerHTML = atajos('ropa.html', DATOS.catsMerch, DATOS.merch, 'cat');
+
+const dest = ['analogico', 'B0GVKDLKFF'].map(id => libros.find(l => l.id === id)).filter(Boolean).map(tarjetaLibro);
+const prenda = (titulo, tipo) => DATOS.merch.find(m => m.titulo === titulo && m.tipo === tipo);
+dest.push(...[prenda('Expired Film Club', 'Sudadera con capucha'), prenda('Expired Film Club', 'Camiseta negra')].filter(Boolean).map(tarjetaMerch));
+$('fila-destacados').innerHTML = dest.join('');
 
 $('hueco').innerHTML = BUSCADOR;
 directorio(6);
