@@ -100,6 +100,7 @@
       ['Correa MegaGear Sierra de cuero genuino', 'Para hombro o cuello, ajustable.', 'B09CV36B5G', 'MegaGear', 'Correa Sierra', 'Cuero genuino', 'sage'],
       ['Correa Skaard marrón oscuro', 'De 140 cm y 4 cm de ancho, con anillas.', 'B07Z8H5LZ2', 'Skaard', 'Correa 140 cm', 'Cuero', 'sage'],
       ['Correa AMIJOUX vintage · 95 cm', 'Corta y fina: la cámara queda alta en el pecho.', 'B0BXPR3LPW', 'AMIJOUX', 'Correa 95 cm', 'Cuero', 'sage'],
+      ['Correa Bronkey Tokyo 103 · 120 cm', 'Vintage, de piel; más larga que las demás.', 'B0792T5WYR', 'Bronkey', 'Correa 120 cm', 'Cuero', 'sage'],
       ['Correa de muñeca xlwen de 30 cm', 'Cuero genuino, para llevarla en la mano.', 'B0B4VNHGTD', 'xlwen', 'Muñeca 30 cm', 'Cuero genuino', 'sage'],
     ],
     'Revelar en casa': [
