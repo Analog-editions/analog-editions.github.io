@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://analog-editions.github.io/sitemap.xml
+Sitemap: https://analog-editions.github.io/sitemap-web.xml
