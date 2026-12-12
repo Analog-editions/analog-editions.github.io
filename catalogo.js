@@ -95,6 +95,13 @@
       ['Instax Wide 400', 'Fotos el doble de anchas.', 'B0D5J4749K', 'Fujifilm', 'Instax Wide 400', 'Instantánea', 'sage'],
       ['Polaroid Go', 'La Polaroid más pequeña.', 'B0964PSHGK', 'Polaroid', 'Go', 'Instantánea', 'sage'],
     ],
+    'Correas de cuero': [
+      ['Correa SmallRig de cuero genuino', 'Marrón vintage, con forro suave y anillas metálicas.', 'B09H5FP3VB', 'SmallRig', 'Correa de cuello', 'Cuero genuino', 'sage'],
+      ['Correa MegaGear Sierra de cuero genuino', 'Para hombro o cuello, ajustable.', 'B09CV36B5G', 'MegaGear', 'Correa Sierra', 'Cuero genuino', 'sage'],
+      ['Correa Skaard marrón oscuro', 'De 140 cm y 4 cm de ancho, con anillas.', 'B07Z8H5LZ2', 'Skaard', 'Correa 140 cm', 'Cuero', 'sage'],
+      ['Correa AMIJOUX vintage · 95 cm', 'Corta y fina: la cámara queda alta en el pecho.', 'B0BXPR3LPW', 'AMIJOUX', 'Correa 95 cm', 'Cuero', 'sage'],
+      ['Correa de muñeca xlwen de 30 cm', 'Cuero genuino, para llevarla en la mano.', 'B0B4VNHGTD', 'xlwen', 'Muñeca 30 cm', 'Cuero genuino', 'sage'],
+    ],
     'Revelar en casa': [
       ['Tanque Paterson para 3 espirales', 'Espirales aparte.', 'B0000BZMGT', 'Paterson', 'Tanque', '3 espirales', 'sage'],
       ['Tanque Paterson para 5 espirales', 'Para revelar muchos carretes a la vez.', 'B0000BZMHN', 'Paterson', 'Tanque', '5 espirales', 'sage'],
@@ -121,6 +128,7 @@
   };
 
   const eq = DATOS.equipo;
+  if (!DATOS.catsEquipo.includes('Correas de cuero')) DATOS.catsEquipo.splice(DATOS.catsEquipo.indexOf('Revelar en casa'), 0, 'Correas de cuero');
   for (const p of eq) {
     const f = !p.asin && ASIN_PARA[p.titulo];
     if (f) { p.asin = f[0]; if (f[1]) p.titulo = f[1]; }

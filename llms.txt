@@ -5,6 +5,7 @@
 Algunos enlaces a Amazon son de afiliado: la web recibe una comisión por compras que cumplan los requisitos, sin coste extra para el comprador.
 
 ## Guías
+- [QuickSnap blanco y negro de Fujifilm: precio y qué esperar](https://analog-editions.github.io/guia-fujifilm-quicksnap-blanco-y-negro): actualidad del 12 dic 2026; ISO 400, 27 fotos, flash, 23,99 € recomendado, revelado C-41
 - [Kodak vuelve al microfilm en 2027](https://analog-editions.github.io/guia-kodak-vuelve-al-microfilm): actualidad del 11 dic 2026; qué es, qué dice Kodak y qué no cambia para los carretes fotográficos
 - [Mirage Kino y München Kino, las nuevas B/N de Lomography](https://analog-editions.github.io/guia-lomography-mirage-kino-munchen-kino): actualidad del 11 dic 2026; ISO 12 ortocromática e ISO 400 pancromática, precio y revelado.
 - [Qué carrete comprar para empezar](https://analog-editions.github.io/guia-que-carrete-comprar-para-empezar): color o blanco y negro, ISO y exposiciones para el primer carrete.
