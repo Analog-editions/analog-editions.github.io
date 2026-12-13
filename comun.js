@@ -59,7 +59,7 @@ function tarjetaEquipo(p) {
 
 function tarjetaMerch(m) {
   return `<a class="tarjeta" href="${m.url}" target="_blank" rel="noopener">
-    <div class="marco lleno"><img src="${m.img}" alt="${m.tipo} ${m.titulo}" loading="lazy"></div>
+    <div class="marco${m.cat === 'Láminas técnicas' ? '' : ' lleno'}"><img src="${m.img}" alt="${m.alt || m.tipo + ' ' + m.titulo}" loading="lazy"></div>
     <small>${m.tipo}</small><b>${m.titulo}</b>
     <div class="pie"><span class="precio">${m.precio}</span><span class="boton mini claro">Ver en Redbubble</span></div></a>`;
 }
