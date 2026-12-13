@@ -21,12 +21,13 @@ const DATOS = {
   },
 
   // Qué libros salen en la portada, en este orden (por id).
-  portadaLibros: ['analogico', 'analog-en', 'B0GVKDLKFF', 'B0GT8MYM4X', 'B0GVSNMJG2', 'B0GKV26WL3', 'revelar', 'camaras'],
+  portadaLibros: ['analogico', 'analog-en', 'B0GVKDLKFF', 'B0GT8MYM4X', 'B0GVSNMJG2', 'B0GKV26WL3', 'revelar', 'street'],
   catsLibros: ['Manuales y guías', 'Diarios de carretes', 'Cuadernos de laboratorio', 'In English', 'Otros idiomas'],
 
   // estado: 'venta' (en Amazon) o 'pronto' (terminado, sin subir a KDP: sin enlace). chapa: etiqueta sobre la portada.
   libros: [
     { id: 'analogico', titulo: 'ANALÓGICO', sub: 'La biblia de la fotografía analógica', tipo: 'Manual · 286 págs.', cat: 'Manuales y guías', precio: 'desde 22,95 €', img: 'img/libros/analogico.jpg', asin: 'B0HT8Y822W', estado: 'venta', chapa: 'Top ventas', temas: ['general'] },
+    { id: 'street', titulo: 'STREET', sub: 'Fotografía de calle en película: historia, oficio y memoria', tipo: 'Guía · 254 págs.', cat: 'Manuales y guías', precio: 'desde 19,95 €', img: 'img/libros/street.jpg', asin: 'B0HVVJXBWX', estado: 'venta', temas: ['general'] },
     { id: 'analog-en', titulo: 'ANALOG', sub: 'The Film Photography Bible', tipo: 'Manual en inglés · 280 págs.', cat: 'In English', precio: '29,99 €', img: 'img/libros/analog-en.jpg', asin: 'B0HT93SB9H', estado: 'venta', temas: ['general'] },
     { ...cuad('B0GVKDLKFF', 'Diario de Carretes', 'Película, ISO, cámara, luz y resultados de cada carrete', 'Cuaderno 6×9 · 200 págs.', 'Diarios de carretes', ['disparar'], '12,00 €'), chapa: 'Top ventas' },
     cuad('B0GJF2DB3V', 'Diario de Carretes', 'Edición roja', 'Cuaderno 6×9', 'Diarios de carretes', ['disparar']),
@@ -58,7 +59,6 @@ const DATOS = {
     { id: 'exponer', titulo: 'EXPONER', sub: 'Exposición y medición de la luz', tipo: 'Guía · 266 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/exponer.jpg', asin: '', estado: 'pronto', temas: ['disparar'] },
     { id: 'pelicula', titulo: 'PELÍCULA', sub: 'Emulsiones, formatos y conservación', tipo: 'Guía · 270 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/pelicula.jpg', asin: '', estado: 'pronto', temas: ['comprar'] },
     { id: 'camaras', titulo: 'CÁMARAS', sub: 'Cómo funcionan, cómo comprarlas y cuidarlas', tipo: 'Guía · 288 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/camaras.jpg', asin: '', estado: 'pronto', temas: ['reparar', 'comprar'] },
-    { id: 'street', titulo: 'STREET', sub: 'Fotografía de calle en analógico', tipo: 'Guía · 254 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/street.jpg', asin: '', estado: 'pronto', temas: ['general'] },
     { id: 'clic', titulo: '¡CLIC!', sub: 'Fotografía para niños de 8 a 12 años', tipo: 'Libro infantil · 108 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/clic.jpg', asin: '', estado: 'pronto', temas: ['general'] },
   ],
 

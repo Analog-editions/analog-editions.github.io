@@ -69,3 +69,4 @@ Instagram: https://www.instagram.com/cuadernosanalogicos
 - [Cuidar la película instantánea](https://analog-editions.github.io/guia-como-guardar-y-cuidar-la-pelicula-instantanea): Dónde guardar los cartuchos de película instantánea, qué mirar de la fecha de caducidad y qué evitar.
 - [Compatibilidades Instax Mini](https://analog-editions.github.io/guia-compatibilidades-instax-mini): Qué película, qué pilas y qué funda vale para cada Instax Mini: Mini 12, 41, 40, 13, 11, 99 y modelos antiguos.
 - [Por qué parpadea la luz de la Instax](https://analog-editions.github.io/guia-luz-roja-parpadea-instax): Qué significa que las luces de una Instax Mini parpadeen en rojo o naranja, por qué casi siempre son las pilas y qué hacer.
+- [Fotografía de calle en analógico](https://analog-editions.github.io/guia-fotografia-de-calle-en-analogico): Cámara, objetivo, carrete de ISO 400, enfoque por zonas, exposición, ética y ley en España; con el libro STREET (Analog Editions).
