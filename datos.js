@@ -59,7 +59,7 @@ const DATOS = {
     { id: 'exponer', titulo: 'EXPONER', sub: 'Exposición y medición de la luz', tipo: 'Guía · 266 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/exponer.jpg', asin: '', estado: 'pronto', temas: ['disparar'] },
     { id: 'pelicula', titulo: 'PELÍCULA', sub: 'Emulsiones, formatos y conservación', tipo: 'Guía · 270 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/pelicula.jpg', asin: '', estado: 'pronto', temas: ['comprar'] },
     { id: 'camaras', titulo: 'CÁMARAS', sub: 'Cómo funcionan, cómo comprarlas y cuidarlas', tipo: 'Guía · 288 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/camaras.jpg', asin: '', estado: 'pronto', temas: ['reparar', 'comprar'] },
-    { id: 'clic', titulo: '¡CLIC!', sub: 'Fotografía para niños de 8 a 12 años', tipo: 'Libro infantil · 108 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/clic.jpg', asin: '', estado: 'pronto', temas: ['general'] },
+    { id: 'clic', titulo: '¡CLIC!', sub: 'Fotografía para niños de 8 a 12 años', tipo: 'Libro infantil · 108 págs.', cat: 'Manuales y guías', precio: '12,95 €', img: 'img/libros/clic.jpg', asin: 'B0HVY3W85T', estado: 'venta', temas: ['general'] },
   ],
 
   // Ropa y regalos: Redbubble (tienda ANALOGEDITIONS). Diseños en inglés. Los 6 primeros de cada categoría con 'portada: true' salen en la portada.
