@@ -9,9 +9,27 @@ function cabecera(actual) {
   document.body.insertAdjacentHTML('afterbegin', `<header><div class="ancho barra">
     <a class="marca" href="index.html"><img src="img/marca/avatar.png" alt=""><span class="logo">ANALOG<br>EDITIONS</span></a>
     <nav>${menu.map(([h, t]) => `<a href="${h}"${h.startsWith(actual) ? ' class="aqui"' : ''}>${t}</a>`).join('')}</nav>
-    <a class="boton mini" href="libros.html">Tienda</a>
+    <div class="acciones">
+      <button type="button" class="boton mini claro" id="compartir" aria-label="Compartir esta página"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m0 0L8 7m4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><span>Compartir</span></button>
+      <a class="boton mini" href="libros.html">Tienda</a>
+    </div>
   </div>
   <div class="ancho movil">${menu.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}</div></header>`);
+  $('compartir').onclick = comparte;
+}
+
+// Abre el menú de compartir del móvil; donde no existe, copia el enlace.
+async function comparte() {
+  const c = document.querySelector('link[rel="canonical"]');
+  const url = (c ? c.href : location.origin + location.pathname) + location.hash;
+  if (navigator.share) {
+    try { await navigator.share({ title: document.title, url }); return; }
+    catch (e) { if (e.name === 'AbortError') return; }
+  }
+  try { await navigator.clipboard.writeText(url); } catch (e) { prompt('Copia este enlace:', url); return; }
+  document.body.insertAdjacentHTML('beforeend', '<div class="copiado" role="status">¡Enlace copiado!</div>');
+  const aviso = document.body.lastElementChild;
+  setTimeout(() => aviso.remove(), 2000);
 }
 
 function pie() {
