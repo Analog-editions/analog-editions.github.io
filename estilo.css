@@ -230,3 +230,8 @@ h3.grupo { font-family: 'Bagel', sans-serif; font-weight: 400; font-size: 1.7rem
 
 /* portada: 5 destacados en una sola fila en pantallas anchas */
 @media (min-width: 1100px) { #fila-destacados { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; } }
+
+.sitio.destacado { border: 2px solid var(--verde, #1b3624); box-shadow: 0 6px 20px rgba(27, 54, 36, .12); grid-column: 1 / -1; }
+.sitio .sello { display: inline-block; background: #1b3624; color: #fff; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; margin-right: 8px; }
+.caja-destacada { background: var(--ivory, #f6f1e7); border: 2px solid #1b3624; border-radius: 20px; padding: 18px 22px; margin: 22px 0; }
+.caja-destacada p { margin: 6px 0; }

@@ -85,9 +85,9 @@ function directorio(max) {
   const pinta = () => {
     const q = $('busca').value.trim().toLowerCase();
     document.querySelectorAll('.filtros button').forEach(x => x.classList.toggle('activo', x.dataset.t === tipo));
-    const lista = DATOS.sitios.filter(s => (!tipo || s.tipo.includes(tipo)) && (!q || (s.nombre + ' ' + s.ciudad + ' ' + s.pais).toLowerCase().includes(q)));
-    $('sitios').innerHTML = lista.slice(0, max || 999).map(s => `<div class="sitio"><span class="lugar">${s.ciudad}</span><br><b>${s.nombre}</b><p>${s.nota}</p>
-      <div class="etqs">${s.tipo.map(t => `<span class="etq ${t}">${NOMBRE[t]}</span>`).join('')}${s.web ? `<a href="${s.web}" target="_blank" rel="noopener nofollow">Web →</a>` : ''}</div></div>`).join('')
+    const lista = [...DATOS.sitios].sort((a, b) => (b.destacado ? 1 : 0) - (a.destacado ? 1 : 0)).filter(s => (!tipo || s.tipo.includes(tipo)) && (!q || (s.nombre + ' ' + s.ciudad + ' ' + s.pais).toLowerCase().includes(q)));
+    $('sitios').innerHTML = lista.slice(0, max || 999).map(s => `<div class="sitio${s.destacado ? ' destacado' : ''}">${s.destacado ? '<span class="sello">Recomendado</span>' : ''}<span class="lugar">${s.ciudad}</span><br><b>${s.nombre}</b><p>${s.nota}</p>
+      <div class="etqs">${s.tipo.map(t => `<span class="etq ${t}">${NOMBRE[t]}</span>`).join('')}${s.web ? `<a href="${s.web}" target="_blank" rel="noopener${s.destacado ? '' : ' nofollow'}">Web →</a>` : ''}</div></div>`).join('')
       || '<p>No tenemos nada todavía en esa zona.</p>';
     const tema = tipo || 'revelar';
     const l = DATOS.libros.find(x => x.img && x.temas.includes(tema)) || DATOS.libros[0];

@@ -202,8 +202,8 @@ const DATOS = {
   // Directorio. tipo: revelar | comprar | reparar (puede llevar varios).
   // 'fuente' es donde se comprobó el 8 dic 2026. Sin 'web' = web oficial aún sin confirmar: no inventar.
   sitios: [
+    { destacado: true, nombre: 'RevelATL (ATL Colormatic)', ciudad: 'Sedaví (Valencia)', pais: 'España', tipo: ['revelar', 'comprar'], nota: 'C/ Séquia Calvera, 32. 35 mm, medio fotograma, 120 y desechables, color C-41 y blanco y negro. Escaneado, copias y tienda. Revelan carretes de toda España por correo.', web: 'https://www.revelatl.es', fuente: 'web propia (14 dic 2026) y datos del laboratorio' },
     { nombre: 'Carmencita Film Lab', ciudad: 'Valencia', pais: 'España', tipo: ['revelar'], nota: 'Revelado, escaneado y copias. Trabaja por correo.', web: 'https://carmencitafilmlab.com', fuente: 'web propia' },
-    { nombre: 'RevelATL (ATL Colormatic)', ciudad: 'Sedaví (Valencia)', pais: 'España', tipo: ['revelar', 'comprar'], nota: 'C/ Séquia Calvera, 32. 35 mm, medio fotograma, 120 y desechables, color C-41 y blanco y negro. Escaneado, copias y tienda. Se puede enviar.', web: 'https://www.revelatl.es', fuente: 'web propia (14 dic 2026) y datos del laboratorio' },
     { nombre: '1826 Film Lab', ciudad: 'Madrid', pais: 'España', tipo: ['revelar'], nota: '35 mm y 120. Calle El Escorial, 14.', web: 'https://1826filmlab.com', fuente: 'directorio TrustLocal' },
     { nombre: 'Lab 35', ciudad: 'Madrid', pais: 'España', tipo: ['revelar'], nota: 'Malasaña. Revelado químico manual, color y blanco y negro.', web: '', fuente: 'guía Neo2' },
     { nombre: 'Sales de Plata', ciudad: 'Madrid', pais: 'España', tipo: ['comprar'], nota: 'Tienda y talleres de fotografía química.', web: '', fuente: 'guía Neo2' },
