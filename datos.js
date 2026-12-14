@@ -54,7 +54,7 @@ const DATOS = {
     cuad('B0HRSL1TJD', 'Contact Sheet Log Book', 'Mark your best frames, roll by roll', 'Cuaderno 6×9 en inglés', 'In English', ['copiar']),
     cuad('B0HSM2VK1Z', 'Film-Logbuch', 'Für analoge Fotografie im Taschenformat', 'Cuaderno de bolsillo en alemán', 'Otros idiomas', ['disparar']),
     cuad('B0HSLWZ25L', 'Carnet de pellicules', 'Photo argentique, format poche', 'Cuaderno de bolsillo en francés', 'Otros idiomas', ['disparar']),
-    { id: 'revelar', titulo: 'REVELAR', sub: 'La guía completa del revelado de película', tipo: 'Guía · 238 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/revelar.jpg', asin: '', estado: 'pronto', temas: ['revelar'] },
+    { id: 'revelar', titulo: 'REVELAR', sub: 'La guía completa del revelado de película', tipo: 'Guía · 238 págs.', cat: 'Manuales y guías', precio: '19,95 €', img: 'img/libros/revelar.jpg', asin: 'B0HV5M3WSP', estado: 'venta', temas: ['revelar'] },
     { id: 'cuarto-oscuro', titulo: 'CUARTO OSCURO', sub: 'La guía de la copia en papel', tipo: 'Guía · 278 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/cuarto-oscuro.jpg', asin: '', estado: 'pronto', temas: ['copiar'] },
     { id: 'exponer', titulo: 'EXPONER', sub: 'Exposición y medición de la luz', tipo: 'Guía · 266 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/exponer.jpg', asin: '', estado: 'pronto', temas: ['disparar'] },
     { id: 'pelicula', titulo: 'PELÍCULA', sub: 'Emulsiones, formatos y conservación', tipo: 'Guía · 270 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/pelicula.jpg', asin: '', estado: 'pronto', temas: ['comprar'] },
