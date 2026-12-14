@@ -227,3 +227,6 @@ h3.grupo { font-family: 'Bagel', sans-serif; font-weight: 400; font-size: 1.7rem
 .articulo .lamina h3 { margin: 0 0 8px; }
 .articulo .lamina p { margin: 0 0 12px; }
 @media (max-width: 700px) { .articulo .lamina { grid-template-columns: 140px minmax(0, 1fr); gap: 16px; } }
+
+/* portada: 5 destacados en una sola fila en pantallas anchas */
+@media (min-width: 1100px) { #fila-destacados { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; } }

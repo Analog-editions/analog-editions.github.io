@@ -46,7 +46,7 @@
 <section id="destacados">
   <div class="ancho">
     <div class="cab">
-      <div><p class="sobre">Lo más pedido</p><h2>Nuestros libros y ropa, a un vistazo</h2></div>
+      <div><p class="sobre">Novedad y lo más pedido</p><h2>Nuestros libros y ropa, a un vistazo</h2></div>
       <a class="boton claro" href="libros.html">Ver todos los libros</a>
     </div>
     <div class="fila" id="fila-destacados"></div>
@@ -197,7 +197,7 @@ $('fila-merch').innerHTML = DATOS.merch.filter(m => m.portada).slice(0, 8).map(t
 $('ver-ropa').textContent = `Ver los ${DATOS.merch.length} artículos`;
 $('atajos-merch').innerHTML = atajos('ropa.html', DATOS.catsMerch, DATOS.merch, 'cat');
 
-const dest = ['analogico', 'B0GVKDLKFF'].map(id => libros.find(l => l.id === id)).filter(Boolean).map(tarjetaLibro);
+const dest = ['clic', 'analogico', 'B0GVKDLKFF'].map(id => libros.find(l => l.id === id)).filter(Boolean).map(tarjetaLibro);
 const prenda = (titulo, tipo) => DATOS.merch.find(m => m.titulo === titulo && m.tipo === tipo);
 dest.push(...[prenda('Expired Film Club', 'Sudadera con capucha'), prenda('Expired Film Club', 'Camiseta negra')].filter(Boolean).map(tarjetaMerch));
 $('fila-destacados').innerHTML = dest.join('');
