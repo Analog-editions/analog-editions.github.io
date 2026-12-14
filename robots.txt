@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://analog-editions.github.io/sitemap.xml
-Sitemap: https://analog-editions.github.io/sitemap-web.xml
+Sitemap: https://analog-editions.com/sitemap.xml
+Sitemap: https://analog-editions.com/sitemap-web.xml

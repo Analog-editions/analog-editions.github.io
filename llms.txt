@@ -5,71 +5,71 @@
 Algunos enlaces a Amazon son de afiliado: la web recibe una comisión por compras que cumplan los requisitos, sin coste extra para el comprador.
 
 ## Guías
-- [Canon Epoca: la cámara de Zendaya que ha disparado su precio](https://analog-editions.github.io/guia-canon-epoca-camara-de-zendaya): actualidad del 14 dic 2026; compacta de 35 mm de 1990 (Photura, Autoboy Jet), precios de segunda mano, qué revisar y alternativas
-- [Lucky Mono 400: el nuevo blanco y negro que se revela en C-41](https://analog-editions.github.io/guia-lucky-mono-400-blanco-y-negro-c41): actualidad del 13 dic 2026; película cromogénica ISO 400 de China Lucky, 35 mm, proceso C-41, solo en China por ahora; alternativa Ilford XP2 Super
-- [QuickSnap blanco y negro de Fujifilm: precio y qué esperar](https://analog-editions.github.io/guia-fujifilm-quicksnap-blanco-y-negro): actualidad del 12 dic 2026; ISO 400, 27 fotos, flash, 23,99 € recomendado, revelado C-41
-- [Kodak vuelve al microfilm en 2027](https://analog-editions.github.io/guia-kodak-vuelve-al-microfilm): actualidad del 11 dic 2026; qué es, qué dice Kodak y qué no cambia para los carretes fotográficos
-- [Mirage Kino y München Kino, las nuevas B/N de Lomography](https://analog-editions.github.io/guia-lomography-mirage-kino-munchen-kino): actualidad del 11 dic 2026; ISO 12 ortocromática e ISO 400 pancromática, precio y revelado.
-- [Qué carrete comprar para empezar](https://analog-editions.github.io/guia-que-carrete-comprar-para-empezar): color o blanco y negro, ISO y exposiciones para el primer carrete.
-- [Cómo revelar un carrete en casa](https://analog-editions.github.io/guia-como-revelar-un-carrete-en-casa): kit, pasos y tiempos a 20 °C de fichas oficiales para el primer carrete en blanco y negro, sin cuarto oscuro.
-- [Dónde revelar carretes en Valencia y en toda España](https://analog-editions.github.io/guia-donde-revelar-carretes-en-espana): laboratorios en Valencia (RevelATL, Carmencita), Madrid, Barcelona y Palma, y qué pedir.
-- [Regla Sunny 16](https://analog-editions.github.io/guia-regla-sunny-16): exponer sin fotómetro, con tabla de diafragmas.
-- [Regalos para un fotógrafo analógico](https://analog-editions.github.io/guia-regalos-para-un-fotografo-analogico): ideas de menos a más.
-- [Carretes caducados](https://analog-editions.github.io/guia-carretes-caducados): cuánta luz de más dar y qué esperar.
-- [Cómo cargar un carrete de 35 mm](https://analog-editions.github.io/guia-como-cargar-un-carrete-de-35-mm): pasos y cómo comprobar que la película engancha.
-- [Cuánto cuesta la fotografía analógica](https://analog-editions.github.io/guia-cuanto-cuesta-la-fotografia-analogica): coste por foto y cómo reducirlo.
-- [Cámaras analógicas para principiantes](https://analog-editions.github.io/guia-camaras-analogicas-para-principiantes): qué elegir y qué revisar en segunda mano.
-- [Cómo llevar un diario de carretes](https://analog-editions.github.io/guia-como-llevar-un-diario-de-carretes): qué apuntar de cada rollo.
-- [Errores comunes al empezar en analógico](https://analog-editions.github.io/guia-errores-comunes-en-fotografia-analogica): fallos típicos y cómo evitarlos.
-- [Formatos de película: 35 mm, 120 y 110](https://analog-editions.github.io/guia-formatos-de-pelicula-35-mm-120-110): tamaño, fotos por carrete y qué elegir.
-- [Cómo escanear negativos en casa](https://analog-editions.github.io/guia-como-escanear-negativos-en-casa): escáner plano, dedicado o reprofotografía.
-- [Cómo guardar negativos y carretes](https://analog-editions.github.io/guia-como-guardar-negativos-y-carretes): frío, seco, oscuro y archivo.
-- [Qué significa el ISO](https://analog-editions.github.io/guia-que-significa-el-iso-en-fotografia-analogica): sensibilidad y cómo elegirlo.
-- [Blanco y negro o color](https://analog-editions.github.io/guia-blanco-y-negro-o-color-que-elegir): qué película elegir.
+- [Canon Epoca: la cámara de Zendaya que ha disparado su precio](https://analog-editions.com/guia-canon-epoca-camara-de-zendaya): actualidad del 14 dic 2026; compacta de 35 mm de 1990 (Photura, Autoboy Jet), precios de segunda mano, qué revisar y alternativas
+- [Lucky Mono 400: el nuevo blanco y negro que se revela en C-41](https://analog-editions.com/guia-lucky-mono-400-blanco-y-negro-c41): actualidad del 13 dic 2026; película cromogénica ISO 400 de China Lucky, 35 mm, proceso C-41, solo en China por ahora; alternativa Ilford XP2 Super
+- [QuickSnap blanco y negro de Fujifilm: precio y qué esperar](https://analog-editions.com/guia-fujifilm-quicksnap-blanco-y-negro): actualidad del 12 dic 2026; ISO 400, 27 fotos, flash, 23,99 € recomendado, revelado C-41
+- [Kodak vuelve al microfilm en 2027](https://analog-editions.com/guia-kodak-vuelve-al-microfilm): actualidad del 11 dic 2026; qué es, qué dice Kodak y qué no cambia para los carretes fotográficos
+- [Mirage Kino y München Kino, las nuevas B/N de Lomography](https://analog-editions.com/guia-lomography-mirage-kino-munchen-kino): actualidad del 11 dic 2026; ISO 12 ortocromática e ISO 400 pancromática, precio y revelado.
+- [Qué carrete comprar para empezar](https://analog-editions.com/guia-que-carrete-comprar-para-empezar): color o blanco y negro, ISO y exposiciones para el primer carrete.
+- [Cómo revelar un carrete en casa](https://analog-editions.com/guia-como-revelar-un-carrete-en-casa): kit, pasos y tiempos a 20 °C de fichas oficiales para el primer carrete en blanco y negro, sin cuarto oscuro.
+- [Dónde revelar carretes en Valencia y en toda España](https://analog-editions.com/guia-donde-revelar-carretes-en-espana): laboratorios en Valencia (RevelATL, Carmencita), Madrid, Barcelona y Palma, y qué pedir.
+- [Regla Sunny 16](https://analog-editions.com/guia-regla-sunny-16): exponer sin fotómetro, con tabla de diafragmas.
+- [Regalos para un fotógrafo analógico](https://analog-editions.com/guia-regalos-para-un-fotografo-analogico): ideas de menos a más.
+- [Carretes caducados](https://analog-editions.com/guia-carretes-caducados): cuánta luz de más dar y qué esperar.
+- [Cómo cargar un carrete de 35 mm](https://analog-editions.com/guia-como-cargar-un-carrete-de-35-mm): pasos y cómo comprobar que la película engancha.
+- [Cuánto cuesta la fotografía analógica](https://analog-editions.com/guia-cuanto-cuesta-la-fotografia-analogica): coste por foto y cómo reducirlo.
+- [Cámaras analógicas para principiantes](https://analog-editions.com/guia-camaras-analogicas-para-principiantes): qué elegir y qué revisar en segunda mano.
+- [Cómo llevar un diario de carretes](https://analog-editions.com/guia-como-llevar-un-diario-de-carretes): qué apuntar de cada rollo.
+- [Errores comunes al empezar en analógico](https://analog-editions.com/guia-errores-comunes-en-fotografia-analogica): fallos típicos y cómo evitarlos.
+- [Formatos de película: 35 mm, 120 y 110](https://analog-editions.com/guia-formatos-de-pelicula-35-mm-120-110): tamaño, fotos por carrete y qué elegir.
+- [Cómo escanear negativos en casa](https://analog-editions.com/guia-como-escanear-negativos-en-casa): escáner plano, dedicado o reprofotografía.
+- [Cómo guardar negativos y carretes](https://analog-editions.com/guia-como-guardar-negativos-y-carretes): frío, seco, oscuro y archivo.
+- [Qué significa el ISO](https://analog-editions.com/guia-que-significa-el-iso-en-fotografia-analogica): sensibilidad y cómo elegirlo.
+- [Blanco y negro o color](https://analog-editions.com/guia-blanco-y-negro-o-color-que-elegir): qué película elegir.
 
 ## Secciones
-- [Libros y cuadernos](https://analog-editions.github.io/libros): manuales y diarios de carretes de Analog Editions.
-- [Equipo y película](https://analog-editions.github.io/equipo): catálogo de cámaras, carretes y material de revelado.
-- [Directorio](https://analog-editions.github.io/directorio): laboratorios, tiendas y talleres en España.
-- [Todas las guías](https://analog-editions.github.io/guias)
+- [Libros y cuadernos](https://analog-editions.com/libros): manuales y diarios de carretes de Analog Editions.
+- [Equipo y película](https://analog-editions.com/equipo): catálogo de cámaras, carretes y material de revelado.
+- [Directorio](https://analog-editions.com/directorio): laboratorios, tiendas y talleres en España.
+- [Todas las guías](https://analog-editions.com/guias)
 
 ## Contacto
 Instagram: https://www.instagram.com/cuadernosanalogicos
 
 ## Fichas de película
-- [Kodak Gold 200](https://analog-editions.github.io/guia-kodak-gold-200): Ficha de la Kodak Gold 200: ISO, tipo, revelado, cuándo usarla y cómo exponerla.
-- [Kodak Ultramax 400](https://analog-editions.github.io/guia-kodak-ultramax-400): Ficha de la Kodak Ultramax 400: ISO 400, color todoterreno para sol, sombra e interiores.
-- [Kodak ColorPlus 200](https://analog-editions.github.io/guia-kodak-colorplus-200): Ficha de la Kodak ColorPlus 200: la película de color más económica de Kodak, ISO 200.
-- [Kodak Portra 400](https://analog-editions.github.io/guia-kodak-portra-400): Ficha de la Kodak Portra 400: película profesional de ISO 400 con tonos de piel suaves.
-- [Kodak Portra 800](https://analog-editions.github.io/guia-kodak-portra-800): Ficha de la Kodak Portra 800: película profesional de ISO 800 para poca luz.
-- [CineStill 800T](https://analog-editions.github.io/guia-cinestill-800t): Ficha de la CineStill 800T: película de ISO 800 equilibrada para luz de tungsteno, de aire cinematográfico.
-- [Ilford HP5 Plus 400](https://analog-editions.github.io/guia-ilford-hp5-plus-400): Ficha de la Ilford HP5 Plus 400: blanco y negro ISO 400, la todoterreno que perdona errores.
-- [Fujifilm 400](https://analog-editions.github.io/guia-fujifilm-400): Ficha de la Fujifilm 400: negativo de color ISO 400 con verdes y azules característicos.
+- [Kodak Gold 200](https://analog-editions.com/guia-kodak-gold-200): Ficha de la Kodak Gold 200: ISO, tipo, revelado, cuándo usarla y cómo exponerla.
+- [Kodak Ultramax 400](https://analog-editions.com/guia-kodak-ultramax-400): Ficha de la Kodak Ultramax 400: ISO 400, color todoterreno para sol, sombra e interiores.
+- [Kodak ColorPlus 200](https://analog-editions.com/guia-kodak-colorplus-200): Ficha de la Kodak ColorPlus 200: la película de color más económica de Kodak, ISO 200.
+- [Kodak Portra 400](https://analog-editions.com/guia-kodak-portra-400): Ficha de la Kodak Portra 400: película profesional de ISO 400 con tonos de piel suaves.
+- [Kodak Portra 800](https://analog-editions.com/guia-kodak-portra-800): Ficha de la Kodak Portra 800: película profesional de ISO 800 para poca luz.
+- [CineStill 800T](https://analog-editions.com/guia-cinestill-800t): Ficha de la CineStill 800T: película de ISO 800 equilibrada para luz de tungsteno, de aire cinematográfico.
+- [Ilford HP5 Plus 400](https://analog-editions.com/guia-ilford-hp5-plus-400): Ficha de la Ilford HP5 Plus 400: blanco y negro ISO 400, la todoterreno que perdona errores.
+- [Fujifilm 400](https://analog-editions.com/guia-fujifilm-400): Ficha de la Fujifilm 400: negativo de color ISO 400 con verdes y azules característicos.
 
 ## Fichas de cámara
-- [Cámara desechable Kodak](https://analog-editions.github.io/guia-kodak-desechable): Ficha de la cámara desechable Kodak: 27 fotos, flash y ningún ajuste. Cómo usarla y qué hacer al acabar.
-- [Kodak Ektar H35](https://analog-editions.github.io/guia-kodak-ektar-h35): Ficha de la Kodak Ektar H35: cámara de medio fotograma con 72 fotos por carrete de 36.
-- [Pentax 17](https://analog-editions.github.io/guia-pentax-17): Ficha de la Pentax 17: cámara de película nueva de medio fotograma, lanzada en 2024.
-- [Kodak Snapic A1](https://analog-editions.github.io/guia-kodak-snapic-a1): Ficha de la Kodak Snapic A1: compacta de película de 35 mm, sencilla y lista para regalar.
-- [Kodak Charmera](https://analog-editions.github.io/guia-kodak-charmera): Ficha de la Kodak Charmera: minicámara digital en formato llavero con aspecto retro de Kodak.
+- [Cámara desechable Kodak](https://analog-editions.com/guia-kodak-desechable): Ficha de la cámara desechable Kodak: 27 fotos, flash y ningún ajuste. Cómo usarla y qué hacer al acabar.
+- [Kodak Ektar H35](https://analog-editions.com/guia-kodak-ektar-h35): Ficha de la Kodak Ektar H35: cámara de medio fotograma con 72 fotos por carrete de 36.
+- [Pentax 17](https://analog-editions.com/guia-pentax-17): Ficha de la Pentax 17: cámara de película nueva de medio fotograma, lanzada en 2024.
+- [Kodak Snapic A1](https://analog-editions.com/guia-kodak-snapic-a1): Ficha de la Kodak Snapic A1: compacta de película de 35 mm, sencilla y lista para regalar.
+- [Kodak Charmera](https://analog-editions.com/guia-kodak-charmera): Ficha de la Kodak Charmera: minicámara digital en formato llavero con aspecto retro de Kodak.
 
 ## Comparativas
-- [Kodak Portra 400 o Kodak Ultramax 400](https://analog-editions.github.io/guia-portra-400-o-ultramax-400): Kodak Portra 400 o Ultramax 400: mismo ISO, distinto carácter y precio. Cuál elegir según lo que fotografíes.
-- [Pentax 17 o Kodak Ektar H35](https://analog-editions.github.io/guia-pentax-17-o-kodak-ektar-h35): Pentax 17 o Kodak Ektar H35: dos cámaras de medio fotograma, una con más control y otra mucho más barata.
-- [Kodak Gold 200 o Kodak ColorPlus 200](https://analog-editions.github.io/guia-kodak-gold-200-o-colorplus-200): Kodak Gold 200 o ColorPlus 200: mismo ISO y misma marca. Qué las diferencia y cuál conviene.
-- [Kodak Ultramax 400 o Fujifilm 400](https://analog-editions.github.io/guia-kodak-ultramax-400-o-fujifilm-400): Kodak Ultramax 400 o Fujifilm 400: dos películas de color de ISO 400 con paletas distintas.
+- [Kodak Portra 400 o Kodak Ultramax 400](https://analog-editions.com/guia-portra-400-o-ultramax-400): Kodak Portra 400 o Ultramax 400: mismo ISO, distinto carácter y precio. Cuál elegir según lo que fotografíes.
+- [Pentax 17 o Kodak Ektar H35](https://analog-editions.com/guia-pentax-17-o-kodak-ektar-h35): Pentax 17 o Kodak Ektar H35: dos cámaras de medio fotograma, una con más control y otra mucho más barata.
+- [Kodak Gold 200 o Kodak ColorPlus 200](https://analog-editions.com/guia-kodak-gold-200-o-colorplus-200): Kodak Gold 200 o ColorPlus 200: mismo ISO y misma marca. Qué las diferencia y cuál conviene.
+- [Kodak Ultramax 400 o Fujifilm 400](https://analog-editions.com/guia-kodak-ultramax-400-o-fujifilm-400): Kodak Ultramax 400 o Fujifilm 400: dos películas de color de ISO 400 con paletas distintas.
 
 ## Instantáneas
-- [Regalar una cámara instantánea](https://analog-editions.github.io/guia-regalar-camara-instantanea-instax-polaroid): Instax Mini o Polaroid, qué película necesita cada una y qué más regalar con la cámara para que funcione desde el primer día.
-- [Instax o Polaroid](https://analog-editions.github.io/guia-instax-o-polaroid): Fujifilm Instax Mini o Polaroid: tamaño de la foto, precio de la película y facilidad de uso para elegir tu primera instantánea.
-- [Polaroid x Pokémon](https://analog-editions.github.io/guia-polaroid-pokemon): La colección Polaroid x Pokémon: cámaras Now y Go con diseños de Poké Ball, Pikachu y Sylveon, y qué película usa cada una.
-- [Pilas de las cámaras instantáneas](https://analog-editions.github.io/guia-pilas-de-las-camaras-instantaneas): Instax Mini y Polaroid: qué pilas o batería usa cada cámara, cómo avisa de que se agota y qué comprar.
-- [Poner la película en una Instax Mini](https://analog-editions.github.io/guia-como-poner-la-pelicula-en-una-instax-mini): Pasos para cargar el cartucho de película en una Instax Mini 12 o 41, qué es la lámina negra y errores que estropean la película.
-- [Poner la película en una Polaroid](https://analog-editions.github.io/guia-como-poner-la-pelicula-en-una-polaroid): Cómo cargar la película i-Type en una Polaroid Now y la película Go en una Polaroid Go, y por qué no son intercambiables.
-- [Foto instantánea en blanco o negra](https://analog-editions.github.io/guia-foto-instantanea-en-blanco-o-negro): Qué hacer si una foto Instax o Polaroid sale blanca, negra u oscura: causas habituales y cómo evitarlo.
-- [Cuidar la película instantánea](https://analog-editions.github.io/guia-como-guardar-y-cuidar-la-pelicula-instantanea): Dónde guardar los cartuchos de película instantánea, qué mirar de la fecha de caducidad y qué evitar.
-- [Compatibilidades Instax Mini](https://analog-editions.github.io/guia-compatibilidades-instax-mini): Qué película, qué pilas y qué funda vale para cada Instax Mini: Mini 12, 41, 40, 13, 11, 99 y modelos antiguos.
-- [Por qué parpadea la luz de la Instax](https://analog-editions.github.io/guia-luz-roja-parpadea-instax): Qué significa que las luces de una Instax Mini parpadeen en rojo o naranja, por qué casi siempre son las pilas y qué hacer.
-- [Fotografía de calle en analógico](https://analog-editions.github.io/guia-fotografia-de-calle-en-analogico): Cámara, objetivo, carrete de ISO 400, enfoque por zonas, exposición, ética y ley en España; con el libro STREET (Analog Editions).
-- [Láminas de fotografía analógica para regalar](https://analog-editions.github.io/guia-laminas-de-fotografia-analogica-para-regalar): Siete láminas para enmarcar, en Redbubble: despiece de una réflex, un objetivo de 50 mm y un carrete de 35 mm (serie Engineering 35 mm), y cuatro patentes de diseño de cámaras de 1937 a 1950.
-- [Fotografía para niños](https://analog-editions.github.io/guia-fotografia-para-ninos): cámara, normas y 10 retos para niños de 8 a 12 años; con el libro ¡CLIC! (Analog Editions).
+- [Regalar una cámara instantánea](https://analog-editions.com/guia-regalar-camara-instantanea-instax-polaroid): Instax Mini o Polaroid, qué película necesita cada una y qué más regalar con la cámara para que funcione desde el primer día.
+- [Instax o Polaroid](https://analog-editions.com/guia-instax-o-polaroid): Fujifilm Instax Mini o Polaroid: tamaño de la foto, precio de la película y facilidad de uso para elegir tu primera instantánea.
+- [Polaroid x Pokémon](https://analog-editions.com/guia-polaroid-pokemon): La colección Polaroid x Pokémon: cámaras Now y Go con diseños de Poké Ball, Pikachu y Sylveon, y qué película usa cada una.
+- [Pilas de las cámaras instantáneas](https://analog-editions.com/guia-pilas-de-las-camaras-instantaneas): Instax Mini y Polaroid: qué pilas o batería usa cada cámara, cómo avisa de que se agota y qué comprar.
+- [Poner la película en una Instax Mini](https://analog-editions.com/guia-como-poner-la-pelicula-en-una-instax-mini): Pasos para cargar el cartucho de película en una Instax Mini 12 o 41, qué es la lámina negra y errores que estropean la película.
+- [Poner la película en una Polaroid](https://analog-editions.com/guia-como-poner-la-pelicula-en-una-polaroid): Cómo cargar la película i-Type en una Polaroid Now y la película Go en una Polaroid Go, y por qué no son intercambiables.
+- [Foto instantánea en blanco o negra](https://analog-editions.com/guia-foto-instantanea-en-blanco-o-negro): Qué hacer si una foto Instax o Polaroid sale blanca, negra u oscura: causas habituales y cómo evitarlo.
+- [Cuidar la película instantánea](https://analog-editions.com/guia-como-guardar-y-cuidar-la-pelicula-instantanea): Dónde guardar los cartuchos de película instantánea, qué mirar de la fecha de caducidad y qué evitar.
+- [Compatibilidades Instax Mini](https://analog-editions.com/guia-compatibilidades-instax-mini): Qué película, qué pilas y qué funda vale para cada Instax Mini: Mini 12, 41, 40, 13, 11, 99 y modelos antiguos.
+- [Por qué parpadea la luz de la Instax](https://analog-editions.com/guia-luz-roja-parpadea-instax): Qué significa que las luces de una Instax Mini parpadeen en rojo o naranja, por qué casi siempre son las pilas y qué hacer.
+- [Fotografía de calle en analógico](https://analog-editions.com/guia-fotografia-de-calle-en-analogico): Cámara, objetivo, carrete de ISO 400, enfoque por zonas, exposición, ética y ley en España; con el libro STREET (Analog Editions).
+- [Láminas de fotografía analógica para regalar](https://analog-editions.com/guia-laminas-de-fotografia-analogica-para-regalar): Siete láminas para enmarcar, en Redbubble: despiece de una réflex, un objetivo de 50 mm y un carrete de 35 mm (serie Engineering 35 mm), y cuatro patentes de diseño de cámaras de 1937 a 1950.
+- [Fotografía para niños](https://analog-editions.com/guia-fotografia-para-ninos): cámara, normas y 10 retos para niños de 8 a 12 años; con el libro ¡CLIC! (Analog Editions).
