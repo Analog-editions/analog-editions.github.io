@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Qué carrete compro? Test de 3 preguntas · Analog Editions</title>
+<meta name="description" content="Test gratis: responde 3 preguntas (color o blanco y negro, qué luz tienes y qué buscas) y te decimos qué carrete de 35 mm comprar, con alternativas para practicar y para dar el salto.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/favicon-192.png">
+<link rel="canonical" href="https://analog-editions.com/recomendador-de-carretes">
+<meta property="og:site_name" content="Analog Editions">
+<meta property="og:locale" content="es_ES">
+<meta property="og:type" content="website">
+<meta property="og:title" content="¿Qué carrete compro? Test de 3 preguntas">
+<meta property="og:description" content="Responde 3 preguntas y te decimos qué carrete de 35 mm comprar, con alternativas para practicar y para dar el salto.">
+<meta property="og:url" content="https://analog-editions.com/recomendador-de-carretes">
+<meta property="og:image" content="https://analog-editions.com/img/fotos/analogico-y-analog.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="estilo.css">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#1b3624"></head>
+<body>
+
+<section class="pagina">
+  <div class="ancho">
+    <p class="migas"><a href="index.html">Inicio</a> › Qué carrete compro</p>
+    <p class="sobre">Test en 3 preguntas</p>
+    <h1>¿Qué carrete te toca?</h1>
+    <p class="intro">Contesta tres preguntas y te enseñamos el carrete de 35 mm que mejor encaja, con una opción para practicar y otra de más categoría. Sin registro, y el resultado se puede compartir.</p>
+    <p class="aviso arriba">Enlaces de afiliado: en calidad de Afiliado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
+
+    <div class="test" id="test">
+      <div class="progreso" id="progreso"></div>
+      <div id="paso"></div>
+    </div>
+    <div id="resultado" hidden></div>
+
+    <p class="nota-test">Los precios cambian a diario: mira el actual en Amazon. Todos los carretes de este test son de 35 mm, el formato de la mayoría de las cámaras. Para 120, instantánea o diapositiva, mira el <a href="equipo.html">equipo recomendado</a>. ¿Todavía no tienes cámara? Empieza por <a href="guia-camaras-analogicas-para-principiantes.html">qué cámara analógica comprar</a>.</p>
+  </div>
+</section>
+
+<script src="datos.js"></script>
+<script src="catalogo.js"></script>
+<script src="fotos.js"></script>
+<script src="comun.js"></script>
+<script>
+cabecera('recomendador');
+
+const PREGUNTAS = [
+  { id: 'tipo', texto: '¿Color o blanco y negro?', op: [['color', '🎨', 'Color'], ['byn', '⚫', 'Blanco y negro']] },
+  { id: 'luz', texto: '¿Con qué luz vas a disparar sobre todo?', op: [['sol', '☀️', 'Mucha luz', 'Exterior, día de sol'], ['mixto', '⛅', 'De todo un poco', 'Sol, nubes, sombra'], ['poca', '🌙', 'Poca luz', 'Interior, atardecer, noche']] },
+  { id: 'nivel', texto: '¿Qué buscas?', op: [['barato', '🎞️', 'Practicar', 'Disparar mucho y aprender'], ['medio', '⚖️', 'Equilibrio', 'Buen resultado sin complicarte'], ['top', '⭐', 'Dar el salto', 'Película de más categoría']] },
+];
+// Un carrete por casilla (título exacto de datos.js): [gastar poco, equilibrio, lo mejor].
+const CARRETES = {
+  'color-sol':    ['Kodak ColorPlus 200 · pack de 3', 'Kodak Gold 200', 'Kodak Ektar 100'],
+  'color-mixto':  ['Kodak Ultramax 400 · pack de 3', 'Fujifilm 400', 'Kodak Portra 400'],
+  'color-poca':   ['Lomography Color Negative 800', 'Kodak Ultramax 400 · pack de 3', 'Kodak Portra 800'],
+  'byn-sol':      ['Fomapan 100 · pack de 3', 'Ilford FP4 Plus 125 · 24 exp.', 'Ilford Delta 100'],
+  'byn-mixto':    ['Kentmere Pan 400', 'Ilford HP5 Plus 400 · pack de 2', 'Kodak Tri-X 400'],
+  'byn-poca':     ['Fomapan 400', 'Ilford HP5 Plus 400 · pack de 2', 'Ilford Delta 3200 · pack de 2'],
+};
+const RAZON = {
+  sol: 'Con mucha luz no hace falta una película muy sensible: una de ISO bajo da más detalle y menos grano.',
+  mixto: 'Para todo un poco, ISO 400 es la opción segura: aguanta sol, nubes y sombra sin cambiar de carrete.',
+  poca: 'Con poca luz necesitas más sensibilidad: de ISO 400 hacia arriba, y cuanto menos luz, más ISO.',
+};
+const NIVEL = ['barato', 'medio', 'top'];
+const ETIQ = { barato: 'Para practicar', medio: 'Para el día a día', top: 'Para dar el salto' };
+const resp = {};
+const prod = t => DATOS.equipo.find(p => p.titulo === t);
+
+function pinta(i) {
+  const q = PREGUNTAS[i];
+  $('progreso').innerHTML = PREGUNTAS.map((_, k) => `<i class="${k <= i ? 'hecho' : ''}"></i>`).join('') + `<span>Pregunta ${i + 1} de ${PREGUNTAS.length}</span>`;
+  $('paso').innerHTML = `<h2>${q.texto}</h2><div class="opciones n${q.op.length}">${q.op.map(([v, ico, t, s]) => `<button type="button" data-v="${v}"><i>${ico}</i><b>${t}</b>${s ? `<span>${s}</span>` : ''}</button>`).join('')}</div>${i ? '<button type="button" class="atras" id="atras">← Volver</button>' : ''}`;
+  $('paso').querySelectorAll('.opciones button').forEach(b => b.onclick = () => { resp[q.id] = b.dataset.v; i + 1 < PREGUNTAS.length ? pinta(i + 1) : resultado(); });
+  if (i) $('atras').onclick = () => pinta(i - 1);
+  $('test').hidden = false; $('resultado').hidden = true;
+}
+
+function resultado() {
+  const clave = `${resp.tipo}-${resp.luz}`, k = NIVEL.indexOf(resp.nivel);
+  history.replaceState(null, '', `#${clave}-${resp.nivel}`);
+  const orden = [k, ...[0, 1, 2].filter(n => n !== k)];
+  const tarjetas = orden.map((n, j) => {
+    const p = prod(CARRETES[clave][n]);
+    return `<div class="op${j ? '' : ' principal'}"><span class="etq-op">${j ? ETIQ[NIVEL[n]] : 'Tu carrete'}</span>${tarjetaEquipo(p)}</div>`;
+  }).join('');
+  const p0 = prod(CARRETES[clave][k]);
+  $('test').hidden = true;
+  $('resultado').hidden = false;
+  $('resultado').innerHTML = `<p class="sobre">Tu resultado</p><h2>${p0.titulo}</h2>
+    <p class="intro">${p0.frase} ${RAZON[resp.luz]}</p>
+    <div class="resultados">${tarjetas}</div>
+    <div class="acciones-res"><button type="button" class="boton" id="res-comparte">Comparte tu resultado</button><button type="button" class="boton claro" id="res-otra">Repetir el test</button></div>
+    <div class="panel salvia res-libro">
+      <div><p class="sobre">Después de disparar</p><h3>Apunta cada carrete para aprender más rápido</h3><p>Película, ISO, cámara, luz y resultado de cada carrete en el mismo sitio: así sabes qué funcionó. Es nuestro <a href="libros.html">Diario de Carretes</a>.</p></div>
+      <div class="fila uno">${tarjetaLibro(DATOS.libros.find(l => l.id === 'B0GVKDLKFF'))}</div>
+    </div>
+    <p class="nota-test">¿Dudas con la primera vez? Lee <a href="guia-que-carrete-comprar-para-empezar.html">qué carrete comprar para empezar</a> y <a href="guia-como-cargar-un-carrete-de-35-mm.html">cómo cargarlo en la cámara</a>.</p>`;
+  $('res-comparte').onclick = comparte;
+  $('res-otra').onclick = () => { history.replaceState(null, '', location.pathname); pinta(0); scrollTo({ top: 0 }); };
+  $('resultado').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+// Si llega con un resultado en la dirección (#color-sol-medio), lo enseña directamente.
+const m = location.hash.slice(1).match(/^(color|byn)-(sol|mixto|poca)-(barato|medio|top)$/);
+if (m) { [resp.tipo, resp.luz, resp.nivel] = m.slice(1); resultado(); } else pinta(0);
+pie();
+</script>
+</body>
+</html>

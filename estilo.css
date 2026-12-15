@@ -252,3 +252,46 @@ h3.grupo { font-family: 'Bagel', sans-serif; font-weight: 400; font-size: 1.7rem
   .barra #compartir { padding: 7px 9px; }
 }
 .copiado { position: fixed; left: 50%; bottom: 80px; transform: translateX(-50%); z-index: 60; background: var(--forest); color: var(--ivory); font-weight: 600; font-size: .9rem; white-space: nowrap; padding: 11px 20px; border-radius: 999px; }
+
+/* recomendador de carretes */
+.test { background: #fff; border-radius: 36px; padding: 40px; border: 1px solid rgba(27, 54, 36, .08); margin: 8px 0 18px; }
+.progreso { display: flex; align-items: center; gap: 8px; margin-bottom: 22px; font-size: .82rem; font-weight: 600; }
+.progreso i { width: 44px; height: 8px; border-radius: 99px; background: var(--sage-suave); }
+.progreso i.hecho { background: var(--forest); }
+.progreso span { margin-left: 8px; opacity: .65; }
+.test h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); margin-bottom: 22px; }
+.opciones { display: grid; gap: 14px; }
+.opciones.n2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.opciones.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.opciones button { font: inherit; text-align: left; cursor: pointer; background: var(--ivory); border: 2px solid rgba(27, 54, 36, .14); border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 4px; color: inherit; transition: transform .15s, border-color .15s, background .15s; }
+.opciones button:hover { transform: translateY(-3px); border-color: var(--forest); background: var(--sage-suave); }
+.opciones button i { font-style: normal; font-size: 1.9rem; }
+.opciones button b { font-size: 1.1rem; }
+.opciones button span { font-size: .88rem; opacity: .7; }
+.atras { font: inherit; background: none; border: 0; cursor: pointer; margin-top: 18px; font-weight: 600; opacity: .7; padding: 6px 0; color: inherit; }
+#resultado h2 { font-size: clamp(1.9rem, 4vw, 3rem); margin-bottom: 4px; }
+.resultados { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin: 24px 0 8px; align-items: stretch; }
+.op { display: flex; flex-direction: column; gap: 8px; }
+.op .tarjeta { flex: 1; }
+.op.principal .tarjeta { border: 3px solid var(--forest); }
+.etq-op { font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .7; }
+.op.principal .etq-op { opacity: 1; color: var(--rojo); }
+.acciones-res { display: flex; gap: 12px; flex-wrap: wrap; margin: 22px 0 36px; }
+.acciones-res button { font: inherit; cursor: pointer; }
+.res-libro { margin-top: 10px; }
+.res-libro .fila.uno { grid-template-columns: minmax(0, 260px); }
+.nota-test { margin-top: 26px; font-size: .92rem; opacity: .8; max-width: 44em; }
+.nota-test a { font-weight: 600; }
+@media (max-width: 900px) {
+  .test { padding: 24px 18px; border-radius: 28px; }
+  .opciones.n3, .opciones.n2 { grid-template-columns: minmax(0, 1fr); }
+  .opciones button { padding: 16px 18px; }
+  .resultados { grid-template-columns: minmax(0, 1fr); }
+  .op .tarjeta .marco { aspect-ratio: 16 / 9; }
+  .res-libro .fila.uno { grid-template-columns: minmax(0, 1fr); }
+}
+
+.test-panel { grid-template-columns: 1fr auto; padding: 36px 44px; }
+#test-carrete { padding-top: 0; }
+@media (max-width: 900px) { .test-panel { grid-template-columns: minmax(0, 1fr); padding: 26px 22px; gap: 18px; } }
+#resultado { scroll-margin-top: 90px; }
