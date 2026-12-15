@@ -295,3 +295,39 @@ h3.grupo { font-family: 'Bagel', sans-serif; font-weight: 400; font-size: 1.7rem
 #test-carrete { padding-top: 0; }
 @media (max-width: 900px) { .test-panel { grid-template-columns: minmax(0, 1fr); padding: 26px 22px; gap: 18px; } }
 #resultado { scroll-margin-top: 90px; }
+
+/* portada: tres baldas de venta, juntas */
+.balda { padding-top: 30px; scroll-margin-top: 80px; }
+.balda:first-of-type { padding-top: 18px; }
+.balda .cab { flex-direction: row; align-items: baseline; margin-bottom: 10px; }
+.balda h2 { font-size: clamp(1.4rem, 2.6vw, 2rem); }
+.balda .cab a { font-weight: 600; font-size: .88rem; white-space: nowrap; }
+.balda .fila { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc((100% - 70px) / 6); gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 4px 0 10px; }
+.balda .tarjeta { padding: 9px 9px 12px; border-radius: 18px; scroll-snap-align: start; min-width: 0; }
+.balda .tarjeta .marco { margin-bottom: 8px; border-radius: 12px; padding: 10px; }
+.balda .tarjeta p, .balda .tarjeta small { display: none; }
+.balda .tarjeta b { font-size: .9rem; flex: 1; }
+.balda .tarjeta .pie { flex-direction: column; align-items: stretch; margin-top: 8px; gap: 6px; }
+.balda .tarjeta .pie > span:empty { display: none; }
+.balda .tarjeta .boton.mini { justify-content: center; font-size: .74rem; padding: 7px 6px; }
+.balda .aviso { margin-top: 4px; }
+.accesos { margin-top: 44px; }
+.hero .ancho { padding: 18px 0 14px; }
+.hero h1 { font-size: clamp(2.1rem, 3.6vw, 3.1rem); }
+.hero p.lema { margin: 10px 0 16px; }
+.escena { max-width: 270px; }
+@media (max-width: 900px) {
+  .balda { padding-top: 22px; }
+  .balda .cab { flex-direction: row; align-items: baseline; }
+  .balda .fila { grid-template-columns: none; grid-auto-columns: 42%; gap: 10px; }
+  .hero .ancho { padding: 14px 0 8px; }
+  .hero h1 { font-size: 1.9rem; }
+  .hero p.lema { display: none; }
+  .hero .botones { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-top: 14px; }
+  .hero .botones .boton { padding: 8px 14px; font-size: .84rem; white-space: nowrap; }
+}
+.balda .tarjeta .marco:not(.lleno) img { inset: 8px; width: calc(100% - 16px); height: calc(100% - 16px); }
+.balda .chapa { font-size: .6rem; padding: 3px 8px; top: 6px; left: 6px; }
+.hero .botones .boton { padding: 10px 18px; font-size: .9rem; }
+.balda .tarjeta .boton.mini { white-space: normal; text-align: center; line-height: 1.2; }
+@media (max-width: 900px) { .balda h2 { font-size: 1.25rem; } .balda .cab { gap: 8px; } }
