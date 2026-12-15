@@ -331,3 +331,4 @@ h3.grupo { font-family: 'Bagel', sans-serif; font-weight: 400; font-size: 1.7rem
 .hero .botones .boton { padding: 10px 18px; font-size: .9rem; }
 .balda .tarjeta .boton.mini { white-space: normal; text-align: center; line-height: 1.2; }
 @media (max-width: 900px) { .balda h2 { font-size: 1.25rem; } .balda .cab { gap: 8px; } }
+#test-carrete { padding-top: 32px; }
