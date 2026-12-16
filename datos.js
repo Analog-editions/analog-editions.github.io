@@ -163,6 +163,9 @@ const DATOS = {
     { titulo: 'Kodak Ektar H35 + carrete', frase: 'La H35 lista para regalar.', grupo: 'Cámaras', marca: 'Kodak', corto: 'H35 + film', dato: 'Regalo', tono: 'sage', asin: 'B0CNXKL5VD' },
     { titulo: 'Pentax 17', frase: 'Una cámara de película nueva, de 2024.', grupo: 'Cámaras', img: 'img/equipo/pentax-17.jpg', asin: 'B0D7C35JK7' },
     { titulo: 'Kodak Snapic A1', frase: 'Compacta de película, lista para regalar.', grupo: 'Cámaras', img: 'img/equipo/kodak-snapic-a1.jpg', asin: 'B0G1XVRB9X' },
+    { titulo: 'Instax Mini 13', frase: 'Disparas y la foto sale en el momento.', grupo: 'Cámaras', img: 'img/equipo/instax-mini-13.jpg', asin: 'B0H15N426K' },
+    { titulo: 'Kodak EC35', frase: 'Reutilizable de 35 mm, con tapa deslizante y flash.', grupo: 'Cámaras', img: 'img/equipo/kodak-ec35.jpg', asin: 'B0H3TS7N62' },
+    { titulo: 'Kodak SlideTag', frase: 'Llavero con foto, no es una cámara. Diseño sorpresa.', grupo: 'Cámaras', img: 'img/equipo/kodak-slidetag.jpg', asin: 'B0HLDJS9LV' },
     { titulo: 'Kodak Charmera', frase: 'La minicámara llavero.', grupo: 'Cámaras', img: 'img/equipo/kodak-charmera.jpg', asin: 'B0FKBDT8FR' },
     { titulo: 'Desechable Ilford HP5', frase: 'De un solo uso, en blanco y negro.', grupo: 'Cámaras', marca: 'Ilford', corto: 'HP5 un uso', dato: 'B/N', tono: 'byn', asin: 'B00AKTSQ98' },
     { titulo: "Lomo'Instant + 3 lentes", frase: 'Instantánea creativa.', grupo: 'Cámaras', marca: 'Lomography', corto: "Lomo'Instant", dato: 'Instantánea', tono: 'sage', asin: 'B00QJ1AGG2' },
@@ -191,7 +194,7 @@ const DATOS = {
     { titulo: 'Termómetro de laboratorio', frase: '20 °C exactos: la temperatura manda.', grupo: 'Revelar en casa', marca: 'Accesorio', corto: 'Termómetro', dato: '20 °C', tono: 'sage', q: 'termometro revelado fotografia' },
     { titulo: 'Pinzas para negativos', frase: 'Con peso, para que sequen rectos.', grupo: 'Revelar en casa', marca: 'Accesorio', corto: 'Pinzas', dato: 'Secado', tono: 'sage', q: 'pinzas pelicula revelado secado' },
 
-    { titulo: 'Kodak Slide N Scan', frase: 'Del negativo a la tarjeta, sin ordenador.', grupo: 'Escanear y archivar', marca: 'Kodak', corto: 'Slide N Scan', dato: 'Escáner', tono: 'color', asin: 'B084NVRHYQ' },
+    { titulo: 'Kodak Slide N Scan', frase: 'Del negativo a la tarjeta, sin ordenador.', grupo: 'Escanear y archivar', marca: 'Kodak', corto: 'Slide N Scan', dato: 'Escáner', tono: 'color', img: 'img/equipo/kodak-slide-n-scan.jpg', asin: 'B084NVRHYQ' },
     { titulo: 'Plustek OpticFilm 8100', frase: 'El escáner serio para 35 mm.', grupo: 'Escanear y archivar', marca: 'Plustek', corto: 'OpticFilm 8100', dato: '7200 ppp', tono: 'sage', asin: 'B0074H6NLC' },
     { titulo: 'Plustek OpticFilm 135i', frase: 'Escanea tiras enteras.', grupo: 'Escanear y archivar', marca: 'Plustek', corto: 'OpticFilm 135i', dato: 'Escáner', tono: 'sage', asin: 'B07ZXZRR24' },
     { titulo: 'Fundas para negativos', frase: 'Los negativos duran décadas si se guardan bien.', grupo: 'Escanear y archivar', marca: 'Archivo', corto: 'Fundas', dato: '35 mm', tono: 'sage', q: 'fundas negativos 35mm' },
