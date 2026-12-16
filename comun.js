@@ -40,7 +40,7 @@ function pie() {
   </div></div>
   <footer><div class="ancho">
     <div class="cols">
-      <div><span class="logo" style="font-size:1.7rem">ANALOG<br>EDITIONS</span><p style="margin-top:12px;opacity:.75">Libros, cuadernos y recursos de fotografía analógica. Hecho en Mallorca.</p></div>
+      <div><span class="logo" style="font-size:1.7rem">ANALOG<br>EDITIONS</span><p style="margin-top:12px;opacity:.75">Libros, cuadernos y recursos de fotografía analógica.</p></div>
       <div><h4>Tienda</h4><a href="libros.html">Libros y cuadernos</a><a href="equipo.html">Equipo recomendado</a><a href="ropa.html">Ropa y regalos</a><a href="guias.html">Guías</a></div>
       <div><h4>Directorio</h4><a href="directorio.html#revelar">Dónde revelar</a><a href="directorio.html#comprar">Tiendas</a><a href="directorio.html#reparar">Talleres de reparación</a></div>
       <div><h4>Síguenos</h4><a href="${E.instagram}" target="_blank" rel="noopener">Instagram</a><a href="${E.pinterest}" target="_blank" rel="noopener">Pinterest</a><a href="${E.newsletter}" target="_blank" rel="noopener">Newsletter</a></div>
