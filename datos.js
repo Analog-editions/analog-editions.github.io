@@ -8,7 +8,7 @@ const busca = q => `https://www.amazon.es/s?k=${encodeURIComponent(q)}&tag=${TAG
 const rb = id => `https://www.redbubble.com/shop/ap/${id}`;
 const rbi = (tipo, slug, id, cod) => `https://www.redbubble.com/es/i/${tipo}/${slug}-de-ANALOGEDITIONS/${id}/${cod}`;
 // Cuaderno ya publicado: la portada se llama como su ASIN.
-const cuad = (asin, titulo, sub, tipo, cat, temas, precio = '') => ({ id: asin, titulo, sub, tipo, cat, temas, precio, asin, img: `img/libros/${asin}.jpg`, estado: 'venta' });
+const cuad = (asin, titulo, sub, tipo, cat, temas, precio = '', idioma = 'es') => ({ id: asin, titulo, sub, tipo, cat, temas, precio, asin, img: `img/libros/${asin}.jpg`, estado: 'venta', idioma });
 
 const DATOS = {
   enlaces: {
@@ -25,10 +25,12 @@ const DATOS = {
   catsLibros: ['Manuales y guías', 'Diarios de carretes', 'Cuadernos de laboratorio', 'In English', 'Otros idiomas'],
 
   // estado: 'venta' (en Amazon) o 'pronto' (terminado, sin subir a KDP: sin enlace). chapa: etiqueta sobre la portada.
+  // idioma: es | en | de | fr (datos en libros-por-idioma.md). Cada versión de la web enseña primero los de su idioma.
+  // En la versión inglesa, los que no son en español enlazan a su tienda (amazon.com, .de, .fr) sin etiqueta de afiliado; 'asinCom' es la tapa blanda en Amazon.com.
   libros: [
-    { id: 'analogico', titulo: 'ANALÓGICO', sub: 'La biblia de la fotografía analógica', tipo: 'Manual · 286 págs.', cat: 'Manuales y guías', precio: 'desde 22,95 €', img: 'img/libros/analogico.jpg', asin: 'B0HT8Y822W', estado: 'venta', chapa: 'Top ventas', temas: ['general'] },
-    { id: 'street', titulo: 'STREET', sub: 'Fotografía de calle en película: historia, oficio y memoria', tipo: 'Guía · 254 págs.', cat: 'Manuales y guías', precio: 'desde 19,95 €', img: 'img/libros/street.jpg', asin: 'B0HVVJXBWX', estado: 'venta', temas: ['general'] },
-    { id: 'analog-en', titulo: 'ANALOG', sub: 'The Film Photography Bible', tipo: 'Manual en inglés · 280 págs.', cat: 'In English', precio: '29,99 €', img: 'img/libros/analog-en.jpg', asin: 'B0HT93SB9H', estado: 'venta', temas: ['general'] },
+    { id: 'analogico', titulo: 'ANALÓGICO', sub: 'La biblia de la fotografía analógica', tipo: 'Manual · 286 págs.', cat: 'Manuales y guías', precio: 'desde 22,95 €', img: 'img/libros/analogico.jpg', asin: 'B0HT8Y822W', estado: 'venta', chapa: 'Top ventas', idioma: 'es', temas: ['general'] },
+    { id: 'street', titulo: 'STREET', sub: 'Fotografía de calle en película: historia, oficio y memoria', tipo: 'Guía · 254 págs.', cat: 'Manuales y guías', precio: 'desde 19,95 €', img: 'img/libros/street.jpg', asin: 'B0HVVJXBWX', estado: 'venta', idioma: 'es', temas: ['general'] },
+    { id: 'analog-en', titulo: 'ANALOG', sub: 'The Film Photography Bible', tipo: 'Manual en inglés · 280 págs.', cat: 'In English', precio: '29,99 €', img: 'img/libros/analog-en.jpg', asin: 'B0HT93SB9H', estado: 'venta', idioma: 'en', asinCom: 'B0HT93Q24L', temas: ['general'] },
     { ...cuad('B0GVKDLKFF', 'Diario de Carretes', 'Película, ISO, cámara, luz y resultados de cada carrete', 'Cuaderno 6×9 · 200 págs.', 'Diarios de carretes', ['disparar'], '12,00 €'), chapa: 'Top ventas' },
     cuad('B0GJF2DB3V', 'Diario de Carretes', 'Edición roja', 'Cuaderno 6×9', 'Diarios de carretes', ['disparar']),
     cuad('B0GJMTXWSC', 'Diario de Carretes', 'Edición 35 mm', 'Cuaderno 6×9', 'Diarios de carretes', ['disparar']),
@@ -36,7 +38,7 @@ const DATOS = {
     cuad('B0GVSXWJ19', 'Diario de Carretes: Registro', 'Edición naranja', 'Cuaderno 6×9', 'Diarios de carretes', ['disparar']),
     cuad('B0GVKLVTRP', 'Diario de Carretes: Registro', 'Edición azul', 'Cuaderno 6×9', 'Diarios de carretes', ['disparar']),
     cuad('B0HQ7BBQHW', 'Diario de Carretes de Bolsillo', 'Pequeño, para la bolsa de la cámara', 'Cuaderno de bolsillo', 'Diarios de carretes', ['disparar']),
-    { id: 'diario-bolsillo', titulo: 'Diario de Carretes de Bolsillo', sub: 'El mismo registro, en 4×6', tipo: 'Cuaderno de bolsillo 4×6', cat: 'Diarios de carretes', precio: '9,99 €', img: 'img/libros/B0HQ1T2HWX.jpg', asin: 'B0HQ1T2HWX', estado: 'venta', temas: ['disparar'] },
+    { id: 'diario-bolsillo', titulo: 'Diario de Carretes de Bolsillo', sub: 'El mismo registro, en 4×6', tipo: 'Cuaderno de bolsillo 4×6', cat: 'Diarios de carretes', precio: '9,99 €', img: 'img/libros/B0HQ1T2HWX.jpg', asin: 'B0HQ1T2HWX', estado: 'venta', idioma: 'es', temas: ['disparar'] },
     cuad('B0GKV26WL3', 'Diario de Fotografía Analógica', 'Cada carrete y cada sesión, disparo a disparo', 'Cuaderno 6×9', 'Diarios de carretes', ['disparar']),
     cuad('B0GKV9X8TS', 'Diario de Fotografía Analógica', 'Edición azul', 'Cuaderno 6×9', 'Diarios de carretes', ['disparar']),
     cuad('B0GKVB7PH1', 'Diario de Fotografía Analógica', 'Edición hoja de contactos', 'Cuaderno 6×9', 'Diarios de carretes', ['disparar']),
@@ -48,18 +50,18 @@ const DATOS = {
     cuad('B0GVKJCZ7Z', 'Libro de Revelados Analógicos', 'Edición 20 °C', 'Cuaderno 6×9', 'Cuadernos de laboratorio', ['revelar']),
     cuad('B0GM8GM25W', 'Cuaderno de Pruebas Analógicas', 'Tiras de prueba, tiempos, papel y filtros', 'Cuaderno 6×9', 'Cuadernos de laboratorio', ['copiar']),
     cuad('B0GM85VQ22', 'Diario de Laboratorio Analógico', 'Químicos, diluciones y resultados de cada sesión', 'Cuaderno 6×9', 'Cuadernos de laboratorio', ['copiar']),
-    cuad('B0HQX67M1Q', 'Film Photography Log Book', 'Roll by roll, for 35mm and 120', 'Cuaderno 6×9 en inglés', 'In English', ['disparar']),
-    cuad('B0HQXJCM11', 'Pocket Film Photography Log Book', 'Pocket size, for your camera bag', 'Cuaderno de bolsillo en inglés', 'In English', ['disparar']),
-    cuad('B0HRSJC1PS', 'Darkroom Print Log Book', 'Every print: test strips, times, paper and filters', 'Cuaderno 6×9 en inglés', 'In English', ['copiar']),
-    cuad('B0HRSL1TJD', 'Contact Sheet Log Book', 'Mark your best frames, roll by roll', 'Cuaderno 6×9 en inglés', 'In English', ['copiar']),
-    cuad('B0HSM2VK1Z', 'Film-Logbuch', 'Für analoge Fotografie im Taschenformat', 'Cuaderno de bolsillo en alemán', 'Otros idiomas', ['disparar']),
-    cuad('B0HSLWZ25L', 'Carnet de pellicules', 'Photo argentique, format poche', 'Cuaderno de bolsillo en francés', 'Otros idiomas', ['disparar']),
-    { id: 'revelar', titulo: 'REVELAR', sub: 'La guía completa del revelado de película', tipo: 'Guía · 238 págs.', cat: 'Manuales y guías', precio: '19,95 €', img: 'img/libros/revelar.jpg', asin: 'B0HV5M3WSP', estado: 'venta', temas: ['revelar'] },
-    { id: 'cuarto-oscuro', titulo: 'CUARTO OSCURO', sub: 'La guía de la copia en papel', tipo: 'Guía · 278 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/cuarto-oscuro.jpg', asin: '', estado: 'pronto', temas: ['copiar'] },
-    { id: 'exponer', titulo: 'EXPONER', sub: 'Exposición y medición de la luz', tipo: 'Guía · 266 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/exponer.jpg', asin: '', estado: 'pronto', temas: ['disparar'] },
-    { id: 'pelicula', titulo: 'PELÍCULA', sub: 'Emulsiones, formatos y conservación', tipo: 'Guía · 270 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/pelicula.jpg', asin: '', estado: 'pronto', temas: ['comprar'] },
-    { id: 'camaras', titulo: 'CÁMARAS', sub: 'Cómo funcionan, cómo comprarlas y cuidarlas', tipo: 'Guía · 288 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/camaras.jpg', asin: '', estado: 'pronto', temas: ['reparar', 'comprar'] },
-    { id: 'clic', titulo: '¡CLIC!', sub: 'Fotografía para niños de 8 a 12 años', tipo: 'Libro infantil · 108 págs.', cat: 'Manuales y guías', precio: '12,95 €', img: 'img/libros/clic.jpg', asin: 'B0HVY3W85T', estado: 'venta', chapa: 'Nuevo', temas: ['general'] },
+    cuad('B0HQX67M1Q', 'Film Photography Log Book', 'Roll by roll, for 35mm and 120', 'Cuaderno 6×9 en inglés', 'In English', ['disparar'], '', 'en'),
+    cuad('B0HQXJCM11', 'Pocket Film Photography Log Book', 'Pocket size, for your camera bag', 'Cuaderno de bolsillo en inglés', 'In English', ['disparar'], '', 'en'),
+    cuad('B0HRSJC1PS', 'Darkroom Print Log Book', 'Every print: test strips, times, paper and filters', 'Cuaderno 6×9 en inglés', 'In English', ['copiar'], '', 'en'),
+    cuad('B0HRSL1TJD', 'Contact Sheet Log Book', 'Mark your best frames, roll by roll', 'Cuaderno 6×9 en inglés', 'In English', ['copiar'], '', 'en'),
+    cuad('B0HSM2VK1Z', 'Film-Logbuch', 'Für analoge Fotografie im Taschenformat', 'Cuaderno de bolsillo en alemán', 'Otros idiomas', ['disparar'], '', 'de'),
+    cuad('B0HSLWZ25L', 'Carnet de pellicules', 'Photo argentique, format poche', 'Cuaderno de bolsillo en francés', 'Otros idiomas', ['disparar'], '', 'fr'),
+    { id: 'revelar', titulo: 'REVELAR', sub: 'La guía completa del revelado de película', tipo: 'Guía · 238 págs.', cat: 'Manuales y guías', precio: '19,95 €', img: 'img/libros/revelar.jpg', asin: 'B0HV5M3WSP', estado: 'venta', idioma: 'es', temas: ['revelar'] },
+    { id: 'cuarto-oscuro', titulo: 'CUARTO OSCURO', sub: 'La guía de la copia en papel', tipo: 'Guía · 278 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/cuarto-oscuro.jpg', asin: '', estado: 'pronto', idioma: 'es', temas: ['copiar'] },
+    { id: 'exponer', titulo: 'EXPONER', sub: 'Exposición y medición de la luz', tipo: 'Guía · 266 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/exponer.jpg', asin: '', estado: 'pronto', idioma: 'es', temas: ['disparar'] },
+    { id: 'pelicula', titulo: 'PELÍCULA', sub: 'Emulsiones, formatos y conservación', tipo: 'Guía · 270 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/pelicula.jpg', asin: '', estado: 'pronto', idioma: 'es', temas: ['comprar'] },
+    { id: 'camaras', titulo: 'CÁMARAS', sub: 'Cómo funcionan, cómo comprarlas y cuidarlas', tipo: 'Guía · 288 págs.', cat: 'Manuales y guías', precio: '', img: 'img/libros/camaras.jpg', asin: '', estado: 'pronto', idioma: 'es', temas: ['reparar', 'comprar'] },
+    { id: 'clic', titulo: '¡CLIC!', sub: 'Fotografía para niños de 8 a 12 años', tipo: 'Libro infantil · 108 págs.', cat: 'Manuales y guías', precio: '12,95 €', img: 'img/libros/clic.jpg', asin: 'B0HVY3W85T', estado: 'venta', chapa: 'Nuevo', idioma: 'es', temas: ['general'] },
   ],
 
   // Ropa y regalos: Redbubble (tienda ANALOGEDITIONS). Diseños en inglés. Los 6 primeros de cada categoría con 'portada: true' salen en la portada.

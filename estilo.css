@@ -332,3 +332,11 @@ h3.grupo { font-family: 'Bagel', sans-serif; font-weight: 400; font-size: 1.7rem
 .balda .tarjeta .boton.mini { white-space: normal; text-align: center; line-height: 1.2; }
 @media (max-width: 900px) { .balda h2 { font-size: 1.25rem; } .balda .cab { gap: 8px; } }
 #test-carrete { padding-top: 32px; }
+/* Selector de idioma ES | EN de la cabecera (19 dic 2026) */
+.idioma { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: .84rem; white-space: nowrap; }
+.idioma a { text-decoration: none; opacity: .55; }
+.idioma a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+.idioma i { font-style: normal; opacity: .3; }
+@media (max-width: 420px) { .idioma { font-size: .78rem; gap: 4px; } }
+/* Versión inglesa: el botón «See on Amazon.com» es más largo y debe poder partirse en dos líneas en el móvil. */
+html[lang="en"] .tarjeta .boton.mini { white-space: normal; text-align: center; line-height: 1.2; justify-content: center; }
