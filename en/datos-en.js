@@ -22,6 +22,7 @@
     'Manual · 286 págs.': 'Handbook · 286 pages', 'Guía · 254 págs.': 'Guide · 254 pages', 'Guía · 238 págs.': 'Guide · 238 pages', 'Libro infantil · 108 págs.': 'Children’s book · 108 pages',
     'Guía · 278 págs.': 'Guide · 278 pages', 'Guía · 266 págs.': 'Guide · 266 pages', 'Guía · 270 págs.': 'Guide · 270 pages', 'Guía · 288 págs.': 'Guide · 288 pages',
     'Manual en inglés · 280 págs.': 'Handbook · 280 pages · paperback or hardcover',
+    'Guía en inglés · 260 págs.': 'Guide · 260 pages · paperback or hardcover',
     'Cuaderno 6×9 · 200 págs.': 'Log book 6×9 · 200 pages', 'Cuaderno 6×9': 'Log book 6×9', 'Cuaderno de bolsillo': 'Pocket log book', 'Cuaderno de bolsillo 4×6': 'Pocket log book 4×6',
     'Cuaderno 6×9 en inglés': 'Log book 6×9', 'Cuaderno de bolsillo en inglés': 'Pocket log book', 'Cuaderno de bolsillo en alemán': 'Pocket log book', 'Cuaderno de bolsillo en francés': 'Pocket log book',
     'La biblia de la fotografía analógica': 'The film photography bible',
