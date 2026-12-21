@@ -144,6 +144,10 @@ nav a.aqui { opacity: 1; text-decoration: underline; text-underline-offset: 6px;
 .pagina h1 { font-size: clamp(2.3rem, 5vw, 3.8rem); }
 .migas { font-size: .82rem; opacity: .65; margin-bottom: 22px; }
 .intro { max-width: 40em; margin: 12px 0 26px; opacity: .85; }
+.buscacat { align-items: center; margin: 6px 0 0; }
+.buscacat input { max-width: 420px; }
+.buscacat .extra { display: flex; gap: 8px; flex-wrap: wrap; }
+.buscacat .extra button { padding: 8px 16px; border-width: 1.5px; font-size: .92rem; }
 .cats { position: sticky; top: 71px; z-index: 5; background: var(--ivory); padding: 12px 0; margin-bottom: 0; }
 h3.grupo { font-family: 'Bagel', sans-serif; font-weight: 400; font-size: 1.7rem; margin: 34px 0 16px; scroll-margin-top: 150px; }
 .aviso.arriba { margin: -12px 0 6px; }
@@ -202,6 +206,7 @@ h3.grupo { font-family: 'Bagel', sans-serif; font-weight: 400; font-size: 1.7rem
 .articulo .fila { margin: 22px 0 10px; }
 .articulo .tarjeta p, .articulo .tarjeta li { font-size: .87rem; line-height: 1.5; }
 .articulo .nota { background: var(--sage-suave); border-radius: 20px; padding: 16px 20px; margin: 26px 0; }
+.articulo table { display: block; overflow-x: auto; max-width: 100%; }
 .articulo table { width: 100%; border-collapse: collapse; margin: 10px 0 20px; background: #fff; border-radius: 18px; overflow: hidden; }
 .articulo th, .articulo td { text-align: left; padding: 11px 16px; border-bottom: 1px solid rgba(27, 54, 36, .1); }
 .articulo th { background: var(--forest); color: var(--ivory); font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }

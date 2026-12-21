@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which film should I buy? A 3-question quiz · Analog Editions</title>
+<meta name="description" content="Answer three questions and see the 35mm film that suits you best, with one option to practice with and a step-up one. No sign-up needed.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/favicon-192.png">
+<link rel="canonical" href="https://analog-editions.com/en/recomendador-de-carretes">
+<link rel="alternate" hreflang="es" href="https://analog-editions.com/recomendador-de-carretes">
+<link rel="alternate" hreflang="en" href="https://analog-editions.com/en/recomendador-de-carretes">
+<link rel="alternate" hreflang="x-default" href="https://analog-editions.com/recomendador-de-carretes">
+<meta property="og:site_name" content="Analog Editions">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Which film should I buy? A 3-question quiz">
+<meta property="og:description" content="Answer three questions and see the 35mm film that suits you best, with one option to practice with and a step-up one. No sign-up needed.">
+<meta property="og:url" content="https://analog-editions.com/en/recomendador-de-carretes">
+<meta property="og:image" content="https://analog-editions.com/img/fotos/analogico-y-analog.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="max-image-preview:large">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://analog-editions.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Which film should I buy", "item": "https://analog-editions.com/en/recomendador-de-carretes"}]}</script>
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#1b3624"></head>
+<body>
+
+<section class="pagina">
+  <div class="ancho">
+    <p class="migas"><a href="index.html">Home</a> › Which film should I buy</p>
+    <p class="sobre">A 3-question quiz</p>
+    <h1>Which film is for you?</h1>
+    <p class="intro">Answer three questions and we will show you the 35mm film that suits you best, with one option to practice with and a step-up one. No sign-up, and you can share your result.</p>
+    <p class="aviso arriba">Affiliate links: as an Amazon Associate we earn from qualifying purchases.</p>
+
+    <div class="test" id="test">
+      <div class="progreso" id="progreso"></div>
+      <div id="paso"></div>
+    </div>
+    <div id="resultado" hidden></div>
+
+    <p class="nota-test">The links go to Amazon.es, Amazon's store in Spain, and prices change daily: check the current one there. Every film in this quiz is 35mm, the format most cameras take. For 120, instant or slide film, see the <a href="equipo.html">recommended gear</a>. No camera yet? Start with <a href="guia-camaras-analogicas-para-principiantes.html">which film camera to buy</a>.</p>
+  </div>
+</section>
+
+<script src="../datos.js"></script>
+<script src="../catalogo.js"></script>
+<script src="../fotos.js"></script>
+<script src="datos-en.js"></script>
+<script src="../comun.js"></script>
+<script>
+cabecera('recomendador');
+
+const PREGUNTAS = [
+  { id: 'tipo', texto: 'Color or black and white?', op: [['color', '🎨', 'Color'], ['byn', '⚫', 'Black and white']] },
+  { id: 'luz', texto: 'What light will you mostly shoot in?', op: [['sol', '☀️', 'Plenty of light', 'Outdoors, sunny day'], ['mixto', '⛅', 'A bit of everything', 'Sun, clouds, shade'], ['poca', '🌙', 'Low light', 'Indoors, dusk, night']] },
+  { id: 'nivel', texto: 'What are you after?', op: [['barato', '🎞️', 'Practice', 'Shoot a lot and learn'], ['medio', '⚖️', 'Balance', 'Good results, no fuss'], ['top', '⭐', 'Step up', 'A higher-grade film']] },
+];
+// Un carrete por casilla (título en español de datos.js, que datos-en.js guarda en 'es'): [gastar poco, equilibrio, lo mejor].
+const CARRETES = {
+  'color-sol':    ['Kodak ColorPlus 200 · pack de 3', 'Kodak Gold 200', 'Kodak Ektar 100'],
+  'color-mixto':  ['Kodak Ultramax 400 · pack de 3', 'Fujifilm 400', 'Kodak Portra 400'],
+  'color-poca':   ['Lomography Color Negative 800', 'Kodak Ultramax 400 · pack de 3', 'Kodak Portra 800'],
+  'byn-sol':      ['Fomapan 100 · pack de 3', 'Ilford FP4 Plus 125 · 24 exp.', 'Ilford Delta 100'],
+  'byn-mixto':    ['Kentmere Pan 400', 'Ilford HP5 Plus 400 · pack de 2', 'Kodak Tri-X 400'],
+  'byn-poca':     ['Fomapan 400', 'Ilford HP5 Plus 400 · pack de 2', 'Ilford Delta 3200 · pack de 2'],
+};
+const RAZON = {
+  sol: 'With plenty of light you do not need a very sensitive film: a low-ISO one gives more detail and less grain.',
+  mixto: 'For a bit of everything, ISO 400 is the safe choice: it copes with sun, clouds and shade without changing rolls.',
+  poca: 'In low light you need more sensitivity: ISO 400 and up, and the less light, the higher the ISO.',
+};
+const NIVEL = ['barato', 'medio', 'top'];
+const ETIQ = { barato: 'To practice with', medio: 'For everyday shooting', top: 'To step up' };
+const resp = {};
+const prod = t => DATOS.equipo.find(p => p.es === t);
+
+function pinta(i) {
+  const q = PREGUNTAS[i];
+  $('progreso').innerHTML = PREGUNTAS.map((_, k) => `<i class="${k <= i ? 'hecho' : ''}"></i>`).join('') + `<span>Question ${i + 1} of ${PREGUNTAS.length}</span>`;
+  $('paso').innerHTML = `<h2>${q.texto}</h2><div class="opciones n${q.op.length}">${q.op.map(([v, ico, t, s]) => `<button type="button" data-v="${v}"><i>${ico}</i><b>${t}</b>${s ? `<span>${s}</span>` : ''}</button>`).join('')}</div>${i ? '<button type="button" class="atras" id="atras">← Back</button>' : ''}`;
+  $('paso').querySelectorAll('.opciones button').forEach(b => b.onclick = () => { resp[q.id] = b.dataset.v; i + 1 < PREGUNTAS.length ? pinta(i + 1) : resultado(); });
+  if (i) $('atras').onclick = () => pinta(i - 1);
+  $('test').hidden = false; $('resultado').hidden = true;
+}
+
+function resultado() {
+  const clave = `${resp.tipo}-${resp.luz}`, k = NIVEL.indexOf(resp.nivel);
+  history.replaceState(null, '', `#${clave}-${resp.nivel}`);
+  const orden = [k, ...[0, 1, 2].filter(n => n !== k)];
+  const tarjetas = orden.map((n, j) => {
+    const p = prod(CARRETES[clave][n]);
+    return `<div class="op${j ? '' : ' principal'}"><span class="etq-op">${j ? ETIQ[NIVEL[n]] : 'Your film'}</span>${tarjetaEquipo(p)}</div>`;
+  }).join('');
+  const p0 = prod(CARRETES[clave][k]);
+  $('test').hidden = true;
+  $('resultado').hidden = false;
+  $('resultado').innerHTML = `<p class="sobre">Your result</p><h2>${p0.titulo}</h2>
+    <p class="intro">${p0.frase} ${RAZON[resp.luz]}</p>
+    <div class="resultados">${tarjetas}</div>
+    <div class="acciones-res"><button type="button" class="boton" id="res-comparte">Share your result</button><button type="button" class="boton claro" id="res-otra">Take the quiz again</button></div>
+    <div class="panel salvia res-libro">
+      <div><p class="sobre">After you shoot</p><h3>Write down every roll to learn faster</h3><p>Film, ISO, camera, light and result for every roll in one place: that is how you know what worked. It is our <a href="libros.html">Film Photography Log Book</a>.</p></div>
+      <div class="fila uno">${tarjetaLibro(DATOS.libros.find(l => l.id === 'B0HQX67M1Q') || DATOS.libros.find(l => l.id === 'analog-en'))}</div>
+    </div>
+    <p class="nota-test">First time? Read <a href="guia-que-carrete-comprar-para-empezar.html">what film to buy to get started</a> and <a href="guia-como-cargar-un-carrete-de-35-mm.html">how to load it into the camera</a>.</p>`;
+  $('res-comparte').onclick = comparte;
+  $('res-otra').onclick = () => { history.replaceState(null, '', location.pathname); pinta(0); scrollTo({ top: 0 }); };
+  $('resultado').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+// Si llega con un resultado en la dirección (#color-sol-medio), lo enseña directamente.
+const m = location.hash.slice(1).match(/^(color|byn)-(sol|mixto|poca)-(barato|medio|top)$/);
+if (m) { [resp.tipo, resp.luz, resp.nivel] = m.slice(1); resultado(); } else pinta(0);
+pie();
+</script>
+</body>
+</html>

@@ -28,10 +28,10 @@ const DATOS = {
   // idioma: es | en | de | fr (datos en libros-por-idioma.md). Cada versión de la web enseña primero los de su idioma.
   // En la versión inglesa, los que no son en español enlazan a su tienda (amazon.com, .de, .fr) sin etiqueta de afiliado; 'asinCom' es la tapa blanda en Amazon.com.
   libros: [
-    { id: 'analogico', titulo: 'ANALÓGICO', sub: 'La biblia de la fotografía analógica', tipo: 'Manual · 286 págs.', cat: 'Manuales y guías', precio: 'desde 22,95 €', img: 'img/libros/analogico.jpg', asin: 'B0HT8Y822W', estado: 'venta', chapa: 'Top ventas', idioma: 'es', temas: ['general'] },
+    { id: 'analogico', titulo: 'ANALÓGICO', sub: 'La biblia de la fotografía analógica', tipo: 'Manual · 286 págs.', cat: 'Manuales y guías', precio: 'desde 22,95 €', img: 'img/libros/analogico.jpg', asin: 'B0HT8Y822W', estado: 'venta', chapa: 'Más vendido', idioma: 'es', temas: ['general'] },
     { id: 'street', titulo: 'STREET', sub: 'Fotografía de calle en película: historia, oficio y memoria', tipo: 'Guía · 254 págs.', cat: 'Manuales y guías', precio: 'desde 19,95 €', img: 'img/libros/street.jpg', asin: 'B0HVVJXBWX', estado: 'venta', idioma: 'es', temas: ['general'] },
-    { id: 'analog-en', titulo: 'ANALOG', sub: 'The Film Photography Bible', tipo: 'Manual en inglés · 280 págs.', cat: 'In English', precio: '29,99 €', img: 'img/libros/analog-en.jpg', asin: 'B0HT93SB9H', estado: 'venta', idioma: 'en', asinCom: 'B0HT93Q24L', temas: ['general'] },
-    { ...cuad('B0GVKDLKFF', 'Diario de Carretes', 'Película, ISO, cámara, luz y resultados de cada carrete', 'Cuaderno 6×9 · 200 págs.', 'Diarios de carretes', ['disparar'], '12,00 €'), chapa: 'Top ventas' },
+    { id: 'analog-en', titulo: 'ANALOG', sub: 'The Film Photography Bible', tipo: 'Manual en inglés · 280 págs.', cat: 'In English', precio: '29,99 €', img: 'img/libros/analog-en.jpg', asin: 'B0HT93SB9H', estado: 'venta', chapa: 'Más vendido', idioma: 'en', asinCom: 'B0HT93Q24L', temas: ['general'] },
+    { ...cuad('B0GVKDLKFF', 'Diario de Carretes', 'Película, ISO, cámara, luz y resultados de cada carrete', 'Cuaderno 6×9 · 200 págs.', 'Diarios de carretes', ['disparar'], '12,00 €'), chapa: 'Más vendido' },
     cuad('B0GJF2DB3V', 'Diario de Carretes', 'Edición roja', 'Cuaderno 6×9', 'Diarios de carretes', ['disparar']),
     cuad('B0GJMTXWSC', 'Diario de Carretes', 'Edición 35 mm', 'Cuaderno 6×9', 'Diarios de carretes', ['disparar']),
     cuad('B0GJMCBRZM', 'Diario de Carretes', 'Edición ISO', 'Cuaderno 6×9', 'Diarios de carretes', ['disparar']),

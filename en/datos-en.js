@@ -18,7 +18,7 @@
     'Muñeca 30 cm': 'Wrist 30 cm', 'Correa de cuello': 'Neck strap', 'Correa Sierra': 'Sierra strap', 'Correa 95 cm': '95 cm strap', 'Correa 140 cm': '140 cm strap', 'Correa 120 cm': '120 cm strap',
     'Accesorio': 'Accessory', 'Archivo': 'Archive', 'Pilas': 'Batteries', 'AA alcalinas': 'AA alkaline', 'Cargador': 'Charger', 'Square B/N': 'Square B&W',
     // libros
-    'Top ventas': 'Bestseller', 'Nuevo': 'New',
+    'Top ventas': 'Bestseller', 'Más vendido': 'Bestseller', 'Nuevo': 'New',
     'Manual · 286 págs.': 'Handbook · 286 pages', 'Guía · 254 págs.': 'Guide · 254 pages', 'Guía · 238 págs.': 'Guide · 238 pages', 'Libro infantil · 108 págs.': 'Children’s book · 108 pages',
     'Guía · 278 págs.': 'Guide · 278 pages', 'Guía · 266 págs.': 'Guide · 266 pages', 'Guía · 270 págs.': 'Guide · 270 pages', 'Guía · 288 págs.': 'Guide · 288 pages',
     'Manual en inglés · 280 págs.': 'Handbook · 280 pages · paperback or hardcover',
@@ -40,6 +40,7 @@
     'Emulsiones, formatos y conservación': 'Emulsions, formats and storage', 'Cómo funcionan, cómo comprarlas y cuidarlas': 'How they work, how to buy and look after them',
     'Fotografía para niños de 8 a 12 años': 'Photography for children aged 8 to 12',
     // ropa
+    'Sudaderas': 'Hoodies', 'Camisetas': 'T-shirts', 'Tazas': 'Mugs', 'Pegatinas e imanes': 'Stickers and magnets', 'Casa': 'Home', 'Láminas técnicas': 'Technical prints',
     'Sudadera con capucha': 'Hoodie', 'Camiseta negra': 'Black T-shirt', 'Camiseta blanca': 'White T-shirt', 'Camiseta': 'T-shirt', 'Taza': 'Mug',
     'Pegatina': 'Sticker', 'Pegatina transparente': 'Clear sticker', 'Pegatina para el carrete': 'Sticker for the film canister', 'Pegatina para la nevera': 'Fridge sticker', 'Imán': 'Magnet',
     'Lámina · serie I de III': 'Art print · series I of III', 'Lámina · serie II de III': 'Art print · series II of III', 'Lámina · serie III de III': 'Art print · series III of III',
@@ -63,6 +64,7 @@
   // Ropa: el código de las guías (data-merch) usa el título y el tipo en español.
   for (const m of DATOS.merch) {
     m.es = m.titulo + '|' + m.tipo;
+    m.catEs = m.cat;
     m.titulo = t(m.titulo); m.tipo = t(m.tipo); m.cat = t(m.cat);
     m.precio = ''; delete m.alt;
   }
@@ -231,6 +233,7 @@
   const titulo = s => s.replace(/pack de (\d+)/, '$1-pack').replace(/ en (120|110)\b/, ' in $1').replace(/(\d+) fotos/, '$1 shots')
     .replace(/(\d+) hojas/, '$1 sheets').replace(/(\d+) carretes/, '$1 rolls').replace(/\b35 mm\b/, '35mm');
   DATOS.catsEquipo = DATOS.catsEquipo.map(t);
+  DATOS.catsMerch = DATOS.catsMerch.map(t);
   DATOS.sinTraducir = [];
   for (const p of DATOS.equipo) {
     p.es = p.titulo;

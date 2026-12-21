@@ -35,7 +35,7 @@
     <p class="intro">Handbooks to learn from and log books to write everything down. They are sold on Amazon. Our books in English come first; the Spanish, German and French ones follow, each marked with its language. Buying a present? See our <a href="guia-regalos-para-un-fotografo-analogico.html">gift ideas for a film photographer</a>.</p>
     <p class="aviso arriba" id="aviso-idioma" hidden></p>
     <div class="filtros cats" id="cats"><button data-c="" class="activo">All</button><button data-c="in-english" class="">In English <i>5</i></button><button data-c="in-spanish-handbooks-and-guides" class="">In Spanish · Handbooks and guides <i>4</i></button><button data-c="in-spanish-film-log-books" class="">In Spanish · Film log books <i>12</i></button><button data-c="in-spanish-darkroom-log-books" class="">In Spanish · Darkroom log books <i>7</i></button><button data-c="other-languages" class="">Other languages <i>2</i></button></div>
-    <div id="catalogo"><h3 class="grupo">In English</h3><div class="fila"><a class="tarjeta" href="https://www.amazon.com/dp/B0HT93Q24L" target="_blank" rel="noopener"><div class="marco"><img src="../img/libros/analog-en.jpg" alt="Cover of ANALOG" loading="lazy"></div>
+    <div id="catalogo"><h3 class="grupo">In English</h3><div class="fila"><a class="tarjeta" href="https://www.amazon.com/dp/B0HT93Q24L" target="_blank" rel="noopener"><div class="marco"><span class="chapa roja">Bestseller</span><img src="../img/libros/analog-en.jpg" alt="Cover of ANALOG" loading="lazy"></div>
     <small>Handbook · 280 pages · paperback or hardcover</small><b>ANALOG</b><p>The Film Photography Bible</p>
     <div class="pie"><span class="precio"></span><span class="boton mini">See on Amazon.com</span></div></a><a class="tarjeta" href="https://www.amazon.com/dp/B0HQX67M1Q" target="_blank" rel="noopener"><div class="marco"><img src="../img/libros/B0HQX67M1Q.jpg" alt="Cover of Film Photography Log Book" loading="lazy"></div>
     <small>Log book 6×9</small><b>Film Photography Log Book</b><p>Roll by roll, for 35mm and 120</p>
@@ -110,7 +110,7 @@ cabecera('libros.html');
 // Solo libros en venta. Primero los ingleses; si no hubiera ninguno en el idioma de la página, saldría el aviso.
 const libros = librosDeLaPagina(DATOS.libros.filter(l => l.img && l.estado === 'venta'));
 if (libros.aviso) { $('aviso-idioma').textContent = libros.aviso; $('aviso-idioma').hidden = false; }
-catalogo(libros.lista, 'cat', DATOS.catsLibros, tarjetaLibro);
+catalogo(libros.lista, 'cat', DATOS.catsLibros, tarjetaLibro, FILTRO_IDIOMA);
 pie();
 </script>
 </body>

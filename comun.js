@@ -10,7 +10,7 @@ const IDIOMA = document.documentElement.lang || 'es';
 const EN = IDIOMA === 'en';
 const R = EN ? '../' : '';
 // Páginas que tienen traducción. La lista la escribe construir_en.py: no tocar a mano.
-const TRADUCIDAS = ['equipo.html', 'guia-camaras-analogicas-para-principiantes.html', 'guia-como-revelar-un-carrete-en-casa.html', 'guia-donde-revelar-carretes-en-espana.html', 'guia-flic-film-pelicula-y-quimica-de-canada.html', 'guia-que-carrete-comprar-para-empezar.html', 'guia-regalos-para-un-fotografo-analogico.html', 'guias.html', 'index.html', 'libros.html'];
+const TRADUCIDAS = ['equipo.html', 'guia-blanco-y-negro-o-color-que-elegir.html', 'guia-camaras-analogicas-para-principiantes.html', 'guia-carretes-caducados.html', 'guia-cinestill-800t.html', 'guia-como-cargar-un-carrete-de-35-mm.html', 'guia-como-escanear-negativos-en-casa.html', 'guia-como-guardar-negativos-y-carretes.html', 'guia-como-guardar-y-cuidar-la-pelicula-instantanea.html', 'guia-como-llevar-un-diario-de-carretes.html', 'guia-como-poner-la-pelicula-en-una-instax-mini.html', 'guia-como-poner-la-pelicula-en-una-polaroid.html', 'guia-como-revelar-un-carrete-en-casa.html', 'guia-compatibilidades-instax-mini.html', 'guia-donde-revelar-carretes-en-espana.html', 'guia-errores-comunes-en-fotografia-analogica.html', 'guia-flic-film-pelicula-y-quimica-de-canada.html', 'guia-formatos-de-pelicula-35-mm-120-110.html', 'guia-foto-instantanea-en-blanco-o-negro.html', 'guia-fotografia-de-calle-en-analogico.html', 'guia-fujifilm-400.html', 'guia-ilford-hp5-plus-400.html', 'guia-instax-o-polaroid.html', 'guia-kodak-charmera.html', 'guia-kodak-colorplus-200.html', 'guia-kodak-desechable.html', 'guia-kodak-ektar-h35.html', 'guia-kodak-gold-200-o-colorplus-200.html', 'guia-kodak-gold-200-o-ultramax-400.html', 'guia-kodak-gold-200.html', 'guia-kodak-portra-400.html', 'guia-kodak-portra-800.html', 'guia-kodak-snapic-a1.html', 'guia-kodak-ultramax-400-o-fujifilm-400.html', 'guia-kodak-ultramax-400.html', 'guia-laminas-de-fotografia-analogica-para-regalar.html', 'guia-luz-roja-parpadea-instax.html', 'guia-pentax-17-o-kodak-ektar-h35.html', 'guia-pentax-17.html', 'guia-pilas-de-las-camaras-instantaneas.html', 'guia-polaroid-pokemon.html', 'guia-portra-400-o-ultramax-400.html', 'guia-que-carrete-comprar-para-empezar.html', 'guia-que-significa-el-iso-en-fotografia-analogica.html', 'guia-regalar-camara-instantanea-instax-polaroid.html', 'guia-regalos-para-un-fotografo-analogico.html', 'guia-regla-sunny-16.html', 'guia-te-han-regalado-una-camara-analogica-por-donde-empezar.html', 'guia-viajar-en-avion-con-carretes-rayos-x.html', 'guias.html', 'index.html', 'libros.html', 'privacidad.html', 'quienes-somos.html', 'recomendador-de-carretes.html', 'ropa.html'];
 const ARCHIVO = (location.pathname.split('/').pop() || 'index').replace(/\.html$/, '') + '.html';
 // Adónde lleva el selector de idioma: a la misma página en el otro idioma o, si no está traducida, a la portada en inglés.
 const OTRA = EN ? '../' + ARCHIVO : 'en/' + (TRADUCIDAS.includes(ARCHIVO) ? ARCHIVO : 'index.html');
@@ -22,7 +22,7 @@ try {
 
 function cabecera(actual) {
   const menu = EN
-    ? [['libros.html', 'Books'], ['equipo.html', 'Gear'], ['./#ropa', 'Apparel'], ['guias.html', 'Guides'], ['guia-donde-revelar-carretes-en-espana.html', 'Film labs in Spain']]
+    ? [['libros.html', 'Books'], ['equipo.html', 'Gear'], ['ropa.html', 'Apparel'], ['guias.html', 'Guides'], ['guia-donde-revelar-carretes-en-espana.html', 'Film labs in Spain']]
     : [['libros.html', 'Libros'], ['directorio.html#revelar', 'Dónde revelar'], ['directorio.html#comprar', 'Tiendas y talleres'], ['equipo.html', 'Equipo'], ['ropa.html', 'Ropa'], ['guias.html', 'Guías']];
   const idioma = `<span class="idioma" id="idioma">${EN ? `<a href="${OTRA}" data-i="es" lang="es" hreflang="es" title="Español">ES</a><i>|</i><b title="English">EN</b>` : `<b title="Español">ES</b><i>|</i><a href="${OTRA}" data-i="en" lang="en" hreflang="en" title="English">EN</a>`}</span>`;
   document.body.insertAdjacentHTML('afterbegin', `<header><div class="ancho barra">
@@ -75,7 +75,7 @@ function pie() {
   </div></footer>`);
 }
 
-// Pie de la versión inglesa. El boletín, el directorio, «Quiénes somos» y la privacidad solo están en español: se avisa.
+// Pie de la versión inglesa. El boletín y el directorio solo están en español: se avisa.
 function pieEn() {
   document.body.insertAdjacentHTML('beforeend', `<div class="ancho"><div class="suscribe">
     <img src="${R}img/marca/mascota.png" alt="">
@@ -85,13 +85,13 @@ function pieEn() {
   <footer><div class="ancho">
     <div class="cols">
       <div><span class="logo" style="font-size:1.7rem">ANALOG<br>EDITIONS</span><p style="margin-top:12px;opacity:.75">Film photography books, log books and resources.</p></div>
-      <div><h4>Shop</h4><a href="libros.html">Books and log books</a><a href="equipo.html">Recommended gear</a><a href="${E.redbubble}" target="_blank" rel="noopener">Apparel and gifts</a><a href="guias.html">Guides</a></div>
+      <div><h4>Shop</h4><a href="libros.html">Books and log books</a><a href="equipo.html">Recommended gear</a><a href="ropa.html">Apparel and gifts</a><a href="recomendador-de-carretes.html">Which film should I buy</a><a href="guias.html">Guides</a></div>
       <div><h4>Directory</h4><a href="guia-donde-revelar-carretes-en-espana.html">Film labs in Spain</a><a href="../directorio.html">Full directory (in Spanish)</a></div>
       <div><h4>Follow us</h4><a href="${E.instagram}" target="_blank" rel="noopener">Instagram</a><a href="${E.pinterest}" target="_blank" rel="noopener">Pinterest</a><a href="${E.newsletter}" target="_blank" rel="noopener">Newsletter (in Spanish)</a></div>
     </div>
     <p class="legal">
-      <a href="../quienes-somos.html">About us (in Spanish)</a><br>
-      <a href="../privacidad.html">Privacy and cookies (in Spanish)</a><br>
+      <a href="quienes-somos.html">About us</a><br>
+      <a href="privacidad.html">Privacy and cookies</a><br>
       © 2026 Analog Editions. As an Amazon Associate we earn from qualifying purchases. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates. The brands mentioned belong to their owners and are named only to identify their products. This site does not sell directly: purchases are made on Amazon and Redbubble. Prices are indicative and may change; the valid price is the one shown by the store. Directory details are for information only; confirm opening hours and services with each business.
     </p>
   </div></footer>`);
@@ -136,24 +136,44 @@ function tarjetaEquipo(p) {
 
 function tarjetaMerch(m) {
   return `<a class="tarjeta" href="${m.url}" target="_blank" rel="noopener">
-    <div class="marco${m.cat === 'Láminas técnicas' ? '' : ' lleno'}"><img src="${R}${m.img}" alt="${m.alt || m.tipo + ' ' + m.titulo}" loading="lazy"></div>
+    <div class="marco${(m.catEs || m.cat) === 'Láminas técnicas' ? '' : ' lleno'}"><img src="${R}${m.img}" alt="${m.alt || m.tipo + ' ' + m.titulo}" loading="lazy"></div>
     <small>${m.tipo}</small><b>${m.titulo}</b>
     <div class="pie"><span class="precio">${m.precio}</span><span class="boton mini claro">${EN ? 'See on Redbubble' : 'Ver en Redbubble'}</span></div></a>`;
 }
 
 // Catálogo: botones de categoría arriba y un bloque por categoría. La categoría elegida va en la dirección (#camisetas) para poder enlazarla.
 const clave = t => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-');
-function catalogo(items, campo, cats, tarjeta) {
+function catalogo(items, campo, cats, tarjeta, extra) {
+  // Buscador y filtro extra (idioma en libros, tipo en equipo): los crea el JS encima de los botones de categoría,
+  // así funciona igual con las tarjetas que prerender.py deja escritas en el HTML. 'extra' = { nombre, opciones: [[etiqueta, x => bool], ...] }.
+  const sin = t => (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const texto = x => sin([x.titulo, x.sub, x.tipo, x.marca, x.frase, x.corto, x.dato, x.es, x[campo]].join(' '));
+  let q = '', ex = -1;
+  document.querySelectorAll('.buscacat').forEach(x => x.remove()); // el que dejó escrito prerender.py
+  $('cats').insertAdjacentHTML('beforebegin', `<div class="filtros buscacat"><input id="busca-cat" type="search" aria-label="${EN ? 'Search' : 'Buscar'}" placeholder="${EN ? 'Search by title, brand or word…' : 'Busca por título, marca o palabra…'}">`
+    + (extra ? `<span class="extra" id="extra-cat" role="group" aria-label="${extra.nombre}"><button data-x="-1" class="activo">${EN ? 'All' : 'Todos'}</button>${extra.opciones.map((o, i) => `<button data-x="${i}">${o[0]}</button>`).join('')}</span>` : '') + '</div>');
   const pinta = () => {
     const h = location.hash.slice(1);
     const sel = cats.find(c => clave(c) === h) || '';
-    $('cats').innerHTML = `<button data-c="" class="${sel ? '' : 'activo'}">${EN ? 'All' : 'Todo'}</button>` + cats.map(c => `<button data-c="${clave(c)}" class="${c === sel ? 'activo' : ''}">${c} <i>${items.filter(x => x[campo] === c).length}</i></button>`).join('');
-    $('catalogo').innerHTML = cats.filter(c => !sel || c === sel).map(c => `<h3 class="grupo">${c}</h3><div class="fila">${items.filter(x => x[campo] === c).map(tarjeta).join('')}</div>`).join('');
+    const pal = sin(q).split(/\s+/).filter(Boolean);
+    const vis = items.filter(x => (ex < 0 || extra.opciones[ex][1](x)) && pal.every(w => texto(x).includes(w)));
+    const de = c => vis.filter(x => x[campo] === c);
+    $('cats').innerHTML = `<button data-c="" class="${sel ? '' : 'activo'}">${EN ? 'All' : 'Todo'}</button>` + cats.map(c => `<button data-c="${clave(c)}" class="${c === sel ? 'activo' : ''}">${c} <i>${de(c).length}</i></button>`).join('');
+    $('catalogo').innerHTML = cats.filter(c => (!sel || c === sel) && de(c).length).map(c => `<h3 class="grupo">${c}</h3><div class="fila">${de(c).map(tarjeta).join('')}</div>`).join('')
+      || `<p class="nota">${EN ? 'Nothing matches that search. Try another word or clear the filters.' : 'No hay nada con esa búsqueda. Prueba con otra palabra o quita los filtros.'}</p>`;
   };
+  $('busca-cat').addEventListener('input', e => { q = e.target.value; pinta(); });
+  if (extra) $('extra-cat').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; ex = +b.dataset.x; $('extra-cat').querySelectorAll('button').forEach(x => x.classList.toggle('activo', x === b)); pinta(); });
   $('cats').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { history.replaceState(null, '', '#' + b.dataset.c); pinta(); } });
   addEventListener('hashchange', pinta);
   pinta();
 }
+// Filtros extra de los catálogos (buscador y filtros, 21 dic 2026).
+const FILTRO_IDIOMA = { nombre: EN ? 'Language' : 'Idioma', opciones: EN
+  ? [['English', l => l.idioma === 'en'], ['Spanish', l => l.idioma === 'es'], ['Other', l => l.idioma !== 'en' && l.idioma !== 'es']]
+  : [['Español', l => l.idioma === 'es'], ['English', l => l.idioma === 'en'], ['Otros', l => l.idioma !== 'en' && l.idioma !== 'es']] };
+const tipoEquipo = p => { const g = (p.grupo || '').toLowerCase(); return /c[aá]mara|camera|correa|strap/.test(g) ? 'camara' : /revel|develop/.test(g) ? 'revelado' : /escan|scan/.test(g) ? 'escaneo' : 'pelicula'; };
+const FILTRO_TIPO = { nombre: EN ? 'Type' : 'Tipo', opciones: [[EN ? 'Film' : 'Película', 'pelicula'], [EN ? 'Cameras' : 'Cámaras', 'camara'], [EN ? 'Developing' : 'Revelado', 'revelado'], [EN ? 'Scanning' : 'Escaneo', 'escaneo']].map(([n, t]) => [n, p => tipoEquipo(p) === t]) };
 
 // Directorio: filtro por texto y por tipo. Debajo, el libro que encaja con lo que se busca. 'max' limita cuántos salen (portada).
 const NOMBRE = { revelar: 'Revelar', comprar: 'Comprar', reparar: 'Reparar' };
