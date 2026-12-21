@@ -219,7 +219,7 @@ const DATOS = {
     { nombre: 'Leica Customer Care Iberia', ciudad: 'Madrid', pais: 'España', tipo: ['reparar'], nota: 'Servicio oficial Leica. Solo con cita previa.', web: 'https://leica-camera.com/es-ES/customer-care-iberia', fuente: 'web propia' },
     { nombre: 'Casanova Foto', ciudad: 'Barcelona y Madrid', pais: 'España', tipo: ['comprar', 'revelar', 'reparar'], nota: 'Tienda, segunda mano, laboratorio y servicio técnico.', web: 'https://www.casanovafoto.com', fuente: 'web propia' },
     { nombre: 'Revelab Studio', ciudad: 'Barcelona', pais: 'España', tipo: ['revelar', 'comprar'], nota: 'Aragó 381 y Valldonzella 50. Revelado, escaneado, cámaras y carretes.', web: '', fuente: 'ma.to' },
-    { nombre: 'VM Foto', ciudad: 'Barcelona', pais: 'España', tipo: ['revelar'], nota: 'Revela, escanea y amplía desde 1999.', web: '', fuente: 'Time Out Barcelona' },
+    { nombre: 'VM Foto', ciudad: 'Barcelona', pais: 'España', tipo: ['revelar'], nota: 'Revelado, escaneado y copias desde el año 2000. Trabaja por correo y en su sede en Barcelona.', web: '', fuente: 'Time Out Barcelona' },
     { nombre: 'Dubblelab', ciudad: 'Barcelona', pais: 'España', tipo: ['revelar'], nota: 'Laboratorio de Dubblefilm. Dirección por confirmar (dato de 2023).', web: 'https://dubblefilm.com', fuente: '35mmc' },
     { nombre: 'Nostàlgic', ciudad: 'Barcelona', pais: 'España', tipo: ['comprar', 'reparar'], nota: 'Gràcia. Cámaras clásicas, película y reparación.', web: '', fuente: 'Time Out Barcelona' },
     { nombre: 'Tot Foto', ciudad: 'Palma', pais: 'España', tipo: ['revelar'], nota: 'Carrer de Miquel Capllonch, 6. 35 mm con escaneado.', web: '', fuente: 'mallorca.com' },
