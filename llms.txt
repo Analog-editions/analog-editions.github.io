@@ -101,3 +101,7 @@ English translation of the main pages (19 Dec 2026). Links to Amazon.es are affi
 - [How to develop film at home](https://analog-editions.com/en/guia-como-revelar-un-carrete-en-casa): kit, steps and times at 20 °C from the official charts for a first black-and-white roll.
 - [Where to develop film in Spain](https://analog-editions.com/en/guia-donde-revelar-carretes-en-espana): labs in Valencia, Madrid, Barcelona, Palma and Granada, and what to ask for.
 - [Flic Film: film and chemistry made in Canada](https://analog-editions.com/en/guia-flic-film-pelicula-y-quimica-de-canada): an introduction based on the maker's website; not yet tested.
+
+## Entrevistas
+- [Entrevistas a fotógrafos analógicos](https://analog-editions.com/entrevistas): entrevistas por escrito a fotógrafos que trabajan en película, publicadas con su aprobación.
+- [Markus Kirchhofer: «Tómate tu tiempo con tu primer carrete»](https://analog-editions.com/entrevista-markus-kirchhofer): fotógrafo de Colonia (Alemania); formato medio, revelado en casa y consejos para el primer carrete. Original en inglés: https://analog-editions.com/en/entrevista-markus-kirchhofer
