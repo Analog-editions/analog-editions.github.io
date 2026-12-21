@@ -14,7 +14,7 @@ const TRADUCIDAS = ['directorio.html', 'entrevista-markus-kirchhofer.html', 'ent
 const ARCHIVO = (location.pathname.split('/').pop() || 'index').replace(/\.html$/, '') + '.html';
 // Adónde lleva el selector de idioma: a la misma página en el otro idioma o, si no está traducida, a la portada en inglés.
 const SIN = a => a === 'index.html' ? '' : a.replace(/\.html$/, '');
-const OTRA = EN ? '../' + SIN(ARCHIVO) : 'en/' + (TRADUCIDAS.includes(ARCHIVO) ? SIN(ARCHIVO) : '');
+const OTRA = typeof OTRA_PAGINA === 'string' ? OTRA_PAGINA : EN ? '../' + SIN(ARCHIVO) : 'en/' + (TRADUCIDAS.includes(ARCHIVO) ? SIN(ARCHIVO) : '');
 // Recuerda el idioma elegido en el selector: al abrir una página que existe en ese idioma, lleva a ella.
 try {
   const elegido = localStorage.getItem('ae-idioma');
