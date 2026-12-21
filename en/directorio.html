@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Film labs, shops and camera repair in Spain · Analog Editions</title>
+<meta name="description" content="Directory of film labs in Valencia, Madrid, Barcelona, Palma and Granada, with film shops and camera repair workshops in Spain.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/favicon-192.png">
+<link rel="canonical" href="https://analog-editions.com/en/directorio">
+<link rel="alternate" hreflang="es" href="https://analog-editions.com/directorio">
+<link rel="alternate" hreflang="en" href="https://analog-editions.com/en/directorio">
+<link rel="alternate" hreflang="x-default" href="https://analog-editions.com/directorio">
+<meta property="og:site_name" content="Analog Editions">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Film labs, shops and camera repair in Spain">
+<meta property="og:description" content="Directory of film labs in Valencia, Madrid, Barcelona, Palma and Granada, with film shops and camera repair workshops in Spain.">
+<meta property="og:url" content="https://analog-editions.com/en/directorio">
+<meta property="og:image" content="https://analog-editions.com/img/fotos/analogico-y-analog.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="max-image-preview:large">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://analog-editions.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Directory", "item": "https://analog-editions.com/en/directorio"}]}</script>
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#1b3624"></head>
+<body>
+
+<section class="pagina">
+  <div class="ancho">
+    <p class="migas"><a href="index.html">Home</a> › Directory</p>
+    <p class="sobre">Directory</p>
+    <h1>Where to develop, buy and repair</h1>
+    <p class="intro">Film labs, shops and repair workshops. We are starting with Spain and will keep adding to it.</p>
+    <div class="buscador">
+      <div class="filtros">
+        <input id="busca" type="search" placeholder="Search by city or name: Madrid, Palma, Carmencita…">
+        <button data-t="">All</button><button data-t="revelar">Develop</button><button data-t="comprar">Buy</button><button data-t="reparar">Repair</button>
+      </div>
+      <div class="sitios" id="sitios"></div>
+    </div>
+    <p class="aviso">Is your lab or shop missing, or is something wrong? Write to us and we will fix it.</p>
+  </div>
+</section>
+<script src="../datos.js"></script>
+<script src="../catalogo.js"></script>
+<script src="../fotos.js"></script>
+<script src="datos-en.js"></script>
+<script src="../comun.js"></script>
+<script>
+const NOTAS = {"RevelATL (ATL Colormatic)": "C/ Séquia Calvera, 32. 35mm, half frame, 120 and single-use cameras, C-41 colour and black and white. Scanning, prints and shop. They develop rolls sent by post from all over Spain.", "Carmencita Film Lab": "Developing, scanning and prints. Works by post.", "La Química Film Lab": "C/ Moral de la Magdalena, 6. Colour, black and white and slide (E-6) developing, with scanning. Takes rolls by post. Also sells film and checked second-hand cameras.", "1826 Film Lab": "35mm and 120. Calle El Escorial, 14.", "Lab 35": "Malasaña. Manual chemical developing, colour and black and white.", "Sales de Plata": "Shop and darkroom photography workshops.", "La Peliculera": "Cameras, instant photography and film in every format.", "Fotocasión": "New and second-hand cameras, spare parts and accessories.", "Leica Customer Care Iberia": "Official Leica service. By appointment only.", "Casanova Foto": "Shop, second-hand, lab and repair service.", "Revelab Studio": "Aragó 381 and Valldonzella 50. Developing, scanning, cameras and film.", "VM Foto": "Developing, scanning and prints since 2000. Works by post and at its premises in Barcelona.", "Dubblelab": "The Dubblefilm lab. Address to be confirmed (2023 information).", "Nostàlgic": "Gràcia. Classic cameras, film and repairs.", "Tot Foto": "Carrer de Miquel Capllonch, 6. 35mm with scanning.", "Foto Ruano Oms": "Analogue lab, cameras and accessories.", "Dispara": "Film, chemicals and developing supplies."};
+const ETQ = { revelar: 'Develop', comprar: 'Buy', reparar: 'Repair' };
+const CIUDAD = { 'Barcelona y Madrid': 'Barcelona and Madrid', 'Tienda online': 'Online shop' };
+cabecera('directorio.html');
+let tipo = ETQ[location.hash.slice(1)] ? location.hash.slice(1) : '';
+const pinta = () => {
+  const q = $('busca').value.trim().toLowerCase();
+  document.querySelectorAll('.filtros button').forEach(x => x.classList.toggle('activo', x.dataset.t === tipo));
+  $('sitios').innerHTML = [...DATOS.sitios].sort((a, b) => (b.destacado ? 1 : 0) - (a.destacado ? 1 : 0))
+    .filter(s => (!tipo || s.tipo.includes(tipo)) && (!q || (s.nombre + ' ' + s.ciudad + ' ' + s.pais).toLowerCase().includes(q)))
+    .map(s => `<div class="sitio${s.destacado ? ' destacado' : ''}">${s.destacado ? '<span class="sello">Recommended</span>' : ''}<span class="lugar">${CIUDAD[s.ciudad] || s.ciudad}</span><br><b>${s.nombre}</b><p>${NOTAS[s.nombre] || s.nota}</p>
+      <div class="etqs">${s.tipo.map(t => `<span class="etq ${t}">${ETQ[t]}</span>`).join('')}${s.web ? `<a href="${s.web}" target="_blank" rel="noopener${s.destacado ? '' : ' nofollow'}">Web →</a>` : ''}</div></div>`).join('')
+    || '<p>Nothing there yet.</p>';
+};
+$('busca').addEventListener('input', pinta);
+document.querySelectorAll('.filtros button').forEach(b => b.addEventListener('click', () => { tipo = b.dataset.t; pinta(); }));
+addEventListener('hashchange', () => { if (ETQ[location.hash.slice(1)]) { tipo = location.hash.slice(1); pinta(); } });
+pinta();
+pie();
+</script>
+</body>
+</html>
