@@ -1,7 +1,7 @@
 // Service worker de Analog Editions: las páginas ya visitadas se pueden leer sin conexión.
 // Al cambiar la web, subir el número de VERSION para que se renueve la caché.
-const VERSION = 'ae-v17';
-const BASICO = ['/', '/index.html', '/estilo.css', '/datos.js', '/catalogo.js', '/fotos.js', '/comun.js', '/guias.html', '/icon-192.png'];
+const VERSION = 'ae-v18';
+const BASICO = ['/', '/estilo.css', '/datos.js', '/catalogo.js', '/fotos.js', '/comun.js', '/guias', '/icon-192.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(BASICO)).then(() => self.skipWaiting()));
@@ -19,6 +19,6 @@ self.addEventListener('fetch', e => {
     fetch(r).then(res => {
       if (res.ok) { const copia = res.clone(); caches.open(VERSION).then(c => c.put(r, copia)); }
       return res;
-    }).catch(() => caches.match(r).then(c => c || caches.match('/index.html')))
+    }).catch(() => caches.match(r).then(c => c || caches.match('/')))
   );
 });

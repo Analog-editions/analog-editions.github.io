@@ -13,7 +13,8 @@ const R = EN ? '../' : '';
 const TRADUCIDAS = ['directorio.html', 'entrevista-markus-kirchhofer.html', 'entrevistas.html', 'equipo.html', 'guia-blanco-y-negro-o-color-que-elegir.html', 'guia-camaras-analogicas-para-principiantes.html', 'guia-carretes-caducados.html', 'guia-cinestill-800t.html', 'guia-como-cargar-un-carrete-de-35-mm.html', 'guia-como-escanear-negativos-en-casa.html', 'guia-como-guardar-negativos-y-carretes.html', 'guia-como-guardar-y-cuidar-la-pelicula-instantanea.html', 'guia-como-llevar-un-diario-de-carretes.html', 'guia-como-poner-la-pelicula-en-una-instax-mini.html', 'guia-como-poner-la-pelicula-en-una-polaroid.html', 'guia-como-revelar-un-carrete-en-casa.html', 'guia-compatibilidades-instax-mini.html', 'guia-donde-revelar-carretes-en-espana.html', 'guia-errores-comunes-en-fotografia-analogica.html', 'guia-flic-film-pelicula-y-quimica-de-canada.html', 'guia-formatos-de-pelicula-35-mm-120-110.html', 'guia-foto-instantanea-en-blanco-o-negro.html', 'guia-fotografia-de-calle-en-analogico.html', 'guia-fujifilm-400.html', 'guia-ilford-hp5-plus-400.html', 'guia-instax-o-polaroid.html', 'guia-kodak-charmera.html', 'guia-kodak-colorplus-200.html', 'guia-kodak-desechable.html', 'guia-kodak-ektar-h35.html', 'guia-kodak-gold-200-o-colorplus-200.html', 'guia-kodak-gold-200-o-ultramax-400.html', 'guia-kodak-gold-200.html', 'guia-kodak-portra-400.html', 'guia-kodak-portra-800.html', 'guia-kodak-snapic-a1.html', 'guia-kodak-ultramax-400-o-fujifilm-400.html', 'guia-kodak-ultramax-400.html', 'guia-laminas-de-fotografia-analogica-para-regalar.html', 'guia-luz-roja-parpadea-instax.html', 'guia-pentax-17-o-kodak-ektar-h35.html', 'guia-pentax-17.html', 'guia-pilas-de-las-camaras-instantaneas.html', 'guia-polaroid-pokemon.html', 'guia-portra-400-o-ultramax-400.html', 'guia-que-carrete-comprar-para-empezar.html', 'guia-que-significa-el-iso-en-fotografia-analogica.html', 'guia-regalar-camara-instantanea-instax-polaroid.html', 'guia-regalos-para-un-fotografo-analogico.html', 'guia-regla-sunny-16.html', 'guia-te-han-regalado-una-camara-analogica-por-donde-empezar.html', 'guia-viajar-en-avion-con-carretes-rayos-x.html', 'guias.html', 'index.html', 'libros.html', 'privacidad.html', 'quienes-somos.html', 'recomendador-de-carretes.html', 'ropa.html'];
 const ARCHIVO = (location.pathname.split('/').pop() || 'index').replace(/\.html$/, '') + '.html';
 // Adónde lleva el selector de idioma: a la misma página en el otro idioma o, si no está traducida, a la portada en inglés.
-const OTRA = EN ? '../' + ARCHIVO : 'en/' + (TRADUCIDAS.includes(ARCHIVO) ? ARCHIVO : 'index.html');
+const SIN = a => a === 'index.html' ? '' : a.replace(/\.html$/, '');
+const OTRA = EN ? '../' + SIN(ARCHIVO) : 'en/' + (TRADUCIDAS.includes(ARCHIVO) ? SIN(ARCHIVO) : '');
 // Recuerda el idioma elegido en el selector: al abrir una página que existe en ese idioma, lleva a ella.
 try {
   const elegido = localStorage.getItem('ae-idioma');
@@ -22,16 +23,16 @@ try {
 
 function cabecera(actual) {
   const menu = EN
-    ? [['libros.html', 'Books'], ['equipo.html', 'Gear'], ['ropa.html', 'Apparel'], ['guias.html', 'Guides'], ['entrevistas.html', 'Interviews'], ['directorio.html', 'Directory']]
-    : [['libros.html', 'Libros'], ['directorio.html#revelar', 'Dónde revelar'], ['directorio.html#comprar', 'Tiendas y talleres'], ['equipo.html', 'Equipo'], ['ropa.html', 'Ropa'], ['guias.html', 'Guías'], ['entrevistas.html', 'Entrevistas']];
+    ? [['libros', 'Books'], ['equipo', 'Gear'], ['ropa', 'Apparel'], ['guias', 'Guides'], ['entrevistas', 'Interviews'], ['directorio', 'Directory']]
+    : [['libros', 'Libros'], ['directorio#revelar', 'Dónde revelar'], ['directorio#comprar', 'Tiendas y talleres'], ['equipo', 'Equipo'], ['ropa', 'Ropa'], ['guias', 'Guías'], ['entrevistas', 'Entrevistas']];
   const idioma = `<span class="idioma" id="idioma">${EN ? `<a href="${OTRA}" data-i="es" lang="es" hreflang="es" title="Español">ES</a><i>|</i><b title="English">EN</b>` : `<b title="Español">ES</b><i>|</i><a href="${OTRA}" data-i="en" lang="en" hreflang="en" title="English">EN</a>`}</span>`;
   document.body.insertAdjacentHTML('afterbegin', `<header><div class="ancho barra">
-    <a class="marca" href="index.html"><img src="${R}img/marca/avatar.png" alt=""><span class="logo">ANALOG<br>EDITIONS</span></a>
-    <nav>${menu.map(([h, t]) => `<a href="${h}"${h.startsWith(actual) ? ' class="aqui"' : ''}>${t}</a>`).join('')}</nav>
+    <a class="marca" href="./"><img src="${R}img/marca/avatar.png" alt=""><span class="logo">ANALOG<br>EDITIONS</span></a>
+    <nav>${menu.map(([h, t]) => `<a href="${h}"${h.startsWith(SIN(actual)) ? ' class="aqui"' : ''}>${t}</a>`).join('')}</nav>
     <div class="acciones">
       ${idioma}
       <button type="button" class="boton mini claro" id="compartir" aria-label="${EN ? 'Share this page' : 'Compartir esta página'}"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m0 0L8 7m4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><span>${EN ? 'Share' : 'Compartir'}</span></button>
-      <a class="boton mini" href="libros.html">${EN ? 'Shop' : 'Tienda'}</a>
+      <a class="boton mini" href="libros">${EN ? 'Shop' : 'Tienda'}</a>
     </div>
   </div>
   <div class="ancho movil">${menu.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}</div></header>`);
@@ -63,13 +64,13 @@ function pie() {
   <footer><div class="ancho">
     <div class="cols">
       <div><span class="logo" style="font-size:1.7rem">ANALOG<br>EDITIONS</span><p style="margin-top:12px;opacity:.75">Libros, cuadernos y recursos de fotografía analógica.</p></div>
-      <div><h4>Tienda</h4><a href="libros.html">Libros y cuadernos</a><a href="equipo.html">Equipo recomendado</a><a href="ropa.html">Ropa y regalos</a><a href="guias.html">Guías</a><a href="entrevistas.html">Entrevistas</a></div>
-      <div><h4>Directorio</h4><a href="directorio.html#revelar">Dónde revelar</a><a href="directorio.html#comprar">Tiendas</a><a href="directorio.html#reparar">Talleres de reparación</a></div>
+      <div><h4>Tienda</h4><a href="libros">Libros y cuadernos</a><a href="equipo">Equipo recomendado</a><a href="ropa">Ropa y regalos</a><a href="guias">Guías</a><a href="entrevistas">Entrevistas</a></div>
+      <div><h4>Directorio</h4><a href="directorio#revelar">Dónde revelar</a><a href="directorio#comprar">Tiendas</a><a href="directorio#reparar">Talleres de reparación</a></div>
       <div><h4>Síguenos</h4><a href="${E.instagram}" target="_blank" rel="noopener">Instagram</a><a href="${E.pinterest}" target="_blank" rel="noopener">Pinterest</a><a href="${E.newsletter}" target="_blank" rel="noopener">Newsletter</a></div>
     </div>
     <p class="legal">
-      <a href="quienes-somos.html">Quiénes somos</a><br>
-      <a href="privacidad.html">Privacidad y cookies</a><br>
+      <a href="quienes-somos">Quiénes somos</a><br>
+      <a href="privacidad">Privacidad y cookies</a><br>
       © 2026 Analog Editions. En calidad de Afiliado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables. Amazon y el logotipo de Amazon son marcas comerciales de Amazon.com, Inc. o de sus afiliados. Las marcas citadas pertenecen a sus dueños y se nombran solo para identificar sus productos. Esta web no vende directamente: las compras se hacen en Amazon y Redbubble. Los precios son orientativos y pueden cambiar; el válido es el de la tienda. Los datos del directorio son informativos; confirma horarios y servicios con cada negocio.
     </p>
   </div></footer>`);
@@ -85,13 +86,13 @@ function pieEn() {
   <footer><div class="ancho">
     <div class="cols">
       <div><span class="logo" style="font-size:1.7rem">ANALOG<br>EDITIONS</span><p style="margin-top:12px;opacity:.75">Film photography books, log books and resources.</p></div>
-      <div><h4>Shop</h4><a href="libros.html">Books and log books</a><a href="equipo.html">Recommended gear</a><a href="ropa.html">Apparel and gifts</a><a href="recomendador-de-carretes.html">Which film should I buy</a><a href="guias.html">Guides</a><a href="entrevistas.html">Interviews</a></div>
-      <div><h4>Directory</h4><a href="guia-donde-revelar-carretes-en-espana.html">Film labs in Spain</a><a href="directorio.html">Full directory</a></div>
+      <div><h4>Shop</h4><a href="libros">Books and log books</a><a href="equipo">Recommended gear</a><a href="ropa">Apparel and gifts</a><a href="recomendador-de-carretes">Which film should I buy</a><a href="guias">Guides</a><a href="entrevistas">Interviews</a></div>
+      <div><h4>Directory</h4><a href="guia-donde-revelar-carretes-en-espana">Film labs in Spain</a><a href="directorio">Full directory</a></div>
       <div><h4>Follow us</h4><a href="${E.instagram}" target="_blank" rel="noopener">Instagram</a><a href="${E.pinterest}" target="_blank" rel="noopener">Pinterest</a><a href="${E.newsletter}" target="_blank" rel="noopener">Newsletter (in Spanish)</a></div>
     </div>
     <p class="legal">
-      <a href="quienes-somos.html">About us</a><br>
-      <a href="privacidad.html">Privacy and cookies</a><br>
+      <a href="quienes-somos">About us</a><br>
+      <a href="privacidad">Privacy and cookies</a><br>
       © 2026 Analog Editions. As an Amazon Associate we earn from qualifying purchases. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates. The brands mentioned belong to their owners and are named only to identify their products. This site does not sell directly: purchases are made on Amazon and Redbubble. Prices are indicative and may change; the valid price is the one shown by the store. Directory details are for information only; confirm opening hours and services with each business.
     </p>
   </div></footer>`);

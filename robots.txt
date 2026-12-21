@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
 Sitemap: https://analog-editions.com/sitemap.xml
-Sitemap: https://analog-editions.com/sitemap-web.xml

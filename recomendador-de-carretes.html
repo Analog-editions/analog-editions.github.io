@@ -27,7 +27,7 @@
 
 <section class="pagina">
   <div class="ancho">
-    <p class="migas"><a href="index.html">Inicio</a> › Qué carrete compro</p>
+    <p class="migas"><a href="./">Inicio</a> › Qué carrete compro</p>
     <p class="sobre">Test en 3 preguntas</p>
     <h1>¿Qué carrete te toca?</h1>
     <p class="intro">Contesta tres preguntas y te enseñamos el carrete de 35 mm que mejor encaja, con una opción para practicar y otra de más categoría. Sin registro, y el resultado se puede compartir.</p>
@@ -39,7 +39,7 @@
     </div>
     <div id="resultado" hidden></div>
 
-    <p class="nota-test">Los precios cambian a diario: mira el actual en Amazon. Todos los carretes de este test son de 35 mm, el formato de la mayoría de las cámaras. Para 120, instantánea o diapositiva, mira el <a href="equipo.html">equipo recomendado</a>. ¿Todavía no tienes cámara? Empieza por <a href="guia-camaras-analogicas-para-principiantes.html">qué cámara analógica comprar</a>.</p>
+    <p class="nota-test">Los precios cambian a diario: mira el actual en Amazon. Todos los carretes de este test son de 35 mm, el formato de la mayoría de las cámaras. Para 120, instantánea o diapositiva, mira el <a href="equipo">equipo recomendado</a>. ¿Todavía no tienes cámara? Empieza por <a href="guia-camaras-analogicas-para-principiantes">qué cámara analógica comprar</a>.</p>
   </div>
 </section>
 
@@ -99,10 +99,10 @@ function resultado() {
     <div class="resultados">${tarjetas}</div>
     <div class="acciones-res"><button type="button" class="boton" id="res-comparte">Comparte tu resultado</button><button type="button" class="boton claro" id="res-otra">Repetir el test</button></div>
     <div class="panel salvia res-libro">
-      <div><p class="sobre">Después de disparar</p><h3>Apunta cada carrete para aprender más rápido</h3><p>Película, ISO, cámara, luz y resultado de cada carrete en el mismo sitio: así sabes qué funcionó. Es nuestro <a href="libros.html">Diario de Carretes</a>.</p></div>
+      <div><p class="sobre">Después de disparar</p><h3>Apunta cada carrete para aprender más rápido</h3><p>Película, ISO, cámara, luz y resultado de cada carrete en el mismo sitio: así sabes qué funcionó. Es nuestro <a href="libros">Diario de Carretes</a>.</p></div>
       <div class="fila uno">${tarjetaLibro(DATOS.libros.find(l => l.id === 'B0GVKDLKFF'))}</div>
     </div>
-    <p class="nota-test">¿Dudas con la primera vez? Lee <a href="guia-que-carrete-comprar-para-empezar.html">qué carrete comprar para empezar</a> y <a href="guia-como-cargar-un-carrete-de-35-mm.html">cómo cargarlo en la cámara</a>.</p>`;
+    <p class="nota-test">¿Dudas con la primera vez? Lee <a href="guia-que-carrete-comprar-para-empezar">qué carrete comprar para empezar</a> y <a href="guia-como-cargar-un-carrete-de-35-mm">cómo cargarlo en la cámara</a>.</p>`;
   $('res-comparte').onclick = comparte;
   $('res-otra').onclick = () => { history.replaceState(null, '', location.pathname); pinta(0); scrollTo({ top: 0 }); };
   $('resultado').scrollIntoView({ behavior: 'smooth', block: 'start' });

@@ -29,7 +29,7 @@
 
 <section class="pagina">
   <div class="ancho">
-    <p class="migas"><a href="index.html">Home</a> › Which film should I buy</p>
+    <p class="migas"><a href="./">Home</a> › Which film should I buy</p>
     <p class="sobre">A 3-question quiz</p>
     <h1>Which film is for you?</h1>
     <p class="intro">Answer three questions and we will show you the 35mm film that suits you best, with one option to practice with and a step-up one. No sign-up, and you can share your result.</p>
@@ -41,7 +41,7 @@
     </div>
     <div id="resultado" hidden></div>
 
-    <p class="nota-test">The links go to Amazon.es, Amazon's store in Spain, and prices change daily: check the current one there. Every film in this quiz is 35mm, the format most cameras take. For 120, instant or slide film, see the <a href="equipo.html">recommended gear</a>. No camera yet? Start with <a href="guia-camaras-analogicas-para-principiantes.html">which film camera to buy</a>.</p>
+    <p class="nota-test">The links go to Amazon.es, Amazon's store in Spain, and prices change daily: check the current one there. Every film in this quiz is 35mm, the format most cameras take. For 120, instant or slide film, see the <a href="equipo">recommended gear</a>. No camera yet? Start with <a href="guia-camaras-analogicas-para-principiantes">which film camera to buy</a>.</p>
   </div>
 </section>
 
@@ -102,10 +102,10 @@ function resultado() {
     <div class="resultados">${tarjetas}</div>
     <div class="acciones-res"><button type="button" class="boton" id="res-comparte">Share your result</button><button type="button" class="boton claro" id="res-otra">Take the quiz again</button></div>
     <div class="panel salvia res-libro">
-      <div><p class="sobre">After you shoot</p><h3>Write down every roll to learn faster</h3><p>Film, ISO, camera, light and result for every roll in one place: that is how you know what worked. It is our <a href="libros.html">Film Photography Log Book</a>.</p></div>
+      <div><p class="sobre">After you shoot</p><h3>Write down every roll to learn faster</h3><p>Film, ISO, camera, light and result for every roll in one place: that is how you know what worked. It is our <a href="libros">Film Photography Log Book</a>.</p></div>
       <div class="fila uno">${tarjetaLibro(DATOS.libros.find(l => l.id === 'B0HQX67M1Q') || DATOS.libros.find(l => l.id === 'analog-en'))}</div>
     </div>
-    <p class="nota-test">First time? Read <a href="guia-que-carrete-comprar-para-empezar.html">what film to buy to get started</a> and <a href="guia-como-cargar-un-carrete-de-35-mm.html">how to load it into the camera</a>.</p>`;
+    <p class="nota-test">First time? Read <a href="guia-que-carrete-comprar-para-empezar">what film to buy to get started</a> and <a href="guia-como-cargar-un-carrete-de-35-mm">how to load it into the camera</a>.</p>`;
   $('res-comparte').onclick = comparte;
   $('res-otra').onclick = () => { history.replaceState(null, '', location.pathname); pinta(0); scrollTo({ top: 0 }); };
   $('resultado').scrollIntoView({ behavior: 'smooth', block: 'start' });
