@@ -51,7 +51,7 @@ const DATOS = {
     cuad('B0GVKJCZ7Z', 'Libro de Revelados Analógicos', 'Edición 20 °C', 'Cuaderno 6×9', 'Cuadernos de laboratorio', ['revelar']),
     cuad('B0GM8GM25W', 'Cuaderno de Pruebas Analógicas', 'Tiras de prueba, tiempos, papel y filtros', 'Cuaderno 6×9', 'Cuadernos de laboratorio', ['copiar']),
     cuad('B0GM85VQ22', 'Diario de Laboratorio Analógico', 'Químicos, diluciones y resultados de cada sesión', 'Cuaderno 6×9', 'Cuadernos de laboratorio', ['copiar']),
-    cuad('B0HQX67M1Q', 'Film Photography Log Book', 'Roll by roll, for 35mm and 120', 'Cuaderno 6×9 en inglés', 'In English', ['disparar'], '', 'en'),
+    { ...cuad('B0HQX67M1Q', 'Film Photography Log Book', 'Roll by roll, for 35mm and 120', 'Cuaderno 6×9 en inglés', 'In English', ['disparar'], '', 'en'), img: 'img/libros/B0HQX67M1Q-plana.jpg' },
     cuad('B0HQXJCM11', 'Pocket Film Photography Log Book', 'Pocket size, for your camera bag', 'Cuaderno de bolsillo en inglés', 'In English', ['disparar'], '', 'en'),
     cuad('B0HRSJC1PS', 'Darkroom Print Log Book', 'Every print: test strips, times, paper and filters', 'Cuaderno 6×9 en inglés', 'In English', ['copiar'], '', 'en'),
     cuad('B0HRSL1TJD', 'Contact Sheet Log Book', 'Mark your best frames, roll by roll', 'Cuaderno 6×9 en inglés', 'In English', ['copiar'], '', 'en'),
