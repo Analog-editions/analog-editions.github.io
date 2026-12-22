@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de exposición: EV, diafragma y velocidad</title>
+<meta name="description" content="Calcula el EV de una foto y la misma exposición con otro diafragma y velocidad, con la luz de la regla Sunny 16. Gratis, para película y digital.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/favicon-192.png">
+<link rel="canonical" href="https://analog-editions.com/calculadora-de-exposicion">
+<meta property="og:site_name" content="Analog Editions">
+<meta property="og:locale" content="es_ES">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculadora de exposición: EV, diafragma y velocidad">
+<meta property="og:description" content="Calcula el EV de una foto y la misma exposición con otro diafragma y velocidad, con la luz de la regla Sunny 16. Gratis, para película y digital.">
+<meta property="og:url" content="https://analog-editions.com/calculadora-de-exposicion">
+<meta property="og:image" content="https://analog-editions.com/img/fotos/analogico-y-analog.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="max-image-preview:large">
+<link rel="stylesheet" href="estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://analog-editions.com/"}, {"@type": "ListItem", "position": 2, "name": "Herramientas", "item": "https://analog-editions.com/herramientas"}, {"@type": "ListItem", "position": 3, "name": "Calculadora de exposición", "item": "https://analog-editions.com/calculadora-de-exposicion"}]}</script>
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#1b3624"></head>
+<body>
+
+<section class="pagina">
+  <div class="ancho">
+    <p class="migas"><a href="./">Inicio</a> › <a href="herramientas">Herramientas</a> › Calculadora de exposición</p>
+    <article class="articulo">
+      <p class="sobre">Herramienta gratis</p>
+      <h1>Calculadora de exposición</h1>
+<style>
+.herr { background: var(--sage-suave); border-radius: 24px; padding: 24px; margin: 22px 0; }
+.herr label { display: block; font-weight: 600; margin: 12px 0 4px; }
+.herr input, .herr select { width: 100%; max-width: 320px; padding: 11px 16px; border-radius: 999px; border: 2px solid var(--sage); font: inherit; background: var(--ivory); color: var(--forest); }
+.herr .res { margin-top: 18px; padding: 14px 18px; background: var(--ivory); border-radius: 16px; font-weight: 600; }
+.herr table { border-collapse: collapse; margin-top: 10px; width: 100%; max-width: 520px; background: var(--ivory); border-radius: 12px; overflow: hidden; }
+.herr th, .herr td { padding: 8px 14px; text-align: left; border-bottom: 1px solid var(--sage); }
+</style>
+
+      <p class="entrada">Calcula la exposición de una foto, o cuántas parejas de diafragma y velocidad dan la misma luz. Sirve para película y para digital. Las fórmulas son las estándar: EV = log₂(N² / t).</p>
+
+      <h2>1. ¿Qué EV tiene mi exposición?</h2>
+      <div class="herr">
+        <label for="a-f">Diafragma (f/)</label><select id="a-f"></select>
+        <label for="a-t">Velocidad de obturación</label><select id="a-t"></select>
+        <label for="a-iso">ISO</label><input id="a-iso" type="number" min="1" value="100" inputmode="decimal">
+        <div class="res" id="a-res"></div>
+      </div>
+
+      <h2>2. Misma exposición con otro diafragma</h2>
+      <p>Elige la luz de la escena (según la regla Sunny 16) o escribe tu EV a ISO 100, y el ISO de tu película.</p>
+      <div class="herr">
+        <label for="b-luz">Luz de la escena</label>
+        <select id="b-luz">
+          <option value="15">Sol fuerte, sombras marcadas (EV 15)</option>
+          <option value="14">Sol con nubes ligeras (EV 14)</option>
+          <option value="13">Nublado (EV 13)</option>
+          <option value="12">Muy nublado (EV 12)</option>
+          <option value="11">Sombra abierta (EV 11)</option>
+          <option value="">Otra (escribe el EV abajo)</option>
+        </select>
+        <label for="b-ev">EV a ISO 100</label><input id="b-ev" type="number" step="0.5" value="15" inputmode="decimal">
+        <label for="b-iso">ISO de la película</label><input id="b-iso" type="number" min="1" value="400" inputmode="decimal">
+        <div id="b-res"></div>
+      </div>
+
+      <h2>Cómo se lee</h2>
+      <ul>
+        <li>Subir un paso de EV es dar la mitad de luz; bajarlo, el doble.</li>
+        <li>Si abres el diafragma un paso, hay que acortar la velocidad un paso para mantener la exposición.</li>
+        <li>La tabla da la velocidad más cercana de tu cámara; el valor exacto va entre paréntesis.</li>
+      </ul>
+      <p>Para entender la regla en que se basan los valores de luz, lee la <a href="guia-regla-sunny-16">guía de la regla Sunny 16</a>. Para pasar entre ISO y pasos, usa el <a href="conversor-iso-ev">conversor ISO y EV</a>.</p>
+
+    </article>
+  </div>
+</section>
+
+<script src="datos.js"></script>
+<script src="catalogo.js"></script>
+<script src="fotos.js"></script>
+<script src="comun.js"></script>
+<script>
+cabecera('herramientas');
+pie();
+
+const $$ = id => document.getElementById(id);
+const log2 = x => Math.log(x) / Math.LN2;
+const num = id => parseFloat(String($$(id).value).replace(',', '.'));
+const r1 = x => (Math.round(x * 10) / 10).toString().replace('.', ',');
+const VEL = [[1/8000,'1/8000'],[1/4000,'1/4000'],[1/2000,'1/2000'],[1/1000,'1/1000'],[1/500,'1/500'],[1/250,'1/250'],[1/125,'1/125'],[1/60,'1/60'],[1/30,'1/30'],[1/15,'1/15'],[1/8,'1/8'],[1/4,'1/4'],[1/2,'1/2'],[1,'1 s'],[2,'2 s'],[4,'4 s'],[8,'8 s'],[15,'15 s'],[30,'30 s']];
+const DIA = [1.4, 2, 2.8, 4, 5.6, 8, 11, 16, 22];
+const vel = t => VEL.reduce((a, b) => Math.abs(log2(b[0] / t)) < Math.abs(log2(a[0] / t)) ? b : a)[1];
+const tiempo = t => t >= 1 ? r1(t) + ' s' : '1/' + Math.round(1 / t);
+
+$$('a-f').innerHTML = DIA.map(f => `<option value="${f}"${f === 8 ? ' selected' : ''}>f/${String(f).replace('.', ',')}</option>`).join('');
+$$('a-t').innerHTML = VEL.map(v => `<option value="${v[0]}"${v[1] === '1/125' ? ' selected' : ''}>${v[1]}</option>`).join('');
+function calcA() {
+  const N = parseFloat($$('a-f').value), t = parseFloat($$('a-t').value), iso = num('a-iso');
+  if (!(iso > 0)) { $$('a-res').textContent = 'Escribe un ISO válido.'; return; }
+  const ev = log2(N * N / t), ev100 = ev - log2(iso / 100);
+  $$('a-res').innerHTML = `EV ${r1(ev)} con ISO ${iso}<br>Equivale a EV ${r1(ev100)} a ISO 100.`;
+}
+function calcB() {
+  const ev100 = num('b-ev'), iso = num('b-iso');
+  if (isNaN(ev100) || !(iso > 0)) { $$('b-res').innerHTML = ''; return; }
+  const ev = ev100 + log2(iso / 100);
+  $$('b-res').innerHTML = '<table><tr><th>Diafragma</th><th>Velocidad</th></tr>' + DIA.map(N => {
+    const t = N * N / Math.pow(2, ev);
+    return `<tr><td>f/${String(N).replace('.', ',')}</td><td>${vel(t)} <small>(${tiempo(t)})</small></td></tr>`;
+  }).join('') + '</table>';
+}
+$$('b-luz').onchange = () => { if ($$('b-luz').value !== '') $$('b-ev').value = $$('b-luz').value; calcB(); };
+['a-f', 'a-t', 'a-iso'].forEach(i => $$(i).addEventListener('input', calcA));
+['b-ev', 'b-iso'].forEach(i => $$(i).addEventListener('input', calcB));
+calcA(); calcB();
+
+</script>
+</body>
+</html>

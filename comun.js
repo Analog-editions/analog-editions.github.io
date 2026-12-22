@@ -64,7 +64,7 @@ function pie() {
   <footer><div class="ancho">
     <div class="cols">
       <div><span class="logo" style="font-size:1.7rem">ANALOG<br>EDITIONS</span><p style="margin-top:12px;opacity:.75">Libros, cuadernos y recursos de fotografía analógica.</p></div>
-      <div><h4>Tienda</h4><a href="libros">Libros y cuadernos</a><a href="equipo">Equipo recomendado</a><a href="ropa">Ropa y regalos</a><a href="guias">Guías</a><a href="entrevistas">Entrevistas</a></div>
+      <div><h4>Tienda</h4><a href="libros">Libros y cuadernos</a><a href="equipo">Equipo recomendado</a><a href="ropa">Ropa y regalos</a><a href="guias">Guías</a><a href="entrevistas">Entrevistas</a><a href="herramientas">Herramientas gratis</a></div>
       <div><h4>Directorio</h4><a href="directorio#revelar">Dónde revelar</a><a href="directorio#comprar">Tiendas</a><a href="directorio#reparar">Talleres de reparación</a></div>
       <div><h4>Síguenos</h4><a href="${E.instagram}" target="_blank" rel="noopener">Instagram</a><a href="${E.pinterest}" target="_blank" rel="noopener">Pinterest</a><a href="${E.newsletter}" target="_blank" rel="noopener">Newsletter</a></div>
     </div>
