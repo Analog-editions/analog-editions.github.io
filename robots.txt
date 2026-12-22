@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /regalo/
 Sitemap: https://analog-editions.com/sitemap.xml

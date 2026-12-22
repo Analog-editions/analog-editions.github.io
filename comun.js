@@ -58,7 +58,7 @@ function pie() {
   if (EN) return pieEn();
   document.body.insertAdjacentHTML('beforeend', `<div class="ancho"><div class="suscribe">
     <img src="img/marca/mascota.png" alt="">
-    <div><b>Recibe El Revelado del Domingo</b><span>Nuestro boletín semanal: noticias del mundo analógico, un consejo y lo nuevo de Analog Editions, cada domingo. Al suscribirte te regalamos la chuleta de exposición en PDF. Gratis, y te das de baja cuando quieras.</span></div>
+    <div><b>Recibe El Revelado del Domingo</b><span>Nuestro boletín semanal: noticias del mundo analógico, un consejo y lo nuevo de Analog Editions, cada domingo. Al suscribirte te regalamos un PDF: la chuleta Sunny 16 y tu primer carrete. Gratis, y te das de baja cuando quieras.</span></div>
     <a class="boton" href="${E.newsletter}" target="_blank" rel="noopener">Suscríbete gratis</a>
   </div></div>
   <footer><div class="ancho">
@@ -70,6 +70,7 @@ function pie() {
     </div>
     <p class="legal">
       <a href="boletin">El Revelado del Domingo</a><br>
+      <a href="/de/" hreflang="de" lang="de">Deutsch</a><br>
       <a href="quienes-somos">Quiénes somos</a><br>
       <a href="privacidad">Privacidad y cookies</a><br>
       © 2026 Analog Editions. En calidad de Afiliado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables. Amazon y el logotipo de Amazon son marcas comerciales de Amazon.com, Inc. o de sus afiliados. Las marcas citadas pertenecen a sus dueños y se nombran solo para identificar sus productos. Esta web no vende directamente: las compras se hacen en Amazon y Redbubble. Los precios son orientativos y pueden cambiar; el válido es el de la tienda. Los datos del directorio son informativos; confirma horarios y servicios con cada negocio.
@@ -92,6 +93,7 @@ function pieEn() {
       <div><h4>Follow us</h4><a href="${E.instagram}" target="_blank" rel="noopener">Instagram</a><a href="${E.pinterest}" target="_blank" rel="noopener">Pinterest</a><a href="${E.newsletter}" target="_blank" rel="noopener">Newsletter (in Spanish)</a></div>
     </div>
     <p class="legal">
+      <a href="/de/" hreflang="de" lang="de">Deutsch</a><br>
       <a href="quienes-somos">About us</a><br>
       <a href="privacidad">Privacy and cookies</a><br>
       © 2026 Analog Editions. As an Amazon Associate we earn from qualifying purchases. Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates. The brands mentioned belong to their owners and are named only to identify their products. This site does not sell directly: purchases are made on Amazon and Redbubble. Prices are indicative and may change; the valid price is the one shown by the store. Directory details are for information only; confirm opening hours and services with each business.
