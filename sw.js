@@ -1,6 +1,6 @@
 // Service worker de Analog Editions: las páginas ya visitadas se pueden leer sin conexión.
 // Al cambiar la web, subir el número de VERSION para que se renueve la caché.
-const VERSION = 'ae-v23';
+const VERSION = 'ae-v24';
 const BASICO = ['/', '/estilo.css', '/datos.js', '/catalogo.js', '/fotos.js', '/comun.js', '/guias', '/icon-192.png'];
 
 self.addEventListener('install', e => {

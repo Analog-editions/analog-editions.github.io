@@ -25,7 +25,7 @@ function cabecera(actual) {
   const menu = EN
     ? [['libros', 'Books'], ['equipo', 'Gear'], ['ropa', 'Apparel'], ['guias', 'Guides'], ['entrevistas', 'Interviews'], ['directorio', 'Directory']]
     : [['libros', 'Libros'], ['directorio#revelar', 'Dónde revelar'], ['directorio#comprar', 'Tiendas y talleres'], ['equipo', 'Equipo'], ['ropa', 'Ropa'], ['guias', 'Guías'], ['entrevistas', 'Entrevistas']];
-  const idioma = `<span class="idioma" id="idioma">${EN ? `<a href="${OTRA}" data-i="es" lang="es" hreflang="es" title="Español">ES</a><i>|</i><b title="English">EN</b>` : `<b title="Español">ES</b><i>|</i><a href="${OTRA}" data-i="en" lang="en" hreflang="en" title="English">EN</a>`}</span>`;
+  const idioma = `<span class="idioma" id="idioma">${EN ? `<a href="${OTRA}" data-i="es" lang="es" hreflang="es" title="Español">ES</a><i>|</i><b title="English">EN</b>` : `<b title="Español">ES</b><i>|</i><a href="${OTRA}" data-i="en" lang="en" hreflang="en" title="English">EN</a>`}<i>|</i><a href="/de/" lang="de" hreflang="de" title="Deutsch">DE</a></span>`;
   document.body.insertAdjacentHTML('afterbegin', `<header><div class="ancho barra">
     <a class="marca" href="./"><img src="${R}img/marca/avatar.png" alt=""><span class="logo">ANALOG<br>EDITIONS</span></a>
     <nav>${menu.map(([h, t]) => `<a href="${h}"${h.startsWith(SIN(actual)) ? ' class="aqui"' : ''}>${t}</a>`).join('')}</nav>
