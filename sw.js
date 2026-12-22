@@ -1,6 +1,6 @@
 // Service worker de Analog Editions: las páginas ya visitadas se pueden leer sin conexión.
 // Al cambiar la web, subir el número de VERSION para que se renueve la caché.
-const VERSION = 'ae-v24';
+const VERSION = 'ae-v25';
 const BASICO = ['/', '/estilo.css', '/datos.js', '/catalogo.js', '/fotos.js', '/comun.js', '/guias', '/icon-192.png'];
 
 self.addEventListener('install', e => {
@@ -16,7 +16,8 @@ self.addEventListener('fetch', e => {
   const r = e.request;
   if (r.method !== 'GET' || new URL(r.url).origin !== location.origin) return;
   e.respondWith(
-    fetch(r).then(res => {
+    // 'no-cache': pregunta siempre al servidor si hay versión nueva (si no la hay, responde 304 y no descarga nada).
+    fetch(r, { cache: 'no-cache' }).then(res => {
       if (res.ok) { const copia = res.clone(); caches.open(VERSION).then(c => c.put(r, copia)); }
       return res;
     }).catch(() => caches.match(r).then(c => c || caches.match('/')))
