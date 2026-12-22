@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welchen Film soll ich kaufen? Test mit 3 Fragen · Analog Editions</title>
+<meta name="description" content="Beantworte drei Fragen und sieh, welcher Kleinbildfilm am besten zu dir passt, dazu ein Film zum Üben und einer für mehr Anspruch. Ohne Anmeldung.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/favicon-192.png">
+<link rel="canonical" href="https://analog-editions.com/de/recomendador-de-carretes">
+<link rel="alternate" hreflang="es" href="https://analog-editions.com/recomendador-de-carretes">
+<link rel="alternate" hreflang="en" href="https://analog-editions.com/en/recomendador-de-carretes">
+<link rel="alternate" hreflang="de" href="https://analog-editions.com/de/recomendador-de-carretes">
+<link rel="alternate" hreflang="x-default" href="https://analog-editions.com/recomendador-de-carretes">
+<meta property="og:site_name" content="Analog Editions">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Welchen Film soll ich kaufen? Test mit 3 Fragen">
+<meta property="og:description" content="Beantworte drei Fragen und sieh, welcher Kleinbildfilm am besten zu dir passt, dazu ein Film zum Üben und einer für mehr Anspruch. Ohne Anmeldung.">
+<meta property="og:url" content="https://analog-editions.com/de/recomendador-de-carretes">
+<meta property="og:image" content="https://analog-editions.com/img/fotos/analogico-y-analog.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="max-image-preview:large">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://analog-editions.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Welcher Film passt zu mir", "item": "https://analog-editions.com/de/recomendador-de-carretes"}]}</script>
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#1b3624"></head>
+<body>
+
+<section class="pagina">
+  <div class="ancho">
+    <p class="migas"><a href="./">Start</a> › Welcher Film passt zu mir</p>
+    <p class="sobre">Test mit 3 Fragen</p>
+    <h1>Welcher Film passt zu dir?</h1>
+    <p class="intro">Beantworte drei Fragen, und wir zeigen dir den Kleinbildfilm, der am besten zu dir passt, dazu einen Film zum Üben und einen für mehr Anspruch. Ohne Anmeldung, und dein Ergebnis kannst du teilen.</p>
+    <p class="aviso arriba">Die Links führen zu Amazon.de und Redbubble; gekauft wird dort, nicht auf dieser Website.</p>
+
+    <div class="test" id="test">
+      <div class="progreso" id="progreso"></div>
+      <div id="paso"></div>
+    </div>
+    <div id="resultado" hidden></div>
+
+    <p class="nota-test">Die Links führen zu Amazon.de, und die Preise ändern sich täglich: Sieh dort nach dem aktuellen. Alle Filme in diesem Test sind Kleinbildfilme (35 mm), das Format, das die meisten Kameras verwenden. Für 120er-Film, Sofortbild oder Diafilm sieh dir die <a href="equipo">empfohlene Ausrüstung</a> an. Noch keine Kamera? Fang mit <a href="guia-camaras-analogicas-para-principiantes">welche analoge Kamera du kaufen solltest</a> an.</p>
+  </div>
+</section>
+
+<script src="../datos.js"></script>
+<script src="../catalogo.js"></script>
+<script src="../fotos.js"></script>
+<script src="datos-de.js"></script>
+<script src="../comun.js"></script>
+<script>
+cabecera('recomendador');
+
+const PREGUNTAS = [
+  { id: 'tipo', texto: 'Farbe oder Schwarzweiß?', op: [['color', '🎨', 'Farbe'], ['byn', '⚫', 'Schwarzweiß']] },
+  { id: 'luz', texto: 'Bei welchem Licht fotografierst du meistens?', op: [['sol', '☀️', 'Viel Licht', 'Draußen, sonniger Tag'], ['mixto', '⛅', 'Von allem etwas', 'Sonne, Wolken, Schatten'], ['poca', '🌙', 'Wenig Licht', 'Innenräume, Dämmerung, Nacht']] },
+  { id: 'nivel', texto: 'Was ist dir wichtig?', op: [['barato', '🎞️', 'Üben', 'Viel fotografieren und lernen'], ['medio', '⚖️', 'Ausgewogen', 'Gute Ergebnisse ohne Aufwand'], ['top', '⭐', 'Eine Stufe höher', 'Ein hochwertigerer Film']] },
+];
+// Un carrete por casilla (título en español de datos.js, que datos-de.js guarda en 'es'): [gastar poco, equilibrio, lo mejor].
+const CARRETES = {
+  'color-sol':    ['Kodak ColorPlus 200 · pack de 3', 'Kodak Gold 200', 'Kodak Ektar 100'],
+  'color-mixto':  ['Kodak Ultramax 400 · pack de 3', 'Fujifilm 400', 'Kodak Portra 400'],
+  'color-poca':   ['Lomography Color Negative 800', 'Kodak Ultramax 400 · pack de 3', 'Kodak Portra 800'],
+  'byn-sol':      ['Fomapan 100 · pack de 3', 'Ilford FP4 Plus 125 · 24 exp.', 'Ilford Delta 100'],
+  'byn-mixto':    ['Kentmere Pan 400', 'Ilford HP5 Plus 400 · pack de 2', 'Kodak Tri-X 400'],
+  'byn-poca':     ['Fomapan 400', 'Ilford HP5 Plus 400 · pack de 2', 'Ilford Delta 3200 · pack de 2'],
+};
+const RAZON = {
+  sol: 'Bei viel Licht brauchst du keinen besonders empfindlichen Film: Ein Film mit niedrigem ISO-Wert zeigt mehr Details und weniger Korn.',
+  mixto: 'Für von allem etwas ist ISO 400 die sichere Wahl: Er kommt mit Sonne, Wolken und Schatten zurecht, ohne dass du den Film wechseln musst.',
+  poca: 'Bei wenig Licht brauchst du mehr Empfindlichkeit: ISO 400 oder mehr, und je weniger Licht, desto höher der ISO-Wert.',
+};
+const NIVEL = ['barato', 'medio', 'top'];
+const ETIQ = { barato: 'Zum Üben', medio: 'Für jeden Tag', top: 'Eine Stufe höher' };
+const resp = {};
+const prod = t => DATOS.equipo.find(p => p.es === t);
+
+function pinta(i) {
+  const q = PREGUNTAS[i];
+  $('progreso').innerHTML = PREGUNTAS.map((_, k) => `<i class="${k <= i ? 'hecho' : ''}"></i>`).join('') + `<span>Frage ${i + 1} von ${PREGUNTAS.length}</span>`;
+  $('paso').innerHTML = `<h2>${q.texto}</h2><div class="opciones n${q.op.length}">${q.op.map(([v, ico, t, s]) => `<button type="button" data-v="${v}"><i>${ico}</i><b>${t}</b>${s ? `<span>${s}</span>` : ''}</button>`).join('')}</div>${i ? '<button type="button" class="atras" id="atras">← Zurück</button>' : ''}`;
+  $('paso').querySelectorAll('.opciones button').forEach(b => b.onclick = () => { resp[q.id] = b.dataset.v; i + 1 < PREGUNTAS.length ? pinta(i + 1) : resultado(); });
+  if (i) $('atras').onclick = () => pinta(i - 1);
+  $('test').hidden = false; $('resultado').hidden = true;
+}
+
+function resultado() {
+  const clave = `${resp.tipo}-${resp.luz}`, k = NIVEL.indexOf(resp.nivel);
+  history.replaceState(null, '', `#${clave}-${resp.nivel}`);
+  const orden = [k, ...[0, 1, 2].filter(n => n !== k)];
+  const tarjetas = orden.map((n, j) => {
+    const p = prod(CARRETES[clave][n]);
+    return `<div class="op${j ? '' : ' principal'}"><span class="etq-op">${j ? ETIQ[NIVEL[n]] : 'Dein Film'}</span>${tarjetaEquipo(p)}</div>`;
+  }).join('');
+  const p0 = prod(CARRETES[clave][k]);
+  $('test').hidden = true;
+  $('resultado').hidden = false;
+  $('resultado').innerHTML = `<p class="sobre">Dein Ergebnis</p><h2>${p0.titulo}</h2>
+    <p class="intro">${p0.frase} ${RAZON[resp.luz]}</p>
+    <div class="resultados">${tarjetas}</div>
+    <div class="acciones-res"><button type="button" class="boton" id="res-comparte">Ergebnis teilen</button><button type="button" class="boton claro" id="res-otra">Test wiederholen</button></div>
+    <div class="panel salvia res-libro">
+      <div><p class="sobre">Nach dem Fotografieren</p><h3>Notiere jeden Film, dann lernst du schneller</h3><p>Film, ISO, Kamera, Licht und Ergebnis für jeden Film an einem Ort: So weißt du, was funktioniert hat. Dafür gibt es unser <a href="film-logbuch">Film-Logbuch</a>.</p></div>
+      <div class="fila uno">${tarjetaLibro(DATOS.libros.find(l => l.id === 'B0HSM2VK1Z') || DATOS.libros.find(l => l.id === 'analog-en'))}</div>
+    </div>
+    <p class="nota-test">Dein erstes Mal? Lies <a href="guia-que-carrete-comprar-para-empezar">welchen Film du für den Einstieg kaufen solltest</a> und <a href="guia-como-cargar-un-carrete-de-35-mm">wie du ihn in die Kamera einlegst</a>.</p>`;
+  $('res-comparte').onclick = comparte;
+  $('res-otra').onclick = () => { history.replaceState(null, '', location.pathname); pinta(0); scrollTo({ top: 0 }); };
+  $('resultado').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+// Si llega con un resultado en la dirección (#color-sol-medio), lo enseña directamente.
+const m = location.hash.slice(1).match(/^(color|byn)-(sol|mixto|poca)-(barato|medio|top)$/);
+if (m) { [resp.tipo, resp.luz, resp.nivel] = m.slice(1); resultado(); } else pinta(0);
+pie();
+</script>
+</body>
+</html>
