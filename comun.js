@@ -50,6 +50,7 @@ function cabecera(actual) {
 
 /* Aviso de rebajas en la ropa. Sin porcentaje ni fecha: cambian en Redbubble. Poner false para quitarlo. */
 const REBAJAS = true;
+if (REBAJAS) document.documentElement.classList.add('rebajas');
 if (REBAJAS && /\/(index|ropa)?(\.html)?$/.test(location.pathname)) {
   const cab = document.querySelector('header');
   if (cab) cab.insertAdjacentHTML('afterend', '<p style="margin:0;padding:12px 16px;text-align:center;background:#c4451c;color:#fff;font-weight:600">'

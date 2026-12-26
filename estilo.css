@@ -69,6 +69,10 @@ section { padding: 84px 0 0; }
 .tarjeta p { font-size: .87rem; opacity: .8; flex: 1; }
 .tarjeta .pie { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; margin-top: 14px; gap: 8px; }
 .precio { font-weight: 700; }
+/* Etiqueta en cada prenda de Redbubble mientras REBAJAS (comun.js) sea true. Sin cifras: cambian a menudo. */
+.rebajas a.tarjeta[href*="redbubble.com"] .pie::before { content: "Suele tener rebajas · mira el precio de hoy"; width: 100%; font-size: .74rem; font-weight: 700; line-height: 1.3; color: #c4451c; }
+.rebajas:lang(en) a.tarjeta[href*="redbubble.com"] .pie::before { content: "Often on sale · see today's price"; }
+.rebajas:lang(de) a.tarjeta[href*="redbubble.com"] .pie::before { content: "Oft im Angebot · heutigen Preis ansehen"; }
 .chapa { position: absolute; left: 10px; top: 10px; background: var(--vanilla); font-size: .7rem; font-weight: 700; padding: 5px 11px; border-radius: 999px; letter-spacing: .05em; text-transform: uppercase; }
 
 /* bloque destacado */
