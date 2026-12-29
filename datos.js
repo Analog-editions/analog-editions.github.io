@@ -185,7 +185,7 @@ const DATOS = {
     { titulo: 'Cargador USB-C 5 V', frase: 'Para cargar las Polaroid Now y Go (5 V / 1 A).', grupo: 'Diapositiva, 120 e instantánea', marca: 'Cargador', corto: 'USB-C 5 V', dato: 'Polaroid', tono: 'sage', asin: 'B0D9VFRMV6' },
 
     { titulo: 'CineStill Cs41', frase: 'Revela color en casa con dos baños.', grupo: 'Revelar en casa', img: 'img/equipo/cinestill-cs41.jpg', asin: 'B07DBRCJKR' },
-    { titulo: 'CineStill Df96', frase: 'Blanco y negro en un solo baño.', grupo: 'Revelar en casa', img: 'img/equipo/cinestill-df96.jpg', asin: 'B07RK52MZ9' },
+    { titulo: 'CineStill Df96', frase: 'Blanco y negro en un solo baño.', grupo: 'Revelar en casa', img: 'img/equipo/cinestill-df96.jpg', q: 'CineStill Df96' },
     { titulo: 'Tanque Paterson + 2 espirales', frase: 'El estándar para 35 mm y 120.', grupo: 'Revelar en casa', marca: 'Paterson', corto: 'Tanque', dato: '35 mm · 120', tono: 'sage', asin: 'B0000BZMIH' },
     { titulo: 'Tanque Paterson 35 mm', frase: 'El pequeño: gasta menos químico.', grupo: 'Revelar en casa', marca: 'Paterson', corto: 'Tanque', dato: '35 mm', tono: 'sage', asin: 'B0000BZMFJ' },
     { titulo: 'Tanque AP con 2 espirales', frase: 'La alternativa económica.', grupo: 'Revelar en casa', marca: 'AP', corto: 'Tanque', dato: '2 espirales', tono: 'sage', asin: 'B003PX4ZFU' },

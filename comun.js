@@ -166,14 +166,19 @@ const enlaceLibro = l => { const t = tiendaLibro(l); return `href="${conTag(`htt
 const enlaceEquipo = p => DOM === 'es' ? `href="${p.asin ? amazon(p.asin) : busca(p.q)}" ${fuera}`
   : `href="${conTag(`https://www.amazon.${DOM}/s?k=${encodeURIComponent((p.titulo || '').replace(/[,·:]/g, ' ').replace(/\s+/g, ' '))}`, DOM)}" ${relTienda(DOM)}`;
 
+const FICHAS = { es: { B0HT8Y822W: 'libro-analogico', B0HVVJXBWX: 'libro-street', B0HV5M3WSP: 'libro-revelar', B0HVY3W85T: 'libro-clic',
+  B0HT93Q24L: 'en/book-analog', B0HT93SB9H: 'en/book-analog', B0HX24HTHG: 'en/book-street', B0HXZZD5T3: 'en/book-develop', B0HXZLCN37: 'de/buch-analog' },
+  en: { B0HT93Q24L: 'book-analog', B0HT93SB9H: 'book-analog', B0HX24HTHG: 'book-street', B0HXZZD5T3: 'book-develop' } };
 function tarjetaLibro(l) {
   const venta = l.estado === 'venta';
   const chapa = venta ? (l.chapa ? `<span class="chapa roja">${l.chapa}</span>` : '') : `<span class="chapa">${L('Muy pronto', 'Coming soon', 'Demnächst')}</span>`;
   const boton = L(l.precio ? 'Ver en Amazon' : 'Ver precio en Amazon', `See on Amazon.${tiendaLibro(l)}`, `Bei Amazon.${tiendaLibro(l)} ansehen`);
+  // Si el libro tiene ficha nuestra, la tarjeta lleva allí (29 dic 2026); el botón de Amazon está arriba de la ficha.
+  const propia = venta && (DOM === 'es' ? FICHAS.es[l.asin] && R + FICHAS.es[l.asin] : DOM === 'com' && FICHAS.en[l.asin] && R + 'en/' + FICHAS.en[l.asin]);
   const dentro = `<div class="marco">${chapa}<img src="${R}${l.img}" alt="${L('Portada de', 'Cover of', 'Cover von')} ${l.titulo}" loading="lazy"></div>
     <small>${l.tipo}</small><b>${l.titulo}</b><p>${l.sub}</p>
-    <div class="pie"><span class="precio">${l.precio}</span>${venta ? `<span class="boton mini">${boton}</span>` : ''}</div>`;
-  return venta ? `<a class="tarjeta" ${enlaceLibro(l)}>${dentro}</a>` : `<div class="tarjeta">${dentro}</div>`;
+    <div class="pie"><span class="precio">${l.precio}</span>${venta ? `<span class="boton mini">${propia ? L('Ver el libro', 'See the book', '') : boton}</span>` : ''}</div>`;
+  return venta ? `<a class="tarjeta" ${propia ? `href="${propia}"` : enlaceLibro(l)}>${dentro}</a>` : `<div class="tarjeta">${dentro}</div>`;
 }
 
 // Foto de un producto: la de datos.js o, si no, la que haya en img/equipo con su ASIN (lista en fotos.js, la genera fotos_equipo.py).
