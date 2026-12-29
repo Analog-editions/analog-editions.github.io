@@ -4,6 +4,7 @@
 (() => {
   // Textos cortos que se repiten (categorías, tipo de libro, recuadros sin foto).
   const T = {
+    'Manual en alemán · 302 págs.': 'Handbuch auf Deutsch · 302 Seiten', 'Guía en inglés · 234 págs.': 'Ratgeber auf Englisch · 234 Seiten',
     // equipo: grupos
     'Película en color': 'Farbfilm', 'Película en blanco y negro': 'Schwarzweißfilm', 'Diapositiva, 120 e instantánea': 'Diafilm, 120 und Sofortbild',
     'Cámaras': 'Kameras', 'Correas de cuero': 'Lederriemen', 'Revelar en casa': 'Zu Hause entwickeln', 'Escanear y archivar': 'Scannen und Archivieren',
