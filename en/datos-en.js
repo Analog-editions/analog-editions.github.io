@@ -127,7 +127,7 @@
     B093LSCRBL: ['AA alkaline batteries', 'What the Instax Mini 12 and 41 take: alkaline only.'],
     B0D9VFRMV6: ['USB-C 5 V charger', 'For charging the Polaroid Now and Go (5 V / 1 A).'],
     B07DBRCJKR: ['', 'Develop color at home with two baths.'],
-    B07RK52MZ9: ['', 'Black and white in a single bath.'],
+    'cinestill-df96': ['', 'Black and white in a single bath.'],
     B0000BZMIH: ['Paterson tank + 2 reels', 'The standard for 35mm and 120.'],
     B0000BZMFJ: ['Paterson 35mm tank', 'The small one: it uses less chemistry.'],
     B003PX4ZFU: ['AP tank with 2 reels', 'The budget alternative.'],

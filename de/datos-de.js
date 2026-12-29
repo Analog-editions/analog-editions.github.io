@@ -126,7 +126,7 @@
     B093LSCRBL: ['AA-Alkaline-Batterien', 'Die brauchen Instax Mini 12 und 41: nur Alkaline.'],
     B0D9VFRMV6: ['USB-C-Ladegerät 5 V', 'Zum Laden der Polaroid Now und Go (5 V / 1 A).'],
     B07DBRCJKR: ['', 'Farbe zu Hause entwickeln, mit zwei Bädern.'],
-    B07RK52MZ9: ['', 'Schwarzweiß in einem einzigen Bad.'],
+    'cinestill-df96': ['', 'Schwarzweiß in einem einzigen Bad.'],
     B0000BZMIH: ['Paterson Entwicklungsdose + 2 Spiralen', 'Der Standard für 35 mm und 120.'],
     B0000BZMFJ: ['Paterson Entwicklungsdose 35 mm', 'Die Kleine: braucht weniger Chemie.'],
     B003PX4ZFU: ['AP Entwicklungsdose mit 2 Spiralen', 'Die günstige Alternative.'],
