@@ -27,7 +27,8 @@ const propia = i => typeof OTRA_PAGINA === 'object' ? OTRA_PAGINA[i] : typeof OT
 const otra = i => propia(i) != null ? propia(i) : RAIZ[i] + (HAY[i](ARCHIVO) ? SIN(ARCHIVO) : '');
 // Recuerda el idioma elegido en el selector: al abrir una página que existe en ese idioma, lleva a ella.
 try {
-  const elegido = localStorage.getItem('ae-idioma');
+  // En las fichas de libro no: quien pulsa un libro quiere ver ese libro, en el idioma que sea.
+  const elegido = /^(libro-|book-|buch-|film-logbuch)/.test(ARCHIVO) ? null : localStorage.getItem('ae-idioma');
   if (elegido && elegido !== IDIOMA && RAIZ[elegido] && (propia(elegido) != null || HAY[elegido](ARCHIVO))) location.replace(otra(elegido) + location.hash);
 } catch (e) {}
 
